@@ -1,0 +1,23 @@
+url,title,clicks,impressions,external_links,forms,shortcodes,proposed_outcome,reason
+https://runivore.com/volunteer/,Volunteer For Runivore Events,0,416,0,1,all-fields,Improve,Volunteer form page in the sitewide menu; needs a new form service
+https://runivore.com/honey-stinger-verification-page/,honey stinger verification page,0,0,0,0,,Retain outside search,Brand verification page; keep only if Honey Stinger still needs it
+https://runivore.com/taipei-backyard-ultra-january-13-2024/,"Taipei Backyard Ultra - January 13, 2024",9,697,20,1,all-fields|table,Keep,Race results or event page; keep for community and backlinks
+https://runivore.com/elementor-221531/,Welcome to Runivore - a website for runners by runners,1,488,0,1,all-fields,Remove,Unnamed Elementor draft of a welcome/home page
+https://runivore.com/ai-running-coach/,AI Running Coach,0,53,0,0,mwai_chatbot_v2,Retain outside search,Chatbot plugin page; rebuild only if you want the feature
+https://runivore.com/taipei-backyard-ultra-results-2024/,Taipei Backyard Ultra 2024 Results,3,122,0,0,,Keep,Race results or event page; keep for community and backlinks
+https://runivore.com/elementor-221957/,Taipei Backyard Ultra Results,0,0,0,0,,Merge,Untitled duplicate of the Backyard Ultra results page
+https://runivore.com/backyard-ultra-2024-world-team-championship-taiwan/,Backyard Ultra 2024 World Team Championship - Taiwan,11,624,0,0,,Keep,Race results or event page; keep for community and backlinks
+https://runivore.com/taipei-backyard-ultra-january-11-2025/,Taipei Backyard Ultra - January 11 2025,366,5272,11,1,all-fields,Keep,Race results or event page; keep for community and backlinks
+https://runivore.com/simple-race-timing-clipboard/,Simple Race Timing Clipboard,1,17,0,0,,Retain outside search,Race timing tool; rebuild as a separate app or drop
+https://runivore.com/taipei-backyard-ultra-results-2025/,Taipei Backyard Ultra 2025 Results,0,42,0,0,,Keep,Race results or event page; keep for community and backlinks
+https://runivore.com/taipei-backyard-ultra-participants-2025/,Taipei Backyard Ultra 2025 Participants,0,19,0,0,,Retain outside search,Participant list with personal names; noindex or drop
+https://runivore.com/testing-embeds/,testing-embeds,0,0,0,0,,Remove,Test page for embeds; no public purpose
+https://runivore.com/bts2025-registration/,Beat the Sunset 2025 Registration,8,464,0,0,,Retain outside search,Past event registration form; archive or drop
+https://runivore.com/bts2025-participants/,Beat the Sunset 2025 Participants,0,0,0,0,,Retain outside search,Participant list with personal names; noindex or drop
+https://runivore.com/bts2025-results/,Beat the Sunset 2025 Results,3,116,0,0,,Keep,Race results or event page; keep for community and backlinks
+https://runivore.com/secret-expense-tracking-page/,Secret Expense Tracking Page,0,5,0,0,data-del,Remove,Private expense tool; must not be public on the new site
+https://runivore.com/taipei-backyard-ultra-results-2026/,Taipei Backyard Ultra 2026 Results,9,451,5,0,,Keep,Race results or event page; keep for community and backlinks
+https://runivore.com/testing/,testing,0,0,0,0,,Remove,Test page
+https://runivore.com/can-you-beat-eliud-kipchoge-in-a-marathon-probability-calculator/,Can You Beat Eliud Kipchoge in a Marathon - Probability Calculator,2,1082,1,2,,Improve,Interactive calculator; rebuild as a component
+https://runivore.com/elementor-222524/,,5,187,0,,,Merge,Not in export but has search clicks; likely an old results page
+https://runivore.com/BackyardUltra-GroupRegistration2025.xlsx,,2,13,0,,,Remove,Registration spreadsheet in site root; should not be public
