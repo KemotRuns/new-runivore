@@ -47,7 +47,7 @@ Prepared 2026-12-11 from the WordPress export of 2026-12-11 and Search Console e
 
 ## Decisions needed from you
 
-1. **Hub URLs:** new hubs at `/reviews/`, `/nutrition/`, `/training/`, `/races/`, `/interviews/` with the old `/category/` URLs 301ing to them, or keep `/category/...` URLs as the hubs.
+1. **Hub URLs (decided Dec 11: new hubs, /category/ pages 301 to them):** new hubs at `/reviews/`, `/nutrition/`, `/training/`, `/races/`, `/interviews/` with the old `/category/` URLs 301ing to them, or keep `/category/...` URLs as the hubs.
 2. **Running in Taiwan:** only 5 posts fit it (1,197 clicks). Fold them into Races and Community, or keep it as a small hub because it suits the brand.
 3. **Training and inspiration:** 49 posts with 404 clicks. Keep them as one Training hub, or set the inspiration posts apart.
 4. **Overlap pairs:** merge the two Maurten Hydrogel reviews and the two UCAN Edge reviews into one each, or keep both and cross-link them. The full list of 11 pairs is in `internal-linking.md`.
@@ -56,6 +56,10 @@ Prepared 2026-12-11 from the WordPress export of 2026-12-11 and Search Console e
 7. **Chinese content:** WPML records Chinese translation status on about 530 items, but no Chinese URLs show in Search Console. Is there a live Chinese version to keep? Two 2017 posts also have Chinese slugs with English titles.
 8. **Removal list:** approve the 4 page removals (two test pages, the Elementor welcome draft, the expense page) and the 4 unmatched Search Console URLs for 410.
 9. **About page:** move `/about-us-2/` to `/about/` with a 301, or keep the old slug.
+
+## Decisions log
+
+- 2026-12-11: Hub URLs. Tom chose new hubs at `/reviews/`, `/nutrition/`, `/training/`, `/races/` and `/interviews/`. Old `/category/` URLs 301 to them, as drafted in `redirect-map-draft.csv`.
 
 ## Access gaps
 
