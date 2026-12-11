@@ -50,28 +50,27 @@ None of the top revenue pages are in the header, footer or a repeated block.
 
 54 more posts have only 1 or 2 internal links.
 
-## Proposed topic hubs (from the archive, for your decision)
+## Topic hubs (decided 2026-12-11)
 
 | Hub | Posts | Clicks (16 mo) |
 |---|---|---|
 | Reviews | 87 | 23179 |
-| Races and Community | 33 | 4258 |
+| Races and Community | 38 | 5455 |
 | Nutrition and Fueling | 23 | 1538 |
-| Running in Taiwan | 5 | 1197 |
 | Interviews | 26 | 440 |
 | Training | 49 | 404 |
 
-Reviews carries the site. Running in Taiwan is too small to stand alone (see decision 2 in README). The topic for each post is in the `proposed_topic` column of `url-inventory.csv`.
+Reviews carries the site. Running in Taiwan posts fold into Races and Community, and inspiration posts sit in Training. The topic for each post is in the `proposed_topic` column of `url-inventory.csv`.
 
 ## Linking plan
 
-1. **Header and footer:** replace Tuesday Night LSD and Volunteer in the sitewide menu with the hubs (Reviews, Nutrition, Training, Races, Interviews). Keep About, Contact, Privacy and Terms in the footer only. Tuesday Night LSD and Volunteer move to the Races and Community hub.
+1. **Header and footer:** replace Tuesday Night LSD and Volunteer in the sitewide menu with the hubs (Reviews, Nutrition, Training, Races and Community, Interviews). Keep About, Contact, Privacy and Terms in the footer only. Tuesday Night LSD and Volunteer move to the Races and Community hub.
 2. **Hub pages:** each hub lists every article in it, grouped by product type for Reviews (gels, chews, bars, drinks, electrolytes), with the top earners featured at the top.
 3. **Article template:** every article links to its hub in the breadcrumb, and ends with 3 to 5 related articles chosen from the same hub and product type. This alone gives every post at least 4 internal links and removes the orphans.
 4. **Comparison pages as connectors:** the comparison and "best of" articles (SiS vs Maurten vs Huma, calorie and caffeine comparison, best gels of 2023, best gels for ultras) link to every product review they mention, and each review links back to the comparison.
 5. **Contextual links for the top earners:** `internal-link-suggestions.csv` lists, for each of the top 25 pages, five same-topic articles that do not link to it yet. Add those links in the article text during the content import.
 6. **Remove the repeated blocks:** the in-content homepage link and the repeated Honey Stinger promo should become template elements (or go), so the link count reflects real editorial links.
-7. **Overlapping pairs cross-link** until you decide whether to merge them:
+7. **Overlapping pairs:** the Maurten Hydrogel and UCAN Edge pairs merge (decided). The others stay separate and cross-link:
 
 - `/32gi-sports-chews-raspberry-lime-review/` (12 clicks) and `/comparison-gu-energy-chews-vs-32gi-sports-chews/` (24 clicks)
 - `/all-natural-energy-gels/` (10 clicks) and `/review-huma-all-natural-energy-gels/` (304 clicks)

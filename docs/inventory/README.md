@@ -7,7 +7,7 @@ Prepared 2026-12-11 from the WordPress export of 2026-12-11 and Search Console e
 | File | What it holds |
 |---|---|
 | `url-inventory.csv` | 2,390 URLs: every post, page, category, tag and media file in the export, plus 47 URLs Google knows that the export does not. Joined with clicks, impressions, average position, external and internal links, URL variants, Yoast fields, Elementor and embed flags, a proposed topic hub, outcome, reason and redirect target. |
-| `redirect-map-draft.csv` | 115 proposed 301s: slug typos, old slugs, category and tag archives to hubs, two Elementor duplicates. |
+| `redirect-map-draft.csv` | 118 proposed 301s, with chains flattened: slug typos, old slugs, category and tag archives to hubs, two Elementor duplicates. |
 | `operational-pages.csv` | 22 testing, utility, registration, participant, results and tool URLs, reviewed separately. |
 | `internal-link-suggestions.csv` | Top 25 pages by clicks, how many internal links Google sees today, and five same-topic articles that should link to each. |
 | `internal-linking.md` | The internal link analysis and the hub linking plan. |
@@ -36,8 +36,8 @@ Prepared 2026-12-11 from the WordPress export of 2026-12-11 and Search Console e
 
 | Type | Keep | Improve | Merge (301) | Retain outside search | Remove |
 |---|---|---|---|---|---|
-| Posts (223) | 178 | 45 | 0 | 0 | 0 |
-| Pages (27) | 14 | 2 | 1 | 6 | 4 |
+| Posts (223) | 176 | 45 | 2 | 0 | 0 |
+| Pages (27) | 14 | 1 | 2 | 2 | 8 |
 | Categories (12) | | | 11 | | 1 |
 | Tags (60) | | | 60 | | |
 | URLs only in Search Console (46) | | | 42 | | 4 |
@@ -45,9 +45,9 @@ Prepared 2026-12-11 from the WordPress export of 2026-12-11 and Search Console e
 
 "Improve" means 30,000 or more impressions with a click rate under 1.5%: a better title, description, update date and internal links should lift clicks without a rewrite. No post is proposed for removal: only 2 posts have zero impressions, and without analytics there is no evidence that any post gets no traffic.
 
-## Decisions needed from you
+## Decisions (all settled 2026-12-11, see log below)
 
-1. **Hub URLs (decided Dec 11: new hubs, /category/ pages 301 to them):** new hubs at `/reviews/`, `/nutrition/`, `/training/`, `/races/`, `/interviews/` with the old `/category/` URLs 301ing to them, or keep `/category/...` URLs as the hubs.
+1. **Hub URLs:** new hubs at `/reviews/`, `/nutrition/`, `/training/`, `/races/`, `/interviews/` with the old `/category/` URLs 301ing to them, or keep `/category/...` URLs as the hubs.
 2. **Running in Taiwan:** only 5 posts fit it (1,197 clicks). Fold them into Races and Community, or keep it as a small hub because it suits the brand.
 3. **Training and inspiration:** 49 posts with 404 clicks. Keep them as one Training hub, or set the inspiration posts apart.
 4. **Overlap pairs:** merge the two Maurten Hydrogel reviews and the two UCAN Edge reviews into one each, or keep both and cross-link them. The full list of 11 pairs is in `internal-linking.md`.
@@ -56,10 +56,6 @@ Prepared 2026-12-11 from the WordPress export of 2026-12-11 and Search Console e
 7. **Chinese content:** WPML records Chinese translation status on about 530 items, but no Chinese URLs show in Search Console. Is there a live Chinese version to keep? Two 2017 posts also have Chinese slugs with English titles.
 8. **Removal list:** approve the 4 page removals (two test pages, the Elementor welcome draft, the expense page) and the 4 unmatched Search Console URLs for 410.
 9. **About page:** move `/about-us-2/` to `/about/` with a 301, or keep the old slug.
-
-## Decisions log
-
-- 2026-12-11: Hub URLs. Tom chose new hubs at `/reviews/`, `/nutrition/`, `/training/`, `/races/` and `/interviews/`. Old `/category/` URLs 301 to them, as drafted in `redirect-map-draft.csv`.
 
 ## Access gaps
 

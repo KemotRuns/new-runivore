@@ -38,7 +38,7 @@ def hub(r):
             return 'Races and Community'
         return 'Races and Community'
     if re.search(r'taipei|taiwan|formosa|tuesday-night', s):
-        return 'Running in Taiwan'
+        return 'Races and Community'  # decided 2026-12-11: Running in Taiwan folds into this hub
     if 'review' in s or 'reivew' in s or 'reviews' in c:
         return 'Reviews'
     if c & {'energygels', 'protein', 'running-and-superfoods'} or re.search(r'gel|fuel|carb|protein|nutrition|electrolyte|caffeine|eat|drink|bar', s):
@@ -69,7 +69,7 @@ for i, u1 in enumerate(posts):
             overlap[u1].add(u2); overlap[u2].add(u1)
 dupe = {}  # no automatic article merges: overlap pairs go to Tom as decisions
 HUBS = {'Reviews': H + '/reviews/', 'Nutrition and Fueling': H + '/nutrition/', 'Training': H + '/training/',
-        'Running in Taiwan': H + '/running-in-taiwan/', 'Interviews': H + '/interviews/', 'Races and Community': H + '/races/'}
+'Interviews': H + '/interviews/', 'Races and Community': H + '/races/'}
 pub_posts = [r for r in W['items'] if r['type'] == 'post' and r['status'] == 'publish']
 def majority(key):
     m = collections.defaultdict(collections.Counter)
@@ -83,6 +83,18 @@ cat_hub = {'advice': 'Training', 'energygels': 'Nutrition and Fueling', 'inspira
            'running-and-superfoods': 'Nutrition and Fueling', 'running-tips': 'Training', 'ultramission': 'Races and Community',
            'workouts': 'Training', 'uncategorized': ''}
 rows, redirects, ops = [], [], []
+# Tom's decisions, 2026-12-11
+DROP = 'Decided Dec 11: drop from the new site (410)'
+DECIDED = {
+    'review-what-is-maurten-hydrogel-the-no-nonsense-energy-gel': ('Merge', H + '/review-energygels-maurten-hydrogel/', 'Decided Dec 11: merge the Maurten Hydrogel pair into the stronger review'),
+    'review-energy-gel-ucan-edge': ('Merge', H + '/review-ucan-edge-energy-gel-livsteady/', 'Decided Dec 11: merge the UCAN Edge pair into the stronger review'),
+    'about-us-2': ('Merge', H + '/about/', 'Decided Dec 11: About page moves to /about/'),
+    'secret-expense-tracking-page': ('Remove', '', DROP), 'bts2025-participants': ('Remove', '', DROP),
+    'taipei-backyard-ultra-participants-2025': ('Remove', '', DROP), 'simple-race-timing-clipboard': ('Remove', '', DROP),
+    'ai-running-coach': ('Remove', '', DROP), 'BackyardUltra-GroupRegistration2025.xlsx': ('Remove', '', DROP),
+    'volunteer': ('Improve', '', 'Decided Dec 11: rebuild the volunteer form with a new form service'),
+    'can-you-beat-eliud-kipchoge-in-a-marathon-probability-calculator': ('Improve', '', 'Decided Dec 11: rebuild the calculator as a component'),
+}
 upload_refs = collections.Counter()
 for r in W['items']:
     if r['status'] == 'publish':
@@ -196,11 +208,24 @@ for u, v in R.items():
         'scripts': src.get('scripts', ''), 'shortcodes': '|'.join(src.get('shortcodes', [])), 'elementor_toc': 'yes' if src.get('toc') else '',
         'outcome': outcome, 'reason': reason, 'redirect_to': target,
     })
+    if slug in DECIDED:
+        outcome, target, reason = DECIDED[slug]
+        rows[-1].update(outcome=outcome, redirect_to=target, reason=reason)
     if target:
         redirects.append((u, target, '301', reason))
 
 order = ['page', 'post', 'post-draft', 'page-draft', 'category', 'tag', 'gsc-only', 'file', 'attachment-file-legacy', 'attachment-file']
 rows.sort(key=lambda x: (order.index(x['kind']), -x['gsc_clicks_16m'], -x['gsc_impressions_16m'], x['url']))
+with open(f'{out}/url-inventory.csv', 'w', newline='') as f:
+    w = csv.DictWriter(f, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
+# flatten redirect chains so every source points at its final URL
+final = {a: b for a, b, *_ in redirects}
+def resolve(u, seen=()):
+    return resolve(final[u], seen + (u,)) if u in final and u not in seen else u
+redirects = [(a, resolve(b), c, d) for a, b, c, d in redirects]
+for x in rows:
+    if x['redirect_to']:
+        x['redirect_to'] = resolve(x['redirect_to'])
 with open(f'{out}/url-inventory.csv', 'w', newline='') as f:
     w = csv.DictWriter(f, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
 with open(f'{out}/redirect-map-draft.csv', 'w', newline='') as f:

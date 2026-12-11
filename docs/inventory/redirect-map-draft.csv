@@ -1,4 +1,5 @@
 from,to,status,reason
+https://runivore.com/about-us-2/,https://runivore.com/about/,301,Decided Dec 11: About page moves to /about/
 https://runivore.com/are-energy-gels-bad-for-/,https://runivore.com/are-energy-gels-bad-for-you/,301,Misspelled or old slug that shows impressions; 301 to the live article
 https://runivore.com/best-energy-gels-for-ultramarathons/,https://runivore.com/the-best-energy-gels-for-ultramarathons/,301,Misspelled or old slug that shows impressions; 301 to the live article
 https://runivore.com/best-tasting-energy-gels-gu-hammer/,https://runivore.com/review-best-tasting-energy-gels-gu-hammer/,301,Misspelled or old slug that shows impressions; 301 to the live article
@@ -33,13 +34,15 @@ https://runivore.com/review-energy-gel-sis-beta-fuel-sis-go-isotonic/,https://ru
 https://runivore.com/review-energy-gel-sis-go-isotonic-vs-beta-fuel/,https://runivore.com/review-energy-gel-sis-beta-fuel-vs-go-isotonic/,301,Misspelled or old slug that shows impressions; 301 to the live article
 https://runivore.com/review-energy-gel-sis-go-isotonic-vs-sis-beta-fuel-runivores/,https://runivore.com/review-energy-gel-sis-beta-fuel-vs-go-isotonic/,301,Misspelled or old slug that shows impressions; 301 to the live article
 https://runivore.com/review-energy-gel-sis-go-isotonic-vs-sis-beta-fuel/,https://runivore.com/review-energy-gel-sis-beta-fuel-vs-go-isotonic/,301,Misspelled or old slug that shows impressions; 301 to the live article
+https://runivore.com/review-energy-gel-ucan-edge/,https://runivore.com/review-ucan-edge-energy-gel-livsteady/,301,Decided Dec 11: merge the UCAN Edge pair into the stronger review
 https://runivore.com/review-gu-liquidenergy-drinkableenergyforrunners/,https://runivore.com/review-guliquidenergy-drinkableenergyforrunners/,301,Misspelled or old slug that shows impressions; 301 to the live article
 https://runivore.com/review-lunabar-lemonszest/,https://runivore.com/review-energybar-lunabar-lemonszest/,301,Misspelled or old slug that shows impressions; 301 to the live article
 https://runivore.com/review-sis-isotonic-energy-gel/,https://runivore.com/review-what-is-sis-isotonic-energy-gel/,301,Misspelled or old slug that shows impressions; 301 to the live article
-https://runivore.com/review-u-can-edge-energy-gel-ucan-edge/,https://runivore.com/review-energy-gel-ucan-edge/,301,Misspelled or old slug that shows impressions; 301 to the live article
-https://runivore.com/review-what-is-hydrogel-the-no-nonsense-energy-gel/,https://runivore.com/review-what-is-maurten-hydrogel-the-no-nonsense-energy-gel/,301,Misspelled or old slug that shows impressions; 301 to the live article
+https://runivore.com/review-u-can-edge-energy-gel-ucan-edge/,https://runivore.com/review-ucan-edge-energy-gel-livsteady/,301,Misspelled or old slug that shows impressions; 301 to the live article
+https://runivore.com/review-what-is-hydrogel-the-no-nonsense-energy-gel/,https://runivore.com/review-energygels-maurten-hydrogel/,301,Misspelled or old slug that shows impressions; 301 to the live article
 https://runivore.com/review-what-is-isotonic-energy-gel-hype-or-real-deal/,https://runivore.com/review-what-is-sis-isotonic-energy-gel/,301,Misspelled or old slug that shows impressions; 301 to the live article
 https://runivore.com/review-what-is-isotonic-energy-gel/,https://runivore.com/review-what-is-sis-isotonic-energy-gel/,301,Misspelled or old slug that shows impressions; 301 to the live article
+https://runivore.com/review-what-is-maurten-hydrogel-the-no-nonsense-energy-gel/,https://runivore.com/review-energygels-maurten-hydrogel/,301,Decided Dec 11: merge the Maurten Hydrogel pair into the stronger review
 https://runivore.com/review-what-is-sis-isot-energy-gel/,https://runivore.com/review-what-is-sis-isotonic-energy-gel/,301,Misspelled or old slug that shows impressions; 301 to the live article
 https://runivore.com/review-what-is-sis-isotnis-energy-gel/,https://runivore.com/review-what-is-sis-isotonic-energy-gel/,301,Misspelled or old slug that shows impressions; 301 to the live article
 https://runivore.com/review-what-is-sis-isotonic-energy-gel-hype-or-real-deal/,https://runivore.com/review-what-is-sis-isotonic-energy-gel/,301,Misspelled or old slug that shows impressions; 301 to the live article
@@ -47,8 +50,8 @@ https://runivore.com/review-what-is-sis-isotonic-energy-gel-review/,https://runi
 https://runivore.com/review-what-is-sis-isotonic-gel/,https://runivore.com/review-what-is-sis-isotonic-energy-gel/,301,Misspelled or old slug that shows impressions; 301 to the live article
 https://runivore.com/runners-and-their-workouts-12-x-400m-track-workout-2/,https://runivore.com/runners-and-their-workouts-alix-slayton-12-x-400m-track-workout-2/,301,Misspelled or old slug that shows impressions; 301 to the live article
 https://runivore.com/tag/32gi/,https://runivore.com/races/,301,"Tag archive (1 posts, 0 impressions); 301 to its topic hub"
-https://runivore.com/tag/400m-track/,https://runivore.com/running-in-taiwan/,301,"Tag archive (1 posts, 0 impressions); 301 to its topic hub"
-https://runivore.com/tag/best-tracks-in-taipei/,https://runivore.com/running-in-taiwan/,301,"Tag archive (1 posts, 0 impressions); 301 to its topic hub"
+https://runivore.com/tag/400m-track/,https://runivore.com/races/,301,"Tag archive (1 posts, 0 impressions); 301 to its topic hub"
+https://runivore.com/tag/best-tracks-in-taipei/,https://runivore.com/races/,301,"Tag archive (1 posts, 0 impressions); 301 to its topic hub"
 https://runivore.com/tag/beta-fuel/,https://runivore.com/races/,301,"Tag archive (1 posts, 0 impressions); 301 to its topic hub"
 https://runivore.com/tag/chia-seeds/,https://runivore.com/reviews/,301,"Tag archive (1 posts, 0 impressions); 301 to its topic hub"
 https://runivore.com/tag/clif/,https://runivore.com/reviews/,301,"Tag archive (1 posts, 0 impressions); 301 to its topic hub"
@@ -93,8 +96,8 @@ https://runivore.com/tag/rewatchables/,https://runivore.com/training/,301,"Tag a
 https://runivore.com/tag/runivore/,https://runivore.com/reviews/,301,"Tag archive (7 posts, 0 impressions); 301 to its topic hub"
 https://runivore.com/tag/running-entertainment/,https://runivore.com/training/,301,"Tag archive (1 posts, 0 impressions); 301 to its topic hub"
 https://runivore.com/tag/running-fuel/,https://runivore.com/reviews/,301,"Tag archive (1 posts, 0 impressions); 301 to its topic hub"
-https://runivore.com/tag/running-in-taipei/,https://runivore.com/running-in-taiwan/,301,"Tag archive (1 posts, 0 impressions); 301 to its topic hub"
-https://runivore.com/tag/running-in-taiwan/,https://runivore.com/running-in-taiwan/,301,"Tag archive (1 posts, 0 impressions); 301 to its topic hub"
+https://runivore.com/tag/running-in-taipei/,https://runivore.com/races/,301,"Tag archive (1 posts, 0 impressions); 301 to its topic hub"
+https://runivore.com/tag/running-in-taiwan/,https://runivore.com/races/,301,"Tag archive (1 posts, 0 impressions); 301 to its topic hub"
 https://runivore.com/tag/running-podcast/,https://runivore.com/training/,301,"Tag archive (1 posts, 0 impressions); 301 to its topic hub"
 https://runivore.com/tag/running/,https://runivore.com/reviews/,301,"Tag archive (5 posts, 0 impressions); 301 to its topic hub"
 https://runivore.com/tag/science-in-sport/,https://runivore.com/races/,301,"Tag archive (1 posts, 0 impressions); 301 to its topic hub"
@@ -104,7 +107,7 @@ https://runivore.com/tag/sports-fuel/,https://runivore.com/reviews/,301,"Tag arc
 https://runivore.com/tag/sports-nutrition/,https://runivore.com/reviews/,301,"Tag archive (8 posts, 0 impressions); 301 to its topic hub"
 https://runivore.com/tag/stomach-friendly/,https://runivore.com/reviews/,301,"Tag archive (1 posts, 0 impressions); 301 to its topic hub"
 https://runivore.com/tag/this-american-life/,https://runivore.com/training/,301,"Tag archive (1 posts, 0 impressions); 301 to its topic hub"
-https://runivore.com/tag/track-and-field/,https://runivore.com/running-in-taiwan/,301,"Tag archive (1 posts, 0 impressions); 301 to its topic hub"
+https://runivore.com/tag/track-and-field/,https://runivore.com/races/,301,"Tag archive (1 posts, 0 impressions); 301 to its topic hub"
 https://runivore.com/tag/ultramarathon/,https://runivore.com/reviews/,301,"Tag archive (1 posts, 0 impressions); 301 to its topic hub"
 https://runivore.com/the-best-playlists-on-running/,https://runivore.com/the-best-podcasts-on-running/,301,Misspelled or old slug that shows impressions; 301 to the live article
 https://runivore.com/the-best-running-podcasts/,https://runivore.com/the-best-podcasts-on-running/,301,Misspelled or old slug that shows impressions; 301 to the live article
