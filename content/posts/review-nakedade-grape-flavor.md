@@ -5,7 +5,7 @@ publishedAt: "2024-09-24"
 author: "runivore-team"
 primaryTopic: "reviews"
 contentType: "review"
-productType: "other"
+productType: "electrolyte"
 tags: []
 heroImage: {"src":"https://runivore.com/wp-content/uploads/2024/09/NakedNutrition-nakedade-grapeflavor.jpg","alt":"Review: NAKEDADE Grape Flavored Electrolytes Powder"}
 legacy: {"wpId":222112,"wpUrl":"https://runivore.com/review-nakedade-grape-flavor/","redirectsFrom":[]}
