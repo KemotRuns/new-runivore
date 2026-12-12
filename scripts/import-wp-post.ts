@@ -24,6 +24,7 @@ const AUTHOR_MAP: Record<string, string> = {
   "Runivore Tom": "tomasz-hasinski",
   "Tomasz Hasinski": "tomasz-hasinski",
   "Cory Lewandowski": "cory",
+  "Amber": "amber",
 };
 // WordPress categories to the five topics (first match wins).
 const TOPIC_RULES: [RegExp, string][] = [
@@ -64,7 +65,21 @@ const redirects = fs.existsSync("data/redirects.csv")
 
 const td = new TurndownService({ headingStyle: "atx", codeBlockStyle: "fenced", bulletListMarker: "-" });
 td.use(gfm);
-td.remove(["script", "style", "iframe", "form", "noscript", "object", "embed"]);
+// Video and club widgets become plain links; other iframes are dropped.
+td.addRule("iframeLinks", {
+  filter: "iframe",
+  replacement: (_c, node) => {
+    const src = (node as HTMLElement).getAttribute("src") ?? "";
+    const yt = src.match(/youtube(?:-nocookie)?\.com\/embed\/([\w-]{6,})/);
+    if (yt) return `\n\n[Watch the video on YouTube](https://www.youtube.com/watch?v=${yt[1]})\n\n`;
+    const vimeo = src.match(/player\.vimeo\.com\/video\/(\d+)/);
+    if (vimeo) return `\n\n[Watch the video on Vimeo](https://vimeo.com/${vimeo[1]})\n\n`;
+    const strava = src.match(/strava\.com\/clubs\/([\w-]+)/);
+    if (strava) return `\n\n[See the ${strava[1]} club on Strava](https://www.strava.com/clubs/${strava[1]})\n\n`;
+    return "";
+  },
+});
+td.remove(["script", "style", "form", "noscript", "object", "embed"]);
 
 // TablePress tables: ids follow creation order, so table N is the Nth tablepress_table item.
 const tables = items
@@ -158,6 +173,7 @@ for (const arg of slugs) {
     .replace(/!\[[^\]]*\]\(([^)\s]+)\)\n*/, (img, src: string) =>
       heroBase && src.replace(/^https?:/, "").replace(/-\d+x\d+(?=\.\w+$)/, "").replace(/\.\w+$/, "") === heroBase ? "" : img,
     ) // drop the first image when it repeats the hero image
+    .replace(/\[\]\([^)\s]+\)/g, "") // links left empty once their image is gone
     .replace(/\n{3,}/g, "\n\n")
     .trim();
   const front = Object.entries(fm)

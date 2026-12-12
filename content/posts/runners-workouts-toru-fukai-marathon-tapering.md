@@ -8,7 +8,7 @@ contentType: "interview"
 productType: null
 tags: []
 heroImage: {"src":"https://runivore.com/wp-content/uploads/2017/12/24323978_1967954900159697_34106507_o.jpg","alt":"Runners & Workouts: Toru Fukai – Marathon Tapering"}
-legacy: {"wpId":207074,"wpUrl":"https://runivore.com/%e8%b7%91%e8%80%85%e8%88%87%e8%a8%93%e7%b7%b4%e8%8f%9c%e5%96%ae-%e6%b7%b1%e4%ba%95%e4%ba%a8-%ef%bc%8d-pb-%e9%a6%ac%e6%8b%89%e6%9d%be%e7%9a%84%e8%b3%bd%e5%89%8d%e8%aa%bf%e6%95%b4-2/","redirectsFrom":[]}
+legacy: {"wpId":207074,"wpUrl":"https://runivore.com/runners-workouts-toru-fukai-marathon-tapering/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
 
