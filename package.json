@@ -6,8 +6,9 @@
     "dev": "next dev",
     "validate": "tsx scripts/validate-content.ts",
     "redirects": "tsx scripts/build-redirects.ts",
+    "robots": "tsx scripts/build-robots.ts",
     "typecheck": "tsc --noEmit",
-    "prebuild": "npm run validate && npm run redirects",
+    "prebuild": "npm run validate && npm run redirects && npm run robots",
     "build": "next build",
     "import:wp": "tsx scripts/import-wp-post.ts"
   },

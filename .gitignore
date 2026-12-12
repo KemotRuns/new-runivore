@@ -2,6 +2,8 @@ node_modules/
 .next/
 out/
 public/_redirects
+public/robots.txt
+public/_headers
 *.tsbuildinfo
 next-env.d.ts
 .env*

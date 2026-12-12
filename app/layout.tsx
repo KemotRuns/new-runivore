@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import { Footer, Header } from "@/components/SiteChrome";
+import { ALLOW_INDEXING } from "@/lib/indexing";
 import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://runivore.com"),
   title: { default: "Runivore: Reviews, Interviews, and Advice for Runners by Runners", template: "%s | Runivore" },
   description: "Independent reviews of energy gels, bars, drinks and electrolytes, plus interviews and advice for runners.",
+  robots: ALLOW_INDEXING ? undefined : { index: false, follow: false },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
