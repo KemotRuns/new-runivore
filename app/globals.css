@@ -1,7 +1,7 @@
 :root {
-  --ground: #f7f6f2; --surface: #ffffff; --ink: #16181b; --muted: #5b6168; --body: #3d4248;
-  --line: #dedbd3; --slot: #e9e6de; --brand: #ed2124; --brand-strong: #c41a1e; --brand-dark: #9e1418;
-  --sponsor: #ffe08a; --sponsor-bg: #fffbeb;
+  --ground: #f7f6f2; --surface: #ffffff; --ink: #3e3a39; --muted: #5b6168; --body: #3d4248;
+  --line: #dedbd3; --slot: #e9e6de; --brand: #ed2124; --brand-yellow: #fcec21; --brand-strong: #c41a1e; --brand-dark: #9e1418;
+  --sponsor: #fcec21; --sponsor-bg: #fffde6;
   --head: "Space Grotesk", system-ui, sans-serif; --text: Inter, system-ui, sans-serif;
 }
 * { box-sizing: border-box; }
@@ -18,6 +18,7 @@ img { max-width: 100%; height: auto; }
 .btn-outline { border: 1.5px solid var(--ink); color: var(--ink); padding: 11.5px 22px; border-radius: 6px; font-weight: 600; }
 
 .site-header { background: var(--surface); border-bottom: 1px solid var(--line); }
+.site-header::before { content: ""; display: block; height: 4px; background: linear-gradient(90deg, var(--brand), var(--brand-yellow)); }
 .site-header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; padding-top: 14px; padding-bottom: 14px; }
 .logo { display: block; line-height: 0; }
 .logo img { display: block; height: 40px; width: auto; }
@@ -26,7 +27,11 @@ img { max-width: 100%; height: auto; }
 .newsletter-btn { background: var(--brand-strong); color: #fff; padding: 11px 18px; border-radius: 6px; font-weight: 600; font-size: 15px; }
 .newsletter-btn:hover { color: #fff; }
 
-.site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px 32px; padding-top: 32px; padding-bottom: 48px; font-size: 14px; color: var(--muted); }
+.site-footer { background: var(--ink); color: #d9d6d3; margin-top: 48px; }
+.site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px 32px; padding-top: 40px; padding-bottom: 48px; font-size: 14px; }
+.site-footer .footer-logo { display: block; height: 56px; width: auto; margin-bottom: 14px; }
+.site-footer a { color: #fff; }
+.site-footer a:hover { color: var(--brand-yellow); }
 .site-footer nav { display: flex; flex-wrap: wrap; gap: 8px 24px; }
 
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; }

@@ -6,7 +6,7 @@ export function Header() {
     <header className="site-header">
       <div className="wrap">
         <Link href="/" className="logo">
-          <img src="/brand/runivore-logo.png" alt="Runivore" width={180} height={40} />
+          <img src="/brand/runivore-wordmark.svg" alt="Runivore" width={180} height={40} />
         </Link>
         <nav aria-label="Main" className="main-nav">
           {TOPICS.map((t) => (
@@ -28,7 +28,10 @@ export function Footer() {
   return (
     <footer className="site-footer" id="newsletter">
       <div className="wrap">
-        <span>Runivore · Based in Taipei, Taiwan and Wilmington, North Carolina</span>
+        <div>
+          <img className="footer-logo" src="/brand/runivore-logo-white.svg" alt="Runivore: Eat superfoods and run" width={200} height={56} />
+          <span>Based in Taipei, Taiwan and Wilmington, North Carolina</span>
+        </div>
         <nav aria-label="Footer">
           <Link href="/about/">About</Link>
           <Link href="/contact-us/">Contact</Link>
