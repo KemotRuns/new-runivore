@@ -79,8 +79,8 @@ Runivore will publish paid product advertorials. Rules the build enforces:
 
 - `contentType: advertorial` needs a `sponsor`; the build fails without one.
 - Every card and page shows a yellow **Sponsored** label, plus a top bar "Sponsored · Paid partnership with [Brand]".
-- A disclosure box sits above the article body. Default wording (to agree): "[Brand] paid for this article. It is not one of our independent reviews and is not ranked alongside them. Links to [Brand] are sponsored links."
-- Byline is "Runivore Partner Content", not a team member, unless Tom decides otherwise.
+- A disclosure box sits above the article body. Default wording (confirmed by Tom, Dec 12, 2026): "[Brand] paid for this article. It is not one of our independent reviews and is not ranked alongside them. Links to [Brand] are sponsored links."
+- Byline is "Runivore Partner Content" (confirmed by Tom).
 - Sponsor links get `rel="sponsored"`.
 - Advertorials never count toward Most read, review rankings, "Start here" picks or the related-reviews block; they appear in a separate "From our partners" slot.
 - They stay in the sitemap and are indexable, with Article schema and no review/rating schema.
@@ -99,5 +99,4 @@ Most visitors come from the US and other English-speaking countries, so the site
 
 - Logo: previews use a text wordmark until the real logo arrives.
 - Newsletter and form services: not chosen yet.
-- Advertorial disclosure wording and byline: proposed above, to confirm.
 - Look: one direction is shown (off-white ground, dark ink, orange and green accents, Space Grotesk headings, Inter body).
