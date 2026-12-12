@@ -70,7 +70,7 @@ Designed for those long days out on the trail or road, the Rocket Fuel recipe pa
 
 #### Ingredients:
 
--   500 g maltodextrin ([search for plain maltodextrins online](<http://\<a target="_blank" href="https://www.amazon.com/gp/search?ie=UTF8&tag=runivore-20&linkCode=ur2&linkId=ffe87ca0039bd39d5b79551132a772d3&camp=1789&creative=9325&index=hpc&keywords=maltodextrin"\>Maltodextrin\</a\>>))
+-   500 g maltodextrin ([search for plain maltodextrins online](https://www.amazon.com/gp/search?ie=UTF8&tag=runivore-20&linkCode=ur2&linkId=ffe87ca0039bd39d5b79551132a772d3&camp=1789&creative=9325&index=hpc&keywords=maltodextrin))
 -   120 g MCT powder (ensure you get the powder, not the liquid form for better stomach tolerance)
 -   100 g fructose
 -   5 g table salt (for essential sodium)
