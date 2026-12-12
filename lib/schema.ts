@@ -17,7 +17,7 @@ const isoDate = z.union([z.string(), z.date()]).transform((v, ctx) => {
 export const postSchema = z
   .object({
     title: z.string().min(1),
-    slug: z.string().regex(/^[a-z0-9][a-z0-9-]*$/, "lowercase letters, digits and hyphens"),
+    slug: z.string().regex(/^[a-z0-9][a-z0-9_-]*$/, "lowercase letters, digits, hyphens and underscores (kept from old URLs)"),
     description: z.string().max(160).optional(),
     publishedAt: isoDate,
     updatedAt: isoDate.nullable().optional(),

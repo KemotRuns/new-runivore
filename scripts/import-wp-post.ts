@@ -62,6 +62,22 @@ const td = new TurndownService({ headingStyle: "atx", codeBlockStyle: "fenced", 
 td.use(gfm);
 td.remove(["script", "style", "iframe", "form", "noscript", "object", "embed"]);
 
+// TablePress tables: ids follow creation order, so table N is the Nth tablepress_table item.
+const tables = items
+  .filter((it) => tag(it, "wp:post_type") === "tablepress_table")
+  .sort((a, b) => Number(tag(a, "wp:post_id")) - Number(tag(b, "wp:post_id")));
+const esc = (v: string) => v.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+function tableHtml(n: number) {
+  const it = tables[n - 1];
+  if (!it) return "";
+  const rows: string[][] = JSON.parse(tag(it, "content:encoded"));
+  const cell = (v: string, t: string) => `<${t}>${esc(v.replace(/<[^>]+>/g, "")).replace(/\n/g, " ")}</${t}>`;
+  const [head, ...rest] = rows;
+  return `<table><thead><tr>${head.map((v) => cell(v, "th")).join("")}</tr></thead><tbody>${rest
+    .map((r) => `<tr>${r.map((v) => cell(v, "td")).join("")}</tr>`)
+    .join("")}</tbody></table>`;
+}
+
 function autop(html: string) {
   if (/<p[\s>]/i.test(html)) return html;
   return html
@@ -74,6 +90,7 @@ function clean(html: string) {
   return autop(
     html
       .replace(/<!--[\s\S]*?-->/g, "")
+      .replace(/\[table id=(\d+)[^\]]*\]/g, (_m, n: string) => tableHtml(Number(n)))
       .replace(/\[caption[^\]]*\]([\s\S]*?)\[\/caption\]/g, "<figure>$1</figure>")
       .replace(/\[\/?[a-z_-]+[^\]]*\]/gi, ""), // drop remaining shortcodes
   );
