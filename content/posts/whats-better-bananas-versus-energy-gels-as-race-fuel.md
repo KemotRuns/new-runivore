@@ -24,7 +24,7 @@ Let's start with the obvious, you should not consider bananas as a racing fuel u
 
 #### Banana nutrition profile as a racing fuel
 
-You can take a look at the [USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/1105073/nutrients) to get a complete picture of the nutrients contained in bananas. For our purpose we will be looking at the key ingredients that sports and nutrition scientists have determined are necessary in [today's energy gels](/whats-inside-energy-gels/). Specifically we'll take a look at the types and quantities of carbohydrates and electrolytes in bananas.
+You can take a look at the [USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/1105073/nutrients) to get a complete picture of the nutrients contained in bananas. For our purpose we will be looking at the key ingredients that sports and nutrition scientists have determined are necessary in [today's energy gels](/energy-gel-ingredients/). Specifically we'll take a look at the types and quantities of carbohydrates and electrolytes in bananas.
 
 ##### Carbohydrate profile and caloric density in bananas vs. energy gels
 

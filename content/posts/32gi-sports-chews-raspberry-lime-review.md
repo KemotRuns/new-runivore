@@ -13,7 +13,7 @@ legacy: {"wpId":217030,"wpUrl":"https://runivore.com/32gi-sports-chews-raspberry
 seo: {"title":null,"noindex":false}
 ---
 
-**32GI Sports Chews are [energy gel](/whats-inside-energy-gels/) alternatives that deliver 132 calories per packet. They also follow the company philosophy of providing steady low GI energy. The shape of the chews are pre-formatted so that they could be consumed in 4 smaller bites which are called blocks.** 
+**32GI Sports Chews are [energy gel](/energy-gel-ingredients/) alternatives that deliver 132 calories per packet. They also follow the company philosophy of providing steady low GI energy. The shape of the chews are pre-formatted so that they could be consumed in 4 smaller bites which are called blocks.** 
 
 My quick takeaway: The chews taste like jelly candy and the performance is on par with other [top gel products](/the-very-best-energy-gels-of-2022-based-on-sales-and-reviews/) I've tried. I like the fact that the chews retained their consistency throughout my four-hour run. Unlike traditional energy gels - the entire content comes out of the packet completely. After consumption, there was no sticky pack with gel residue on it lingering in your pocket.
 

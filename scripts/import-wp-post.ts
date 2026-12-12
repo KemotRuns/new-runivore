@@ -1,5 +1,5 @@
 // Converts WordPress posts from a WXR export into validated Markdown files.
-// Usage: npm run import:wp -- <export.xml> <slug> [<slug> ...]
+// Usage: npm run import:wp -- [--topic=<topic>] <export.xml> <slug> [<slug> ...]
 // The export itself is never committed. Raw HTML, scripts, iframes and shortcodes are dropped.
 import fs from "node:fs";
 import path from "node:path";
@@ -8,9 +8,12 @@ import TurndownService from "turndown";
 import { gfm } from "turndown-plugin-gfm";
 import { postSchema } from "../lib/schema";
 
-const [xmlPath, ...slugs] = process.argv.slice(2);
+// --topic=<topic> files every post in this run under one hub (the inventory's approved topic).
+const args = process.argv.slice(2);
+const forcedTopic = args.find((a) => a.startsWith("--topic="))?.slice(8);
+const [xmlPath, ...slugs] = args.filter((a) => !a.startsWith("--"));
 if (!xmlPath || !slugs.length) {
-  console.error("usage: npm run import:wp -- <export.xml> <slug> [<slug> ...]");
+  console.error("usage: npm run import:wp -- [--topic=<topic>] <export.xml> <slug> [<slug> ...]");
   process.exit(1);
 }
 
@@ -110,7 +113,7 @@ for (const slug of slugs) {
   if (!author) { console.error(`${slug}: author "${display}" is not mapped to a profile yet`); failed++; continue; }
   const cats = [...it.matchAll(/<category domain="category" nicename="([^"]+)">/g)].map((x) => x[1]).join(" ");
   const tags = [...it.matchAll(/<category domain="post_tag" nicename="[^"]+"><!\[CDATA\[([^\]]+)\]\]><\/category>/g)].map((x) => x[1]);
-  const topic = TOPIC_RULES.find(([r]) => r.test(cats))?.[1] ?? "training";
+  const topic = forcedTopic ?? TOPIC_RULES.find(([r]) => r.test(cats))?.[1] ?? "training";
   const productType = topic === "reviews" ? TYPE_RULES.find(([r]) => r.test(slug + " " + cats))?.[1] ?? "other" : null;
   const thumb = m._thumbnail_id ? byId.get(m._thumbnail_id) : undefined;
   const thumbMeta = thumb ? meta(thumb) : {};

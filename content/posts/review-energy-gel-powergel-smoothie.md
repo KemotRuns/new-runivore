@@ -57,7 +57,7 @@ Flavor-wise, I wouldn't say it tastes great, but it wasn't terrible. Due to the 
 
 ![](https://runivore.com/wp-content/uploads/2023/04/powersmoothie-225x300.jpg)
 
-I have reviewed two other products – [Precision PF 90](/review-energy-gel-precision-fuel-pf90/) and [Morinaga Wieder](/review-morinaga-wieder-in-jelly-not-a-bad-training-energy-gel/) – with resealable designs. Although this type of energy gel tends to be heavier in weight, I'm a big fan of the twist cap approach. You can"micro-dose" your energy gels, taking smaller sips frequently instead of [shocking your digestive system](/why-do-energy-gels-upset-your-stomach/) by [consuming a full gel all at once](/when-to-consume-energy-gels/).
+I have reviewed two other products – [Precision PF 90](/review-energy-gel-precision-fuel-pf90/) and [Morinaga Wieder](/review-morinaga-wieder-in-jelly-not-a-bad-training-energy-gel/) – with resealable designs. Although this type of energy gel tends to be heavier in weight, I'm a big fan of the twist cap approach. You can"micro-dose" your energy gels, taking smaller sips frequently instead of [shocking your digestive system](/why-do-energy-gels-upset-your-stomach/) by [consuming a full gel all at once](/when-to-take-energy-gels/).
 
 Due to PowerGel Smoothie's larger size, ensure it fits in your [fuel-carrying gear and apparel](/best-way-to-carry-energygels/).
 

@@ -17,7 +17,7 @@ Let's start with the bottom line - **energy gels are simply better than candy fo
 
 ### Nutrition content and digestion of energy gels vs candy
 
-As we summarized in our [energy gel ingredient](/whats-inside-energy-gels/) piece, the basic nutrients within energy gels are sugars - typically in the form of maltodextrin, glucose and fructose, electrolytes including sodium and potassium, and optionally there is also caffeine for that extra performance boost and amino acids for recovery. The sugars are meant to be easily consumed, digested, and distributed through your body.
+As we summarized in our [energy gel ingredient](/energy-gel-ingredients/) piece, the basic nutrients within energy gels are sugars - typically in the form of maltodextrin, glucose and fructose, electrolytes including sodium and potassium, and optionally there is also caffeine for that extra performance boost and amino acids for recovery. The sugars are meant to be easily consumed, digested, and distributed through your body.
 
 Let's see how the various types of candy compare to the gels:
 

@@ -51,7 +51,7 @@ Nothing outrageous here. After going through the product pages, I have to say Po
 -   Flavoring
 -   Preservatives (sodium benzoate, potassium sorbate)
 
-[Maltodextrin provides glucose, and fructose offers another pathway for the body](/whats-inside-energy-gels/) to produce energy during exercise.
+[Maltodextrin provides glucose, and fructose offers another pathway for the body](/energy-gel-ingredients/) to produce energy during exercise.
 
 I assume maltodextrin (glucose source) and fructose are the main ingredients for its "_C2MAX Dual Source Carb Mix_." I couldn't find the exact ratio of the two sugars, but it's typically 2:1 glucose : fructose or near 1:1 in energy gels I've tested before.
 

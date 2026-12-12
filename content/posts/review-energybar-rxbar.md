@@ -23,7 +23,7 @@ I recently tried their [Coconut Chocolate](https://shop.rxbar.com/shop/coconut-c
 
 ## Marketing claims
 
-Simple ingredients. The [ingredient list](/whats-inside-energy-gels/) is short but packed with nutritious natural foods. Both the individual ingredients and the actual bars are minimally processed with zero artificial additives. 
+Simple ingredients. The [ingredient list](/energy-gel-ingredients/) is short but packed with nutritious natural foods. Both the individual ingredients and the actual bars are minimally processed with zero artificial additives. 
 
 All the different flavors consist of 3-4 main components – egg whites, nuts, and dates, which are highlighted on the front of the package. 
 

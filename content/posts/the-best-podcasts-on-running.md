@@ -12,7 +12,7 @@ legacy: {"wpId":214944,"wpUrl":"https://runivore.com/the-best-podcasts-on-runnin
 seo: {"title":null,"noindex":false}
 ---
 
-We have provided much [advice on energy gels](/when-to-consume-energy-gels/) and how best to fuel your body, so let's switch it up and talk about "fuel for your mind." A little inspiration to get you laced up and out the door.
+We have provided much [advice on energy gels](/when-to-take-energy-gels/) and how best to fuel your body, so let's switch it up and talk about "fuel for your mind." A little inspiration to get you laced up and out the door.
 
 We love running and other forms of endurance sports. That's why we do it, to begin with. Still, at one time or another, we've all had to get through a long workout (especially on the dreadmill and cycling on a trainer) when motivation is low.
 

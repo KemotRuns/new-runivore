@@ -49,7 +49,7 @@ Regarding performance, I found the drink satisfactory in making me feel adequate
 
 #### Ingredients and nutritional facts
 
-Thumbs up to Honey Stinger for keeping the ingredient list short. Here is the label for your reference. Note that although they promote honey as the key ingredient in the marketing claim, it is actually [tapioca solids syrup](https://www.ingredientsnetwork.com/tapioca-syrup-prod1231291.html) that is the number one ingredient in the list ([you can read a little about how to interpret ingredient lists in our what's inside energy gel article](/whats-inside-energy-gels/)).
+Thumbs up to Honey Stinger for keeping the ingredient list short. Here is the label for your reference. Note that although they promote honey as the key ingredient in the marketing claim, it is actually [tapioca solids syrup](https://www.ingredientsnetwork.com/tapioca-syrup-prod1231291.html) that is the number one ingredient in the list ([you can read a little about how to interpret ingredient lists in our what's inside energy gel article](/energy-gel-ingredients/)).
 
 ##### Honey Stinger Rapid Hydration Mango Melon Nutrition info:
 

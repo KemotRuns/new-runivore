@@ -63,7 +63,7 @@ When I tested them separately before, I mistakenly thought the wrapper material 
 
 ## So who should use which one?
 
-The traditional rule of thumb is to [consume 1 g of carbohydrates per kg of body weight per hour](/when-to-consume-energy-gels/), meaning a 70 kg athlete should take in 70 g of carbohydrates hourly. Recent studies have further shown that the human body can absorb up to [90-120 g of carbohydrates per hour](https://www.mysportscience.com/post/120-grams-per-hour) for maximum athletic performance. However, it's not so straightforward in practice.
+The traditional rule of thumb is to [consume 1 g of carbohydrates per kg of body weight per hour](/when-to-take-energy-gels/), meaning a 70 kg athlete should take in 70 g of carbohydrates hourly. Recent studies have further shown that the human body can absorb up to [90-120 g of carbohydrates per hour](https://www.mysportscience.com/post/120-grams-per-hour) for maximum athletic performance. However, it's not so straightforward in practice.
 
 [Energy gels are essentially concentrated sugar water](/energy-gels-are-they-worth-it/), which is something you don't usually put in your digestive system. Too much carbohydrates and sugar too fast can overwhelm your stomach, causing gastrointestinal distress when you need to perform athletically. Here's everything you need to know on how [energy gels might cause an upset stomach](/why-do-energy-gels-upset-your-stomach/).
 
