@@ -36,8 +36,8 @@ export function Footer() {
           <Link href="/about/">About</Link>
           <Link href="/contact-us/">Contact</Link>
           <Link href="/about/#sponsored-content">Sponsored content policy</Link>
-          <Link href="/privacy-policy/">Privacy</Link>
-          <Link href="/terms-of-service/">Terms</Link>
+          <Link href="/privacy/">Privacy</Link>
+          <Link href="/terms/">Terms</Link>
         </nav>
       </div>
     </footer>
