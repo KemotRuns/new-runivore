@@ -41,7 +41,7 @@ At 153 g, the PF 90 Gel delivers 360 calories, 90 g of carbohydrates, and minima
 
 According to the product website, Maltodextrin (the primary source of glucose) and fructose are included in a 2:1 ratio. Though the company did not specify the sources, ingredients that act as an acidity regulator and preservatives come from natural sources.
 
--   [Maltodextrin](/whats-inside-energy-gels/)
+-   [Maltodextrin](/energy-gel-ingredients/)
 -   Water
 -   Fructose
 -   Pectin

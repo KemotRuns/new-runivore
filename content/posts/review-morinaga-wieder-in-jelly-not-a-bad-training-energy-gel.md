@@ -30,7 +30,7 @@ Therefore, it's understandable that there are notable weaknesses as a sports fue
   
 I prefer my sports fuel simple. Yet Morinaga Wieder has the longest list of ingredients I've ever seen for energy gels. The primary source of carbohydrates is maltodextrin.
 
-Compared with other sugars, maltodextrin requires less water to digest, and it's an excellent way to get quick calories without dehydrating you. Here's an [in-depth piece on energy gel ingredients](/whats-inside-energy-gels/) if you want to learn more about the different sugars.
+Compared with other sugars, maltodextrin requires less water to digest, and it's an excellent way to get quick calories without dehydrating you. Here's an [in-depth piece on energy gel ingredients](/energy-gel-ingredients/) if you want to learn more about the different sugars.
 
 The energy gel comes with all the bells and whistles - vitamins, electrolytes, flavorings. Simply put, it's packed with artificial ingredients.  
 

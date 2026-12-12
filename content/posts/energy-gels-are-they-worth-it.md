@@ -27,9 +27,9 @@ As with most sports nutrition and fueling topics, every athlete is different and
 
 **Energy gels are worth it** if you are exercising at a moderate-to-hard intensity and for more than 90 minutes.
 
- Let's use marathon running as an example. [A fit runner can store between 90-120 minutes worth of glycogen](/when-to-consume-energy-gels/) going at marathon to near lactic threshold pace. However, energy gels are likely unnecessary if your run is under 60 minutes, if your pace is an easy effort, or if you have time to eat a carbohydrate-rich meal before the run.
+ Let's use marathon running as an example. [A fit runner can store between 90-120 minutes worth of glycogen](/when-to-take-energy-gels/) going at marathon to near lactic threshold pace. However, energy gels are likely unnecessary if your run is under 60 minutes, if your pace is an easy effort, or if you have time to eat a carbohydrate-rich meal before the run.
 
-**Energy gels are worth it** because they do work. [Carbohydrates](/whats-inside-energy-gels/) (particularly sugar) are an easily absorbable fuel, and energy gels provide precisely that. [It's a carbohydrate-rich, gel-like substance conveniently packaged](/whats-an-energy-gel/) to replenish lost calories, glycogen, and other nutrients during exercise.
+**Energy gels are worth it** because they do work. [Carbohydrates](/energy-gel-ingredients/) (particularly sugar) are an easily absorbable fuel, and energy gels provide precisely that. [It's a carbohydrate-rich, gel-like substance conveniently packaged](/whats-an-energy-gel/) to replenish lost calories, glycogen, and other nutrients during exercise.
 
 **Energy gels are worth it** because they are convenient. We see a fast-growing variety of energy gel options in the market. Some provide caffeine, some add amino acids to delay muscle fatigue, some have electrolytes and more water content for hydration, and some include all of the above and then some.
 

@@ -79,7 +79,7 @@ The brand markets the Nitrate 400 as a pre-race fuel. Drink one or two shots one
 
 -   **2022 goal**: under 2:55
 -   **Personal best**: 2:58:31 (Dec 2021)
--   **Ideal racing weight**: 64-66kg (_General guideline: [1g of carbohydrates per kg of body weight per hour.](/when-to-consume-energy-gels/) For example, a 60kg athlete should take in 60g of carbohydrates each hour, about 2-3 energy gels. **More doesn't always mean better, and spread out your intake**._)
+-   **Ideal racing weight**: 64-66kg (_General guideline: [1g of carbohydrates per kg of body weight per hour.](/when-to-take-energy-gels/) For example, a 60kg athlete should take in 60g of carbohydrates each hour, about 2-3 energy gels. **More doesn't always mean better, and spread out your intake**._)
 -   **My gut:** After many trials and errors, I know that I can stomach two energy gels per hour. Any more than that, I might get noxious. **I know my body. You should know yours.**
 
 **Race-day rundown:**

@@ -96,7 +96,7 @@ Flavor preference is highly subjective. If it's your cup of tea and you are the 
 
 ## 2nd Opinion - Some more thoughts on Maurten Solid 225
 
-[Runivore Tom here](/author/runivore-tom/), just wanted to jump in and offer a few additional thoughts on the Maurten Solid 225. 
+[Runivore Tom here](/author/tomasz-hasinski/), just wanted to jump in and offer a few additional thoughts on the Maurten Solid 225. 
 
 I tested the bar in pretty hot conditions (90 degrees or so) on a [bike](/best-energy-gels-for-long-rides/) ride with pretty high intensity - there was a lot of climbing. 
 

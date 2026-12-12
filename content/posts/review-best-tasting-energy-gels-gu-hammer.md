@@ -13,7 +13,7 @@ legacy: {"wpId":214458,"wpUrl":"https://runivore.com/review-best-tasting-energy-
 seo: {"title":null,"noindex":false}
 ---
 
-Maybe I oversold it with the title and graphic. If you've read my previous reviews, you should know that I don't believe there are delicious energy gels, only palatable ones that do the job ([Runivore Tom, on the other hand finds some gels quite tasty](/author/runivore-tom/)).
+Maybe I oversold it with the title and graphic. If you've read my previous reviews, you should know that I don't believe there are delicious energy gels, only palatable ones that do the job ([Runivore Tom, on the other hand finds some gels quite tasty](/author/tomasz-hasinski/)).
 
 Vanilla Bean and Peanut Butter energy gels by [GU Energy Labs](https://guenergy.com/products/all-energy-gel) and [Hammer Nutrition](https://hammernutrition.com/products/hammer-gel?variant=42815252594923) are a step above being just "palatable." I still wouldn't want to eat them every day, but for races a few times a year? They ain't bad.
 
@@ -35,7 +35,7 @@ GU Vanilla Bean provides 100 calories and 22g of carbohydrates per packet, just 
 
 The majority of the carbohydrates come from [maltodextrin](https://www.healthline.com/health/food-nutrition/is-maltodextrin-bad-for-me#benefits) and fructose.
 
-Compared with other sugars, maltodextrin requires less water to digest, and it's a good way to get quick calories without becoming dehydrated. [We also explain why fructose is used in energy gels here.](/whats-inside-energy-gels/)
+Compared with other sugars, maltodextrin requires less water to digest, and it's a good way to get quick calories without becoming dehydrated. [We also explain why fructose is used in energy gels here.](/energy-gel-ingredients/)
 
 ![](https://runivore.com/wp-content/uploads/2022/08/GUgel.png) (from company website)
 

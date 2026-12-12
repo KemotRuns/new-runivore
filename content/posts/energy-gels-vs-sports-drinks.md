@@ -52,7 +52,7 @@ Insulin is triggered and activates cells to use the glucose or store it for late
 
 Just [like gels and bars,](/energy-gels-vs-energy-bars/) sports drinks come in varied formats. Some like [Gatorade](https://www.gatorade.com/) and [Pocari Sweat (a favorite here in Asia)](https://www.otsuka.co.jp/en/nutraceutical/products/pocarisweat/) are finished products in plastic bottles. Others are sold in big tubs of powder, and you have to mix it yourself.
 
-As mentioned, [sugars are the most critical ingredients](/whats-inside-energy-gels/), and many sports drinks include the usual extras - electrolytes, caffeine, amino acids, vitamins, etc. - to provide a more balanced [fuel than energy gels](/carbs-fuel-energy-gel/).
+As mentioned, [sugars are the most critical ingredients](/energy-gel-ingredients/), and many sports drinks include the usual extras - electrolytes, caffeine, amino acids, vitamins, etc. - to provide a more balanced [fuel than energy gels](/carbs-fuel-energy-gel/).
 
 The absorption process is similar to that of gels described above. One difference that can be considered an advantage over gels is sports drinks should already consist of the right amount of water. Therefore, no additional fluids need to be drawn into the stomach for digestion.
 
