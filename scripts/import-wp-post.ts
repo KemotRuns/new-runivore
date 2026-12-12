@@ -23,6 +23,7 @@ const AUTHOR_MAP: Record<string, string> = {
   "Will Teng": "will-teng",
   "Runivore Tom": "tomasz-hasinski",
   "Tomasz Hasinski": "tomasz-hasinski",
+  "Cory Lewandowski": "cory",
 };
 // WordPress categories to the five topics (first match wins).
 const TOPIC_RULES: [RegExp, string][] = [
