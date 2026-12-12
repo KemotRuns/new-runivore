@@ -30,6 +30,12 @@ function formatPace(min: number) {
   return `${Math.floor(total / 60)}:${String(total % 60).padStart(2, "0")}`;
 }
 
+function tally(items: Product[]) {
+  const counts = new Map<string, { name: string; n: number }>();
+  for (const p of items) counts.set(p.id, { name: p.name, n: (counts.get(p.id)?.n ?? 0) + 1 });
+  return [...counts.values()].map((c) => `${c.n} × ${c.name}`).join(" + ");
+}
+
 function fmt(n: number, digits = 0) {
   return n.toLocaleString("en-US", { maximumFractionDigits: digits });
 }
@@ -159,9 +165,7 @@ export function FuelPlanner({ products }: { products: Product[] }) {
             <div className="plan-summary panel">
               <p className="eyebrow">Your plan</p>
               <p className="plan-headline">
-                {plan.doses.length === 0
-                  ? "No fuel needed for this race."
-                  : `${plan.doses.length} × ${main.name}${plan.caffeineDoses && (caffeine?.carbsG ?? 0) >= 15 ? `, ${plan.caffeineDoses} swapped for ${caffeine!.name}` : ""}${plan.caffeineDoses && (caffeine?.carbsG ?? 0) < 15 ? `, plus ${plan.caffeineDoses} × ${caffeine!.name}` : ""}`}
+                {plan.doses.length === 0 ? "No fuel needed for this race." : tally(plan.doses.flatMap((d) => d.items))}
               </p>
               <p>{plan.band.label}</p>
               <dl className="stats">
