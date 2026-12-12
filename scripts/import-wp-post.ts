@@ -1,5 +1,5 @@
 // Converts WordPress posts from a WXR export into validated Markdown files.
-// Usage: npm run import:wp -- [--topic=<topic>] <export.xml> <slug> [<slug> ...]
+// Usage: npm run import:wp -- [--topic=<topic>] <export.xml> <slug|old=new> [...]
 // The export itself is never committed. Raw HTML, scripts, iframes and shortcodes are dropped.
 import fs from "node:fs";
 import path from "node:path";
@@ -13,7 +13,7 @@ const args = process.argv.slice(2);
 const forcedTopic = args.find((a) => a.startsWith("--topic="))?.slice(8);
 const [xmlPath, ...slugs] = args.filter((a) => !a.startsWith("--"));
 if (!xmlPath || !slugs.length) {
-  console.error("usage: npm run import:wp -- [--topic=<topic>] <export.xml> <slug> [<slug> ...]");
+  console.error("usage: npm run import:wp -- [--topic=<topic>] <export.xml> <slug|old=new> [...]");
   process.exit(1);
 }
 
@@ -103,8 +103,11 @@ function clean(html: string) {
 const yaml = (v: unknown) => JSON.stringify(v);
 fs.mkdirSync("content/posts", { recursive: true });
 let failed = 0;
-for (const slug of slugs) {
-  const it = items.find((i) => tag(i, "wp:post_name") === slug && tag(i, "wp:post_type") === "post");
+// "old=new" imports the post at old under a new slug (for non-ASCII WordPress slugs); add a redirect for it.
+for (const arg of slugs) {
+  const [wpSlug, newSlug] = arg.split("=");
+  const slug = newSlug ?? wpSlug;
+  const it = items.find((i) => tag(i, "wp:post_name") === wpSlug && tag(i, "wp:post_type") === "post");
   if (!it) { console.error(`${slug}: not found as a post`); failed++; continue; }
   const m = meta(it);
   const link = tag(it, "link").replace(/^http:/, "https:").replace("//www.", "//");
