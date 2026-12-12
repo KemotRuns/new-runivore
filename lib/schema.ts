@@ -2,7 +2,7 @@ import { z } from "zod";
 
 export const TOPICS = ["reviews", "nutrition", "training", "races", "interviews"] as const;
 export const PRODUCT_TYPES = ["gel", "bar", "drink", "chew", "electrolyte", "other"] as const;
-export const AUTHORS = ["tomasz-hasinski", "will-teng", "will-cheng", "amber", "cory"] as const;
+export const AUTHORS = ["tomasz-hasinski", "will-teng", "will-cheng", "amber", "cory", "runivore-team"] as const;
 export const CONTENT_TYPES = ["review", "guide", "interview", "news", "advertorial"] as const;
 
 const isoDate = z.union([z.string(), z.date()]).transform((v, ctx) => {

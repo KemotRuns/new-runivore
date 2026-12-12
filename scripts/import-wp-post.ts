@@ -25,6 +25,7 @@ const AUTHOR_MAP: Record<string, string> = {
   "Tomasz Hasinski": "tomasz-hasinski",
   "Cory Lewandowski": "cory",
   "Amber": "amber",
+  "3dudes": "runivore-team", // Tom, Dec 12: credit these to a shared Runivore Team byline
 };
 // WordPress categories to the five topics (first match wins).
 const TOPIC_RULES: [RegExp, string][] = [
