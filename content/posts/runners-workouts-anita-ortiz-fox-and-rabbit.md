@@ -8,7 +8,7 @@ contentType: "interview"
 productType: null
 tags: []
 heroImage: {"src":"https://runivore.com/wp-content/uploads/2017/06/anitaphoto.jpeg","alt":"Runners & Workouts — Anita Ortiz: Fox and Rabbit"}
-legacy: {"wpId":149032,"wpUrl":"https://runivore.com/%e8%b7%91%e8%80%85%e8%88%87%e8%a8%93%e7%b7%b4%e8%8f%9c%e5%96%ae-anita-ortiz-%e7%8b%90%e7%8b%b8%e8%88%87%e5%85%94%e5%ad%90-2/","redirectsFrom":[]}
+legacy: {"wpId":149032,"wpUrl":"https://runivore.com/runners-workouts-anita-ortiz-fox-and-rabbit/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
 
