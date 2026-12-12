@@ -51,7 +51,7 @@ export function FuelPlanner({ products }: { products: Product[] }) {
   const [mm, setMm] = useState("45");
   const [weight, setWeight] = useState("65");
   const [experience, setExperience] = useState<Experience>("new");
-  const [mainId, setMainId] = useState(carbSources[0]?.id ?? "");
+  const [mainId, setMainId] = useState((carbSources.find((p) => p.sodiumMg != null) ?? carbSources[0])?.id ?? "");
   const [caffeineId, setCaffeineId] = useState("");
 
   const preset = DISTANCES.find((d) => d.id === distanceId)!;
@@ -187,7 +187,7 @@ export function FuelPlanner({ products }: { products: Product[] }) {
               <p className="muted small">
                 Sodium from this plan: {fmt(plan.sodium)} mg
                 {plan.sodiumUnknown > 0 && `, plus ${plan.sodiumUnknown} serving${plan.sodiumUnknown > 1 ? "s" : ""} whose sodium our review doesn't list`}.
-                {plan.caffeineUnknown > 0 && ` Caffeine isn't listed in our review for ${plan.caffeineUnknown} serving${plan.caffeineUnknown > 1 ? "s" : ""}; check the label.`}{" "}
+                {plan.caffeineUnknown > 0 && " Our review doesn't list caffeine for this fuel, so check the label."}{" "}
                 Sweat and sodium losses differ a lot between runners, so water and salt are up to you.
               </p>
             </div>

@@ -42,7 +42,7 @@ export default function RaceFuelPlannerPage() {
             6 mg per kg studied for performance.
           </p>
           <p>
-            Every product figure comes from our own review of that product, and each name links to it. The planner uses
+            Every product figure comes from our own review of that product, and each name links to it. The planner uses{" "}
             {usable} gels, chews and drinks with no caffeine in our review as main fuel, and {caffeinated} caffeinated products as a
             late-race option. Where a review leaves out sodium
             or caffeine, the plan says so instead of guessing.
