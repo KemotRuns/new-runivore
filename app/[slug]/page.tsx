@@ -100,7 +100,7 @@ function Article({ post }: { post: Post }) {
             {ad ? "Runivore Partner Content" : <Link href={`/author/${author.id}/`}>{author.name}</Link>}
             {" · "}Published {formatDate(post.publishedAt)}
             {post.updatedAt ? ` · Updated ${formatDate(post.updatedAt)}` : null}
-            {!ad ? (
+            {!ad && post.contentType === "review" ? (
               <>
                 {" · "}
                 <Link href="/about/#our-approach-to-reviews">How we test</Link>
