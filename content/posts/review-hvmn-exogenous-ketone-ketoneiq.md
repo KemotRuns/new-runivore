@@ -51,7 +51,7 @@ Ketone-IQ is neither an ester nor salt. According to the brand, it's based on a 
 
 HVMN claims their product keeps you at the optimal blood ketone level, between 1.0 – 2.5mmol/L (millimoles per liter), for a longer duration.
 
-![](https://runivore.com/wp-content/uploads/2023/07/ketonetable.png)
+![Photo for Does HVMN Ketone-IQ Exogenous Ketone Supplement Work](https://runivore.com/wp-content/uploads/2023/07/ketonetable.png)
 
 This table is provided on the HVMN website. Ketone esters (thin red) spike your blood ketone level above the optimum range (red area) then plummet. Ketone salts (grey) never quite get there. Ketone-IQ (thick red) maintains your blood ketone level 4+ hours after consumption.
 
@@ -64,13 +64,13 @@ This table is provided on the HVMN website. Ketone esters (thin red) spike your 
 
 I will get into each claim later on. Here's a comparison table also provided on the company website. 
 
-![](https://runivore.com/wp-content/uploads/2023/07/ketoncomparison.png)
+![Photo for Does HVMN Ketone-IQ Exogenous Ketone Supplement Work](https://runivore.com/wp-content/uploads/2023/07/ketoncomparison.png)
 
 ## What are the ingredients and nutrition facts of HVMN Ketone-IQ?
 
 Each serving of Ketone-IQ (35 ml) provides 70 calories and 10 g of R-1,3-Butanediol (ketones). Other ingredients include water, flavorings, and preservatives to improve taste and texture.
 
-![](https://runivore.com/wp-content/uploads/2023/07/ketonenutrition.png)
+![Does HVMN Ketone-IQ Exogenous Ketone Supplement Work nutrition facts](https://runivore.com/wp-content/uploads/2023/07/ketonenutrition.png)
 
 ## **How does HVMN Ketone-IQ taste?**
 
@@ -100,7 +100,7 @@ A sharp mind is, without a doubt, critical to performance. However, I also consu
 
 However, it's important to note that this study was based on ketone esters, which Ketone-IQ is not. Also, as everyday runners, we prioritize avoiding over-training and injuries, so that 15% increase might not mean much to us running Joes.
 
-![](https://runivore.com/wp-content/uploads/2023/07/ketonebottles.png)
+![Photo for Does HVMN Ketone-IQ Exogenous Ketone Supplement Work](https://runivore.com/wp-content/uploads/2023/07/ketonebottles.png)
 
 ## Is Ketone-IQ worth it?
 

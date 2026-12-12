@@ -85,7 +85,7 @@ Both of these products get the job done. They are good at providing you with ene
 
 Based on our experience and the flavors tried so far we give a slight edge to 32GI Sports Chews.
 
-![](https://runivore.com/wp-content/uploads/2023/03/32gi-sports-Chew-champion.jpg)
+![Photo for Energy Chew Comparison](https://runivore.com/wp-content/uploads/2023/03/32gi-sports-Chew-champion.jpg)
 
 #### Runivore Will's Take:
 

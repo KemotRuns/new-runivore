@@ -136,41 +136,41 @@ Groups of 10 or more runners are eligible for a 200NT discount. 
 -   [Global Leader Board if over 24 Laps | 如果有跑超過24圈（小時）將進入世界排名榜](https://backyardultra.com/world-rankings/) 
 -   [Invitation to World Championship - Based on Performance (around 55 laps) | 優越的跑者有機會受邀參加世界冠軍賽 （大約要跑55圈（小時））](https://backyardultra.com/2023-world-individual-championship-roster/)
 
-![](https://runivore.com/wp-content/uploads/2023/09/backyardultra-shirt-212x300.jpg) ![](https://runivore.com/wp-content/uploads/2023/09/backyardMug-247x300.jpg) ![](https://runivore.com/wp-content/uploads/2023/09/backyardMUGCoffee-300x283.jpg)
+![Backyardultra shirt](https://runivore.com/wp-content/uploads/2023/09/backyardultra-shirt-212x300.jpg) ![Photo for Taipei Backyard Ultra](https://runivore.com/wp-content/uploads/2023/09/backyardMug-247x300.jpg) ![Photo for Taipei Backyard Ultra](https://runivore.com/wp-content/uploads/2023/09/backyardMUGCoffee-300x283.jpg)
 
 ## Taipei Backyard Ultra Course Overview
 
 Nice views of Taipei's famous YangMingShan as well as Taipei 101. Riverside course with lots of views of nearby nature.沿路可以看到陽明山及台北101，跑在台北美麗的河濱公園 
 
-[![](https://runivore.com/wp-content/uploads/2023/07/where-you-run3-150x150.jpeg)](https://runivore.com/wp-content/uploads/2023/07/where-you-run3-scaled.jpeg)
+[![Paved paths next to river](https://runivore.com/wp-content/uploads/2023/07/where-you-run3-150x150.jpeg)](https://runivore.com/wp-content/uploads/2023/07/where-you-run3-scaled.jpeg)
 
 Paved paths next to river
 
-[![](https://runivore.com/wp-content/uploads/2023/07/yangmingshanview-150x150.jpeg)](https://runivore.com/wp-content/uploads/2023/07/yangmingshanview.jpeg)
+[![View of Yang Ming Shan and Taipei 101](https://runivore.com/wp-content/uploads/2023/07/yangmingshanview-150x150.jpeg)](https://runivore.com/wp-content/uploads/2023/07/yangmingshanview.jpeg)
 
 View of Yang Ming Shan and Taipei 101
 
-[![](https://runivore.com/wp-content/uploads/2023/07/hills-ramps-150x150.jpeg)](https://runivore.com/wp-content/uploads/2023/07/hills-ramps-scaled.jpeg)
+[![Most sections illuminated in the night](https://runivore.com/wp-content/uploads/2023/07/hills-ramps-150x150.jpeg)](https://runivore.com/wp-content/uploads/2023/07/hills-ramps-scaled.jpeg)
 
 Most sections illuminated in the night
 
-[![](https://runivore.com/wp-content/uploads/2023/07/view-of-route-150x150.jpeg)](https://runivore.com/wp-content/uploads/2023/07/view-of-route-scaled.jpeg)
+[![Soothing river will keep you motivated](https://runivore.com/wp-content/uploads/2023/07/view-of-route-150x150.jpeg)](https://runivore.com/wp-content/uploads/2023/07/view-of-route-scaled.jpeg)
 
 Soothing river will keep you motivated
 
-[![](https://runivore.com/wp-content/uploads/2023/07/whereyourun2-150x150.jpeg)](https://runivore.com/wp-content/uploads/2023/07/whereyourun2-scaled.jpeg)
+[![Green fields to soothe your mind](https://runivore.com/wp-content/uploads/2023/07/whereyourun2-150x150.jpeg)](https://runivore.com/wp-content/uploads/2023/07/whereyourun2-scaled.jpeg)
 
 Green fields to soothe your mind
 
-[![](https://runivore.com/wp-content/uploads/2023/07/riverside-run-150x150.jpeg)](https://runivore.com/wp-content/uploads/2023/07/riverside-run.jpeg)
+[![So beautiful you can run night after night](https://runivore.com/wp-content/uploads/2023/07/riverside-run-150x150.jpeg)](https://runivore.com/wp-content/uploads/2023/07/riverside-run.jpeg)
 
 So beautiful you can run night after night
 
-[![](https://runivore.com/wp-content/uploads/2023/07/where-you-run-150x150.jpeg)](https://runivore.com/wp-content/uploads/2023/07/where-you-run.jpeg)
+[![Two bridges that make up most of the elevation](https://runivore.com/wp-content/uploads/2023/07/where-you-run-150x150.jpeg)](https://runivore.com/wp-content/uploads/2023/07/where-you-run.jpeg)
 
 Two bridges that make up most of the elevation
 
-[![](https://runivore.com/wp-content/uploads/2023/07/yangmingshan-view-150x150.jpeg)](https://runivore.com/wp-content/uploads/2023/07/yangmingshan-view-scaled.jpeg)
+[![Nature in the heart of Taipei](https://runivore.com/wp-content/uploads/2023/07/yangmingshan-view-150x150.jpeg)](https://runivore.com/wp-content/uploads/2023/07/yangmingshan-view-scaled.jpeg)
 
 Nature in the heart of Taipei
 
@@ -280,14 +280,14 @@ The venue for Taipei Backyard Ultra will be set up at a coffee shop right under 
 
 ## Read About Previous Taipei Backyard Ultra Edition | 看一下上次台北後花園極限繞圈賽的介紹
 
-The previous edition of Taipei Backyard Ultra coverage in [Running Notes](https://running.biji.co/index.php?q=news&act=info&id=107691). [上一屆後花園極限繞圈賽在跑步筆記上的報導](https://running.biji.co/index.php?q=news&act=info&id=107691)[![](https://runivore.com/wp-content/uploads/2023/07/Screen-Shot-2023-07-10-at-3.08.19-PM-1024x591.png)](https://running.biji.co/index.php?q=news&act=info&id=107691&subtitle=%E3%80%90%E8%B3%BD%E4%BA%8B%E3%80%91%E8%B6%85%E9%A6%AC%E7%89%88%E9%AD%B7%E9%AD%9A%E9%81%8A%E6%88%B2%E7%99%BB%E9%99%B8%E5%8F%B0%E5%8C%97%EF%BC%81Backyard%20Ultra%20Taipei%20%E6%8C%91%E6%88%B0%E4%BD%A0%E7%9A%84%E6%84%8F%E5%BF%97%E5%8A%9B%E6%A5%B5%E9%99%90%EF%BC%81&label=all) 
+The previous edition of Taipei Backyard Ultra coverage in [Running Notes](https://running.biji.co/index.php?q=news&act=info&id=107691). [上一屆後花園極限繞圈賽在跑步筆記上的報導](https://running.biji.co/index.php?q=news&act=info&id=107691)[![Photo for Taipei Backyard Ultra](https://runivore.com/wp-content/uploads/2023/07/Screen-Shot-2023-07-10-at-3.08.19-PM-1024x591.png)](https://running.biji.co/index.php?q=news&act=info&id=107691&subtitle=%E3%80%90%E8%B3%BD%E4%BA%8B%E3%80%91%E8%B6%85%E9%A6%AC%E7%89%88%E9%AD%B7%E9%AD%9A%E9%81%8A%E6%88%B2%E7%99%BB%E9%99%B8%E5%8F%B0%E5%8C%97%EF%BC%81Backyard%20Ultra%20Taipei%20%E6%8C%91%E6%88%B0%E4%BD%A0%E7%9A%84%E6%84%8F%E5%BF%97%E5%8A%9B%E6%A5%B5%E9%99%90%EF%BC%81&label=all) 
 
 ### You can also see the [results from 2023 on webscorer](https://www.webscorer.com/race?raceid=302446).
 
 The inaugural class of Taipei Backyard Ultra and the winner - 康庭瑞 Ray (TINGJUI KANG) - who could have kept going for many more laps but ran out of competition. 你也可以在這裡看到我們2023年後花園極限繞圈賽的比賽結果，我們的冠軍是康庭瑞，他其實可以跑更多圈，但是沒有對手可以比拼，這次你可以嗎？  
- ![](https://runivore.com/wp-content/uploads/2023/07/The-only-finisher.webp)
+ ![The only finisher](https://runivore.com/wp-content/uploads/2023/07/The-only-finisher.webp)
 
-![](https://runivore.com/wp-content/uploads/2023/07/Backyard-Ultra-Taipei.webp)
+![Backyard ultra taipei](https://runivore.com/wp-content/uploads/2023/07/Backyard-Ultra-Taipei.webp)
 
 ## Sponsorship Opportunities | 歡迎大家成為我們的贊助商
 

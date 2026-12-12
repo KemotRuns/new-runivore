@@ -128,7 +128,7 @@ In my experience, the more crap a manufacturer puts in an energy gel, the worse 
 
 _A side note:_ the company recommends keeping it in the fridge and eating it chilled (hard to pull off in the middle of a workout, lol).
 
-![](https://runivore.com/wp-content/uploads/2022/08/6156FO8BHnL._SL1500_-200x300.jpg)  
+![Photo for Morinaga Wieder In Jelly](https://runivore.com/wp-content/uploads/2022/08/6156FO8BHnL._SL1500_-200x300.jpg)  
 
 #### Packaging
 

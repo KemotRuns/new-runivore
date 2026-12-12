@@ -35,7 +35,7 @@ The brand's portfolio also includes the [PF 30 Gel](https://www.precisionhydrati
 
 At 153 g, the PF 90 Gel delivers 360 calories, 90 g of carbohydrates, and minimal amounts of protein and fats. It contains no electrolytes and other micro-nutrients. The gel's only purpose is to help you refuel carbohydrates.
 
-![](https://runivore.com/wp-content/uploads/2023/01/PFnutrition.png)
+![Precision Fuel 90 Gel nutrition facts](https://runivore.com/wp-content/uploads/2023/01/PFnutrition.png)
 
 ## What are the ingredients of Precision Fuel 90 Gel?
 

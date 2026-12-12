@@ -67,7 +67,7 @@ I tried three flavors - Lemon, Pink Grapefruit, and AO Mikan (tangerine). They h
 -   Magnesium 50 mg
 -   Caffeine 25 mg
 
- ![](https://runivore.com/wp-content/uploads/2023/03/pinkgrape.png)
+ ![Photo for Mag-on](https://runivore.com/wp-content/uploads/2023/03/pinkgrape.png)
 
 **Pink Grapefruit**
 
@@ -81,7 +81,7 @@ I tried three flavors - Lemon, Pink Grapefruit, and AO Mikan (tangerine). They h
 -   Glycine
 -   Caffeine
 
-![](https://runivore.com/wp-content/uploads/2023/03/lemon.png)
+![Photo for Mag-on](https://runivore.com/wp-content/uploads/2023/03/lemon.png)
 
 **Lemon**
 
@@ -95,7 +95,7 @@ I tried three flavors - Lemon, Pink Grapefruit, and AO Mikan (tangerine). They h
 -   Glycine
 -   Caffeine
 
-![](https://runivore.com/wp-content/uploads/2023/03/mikan.png)
+![Photo for Mag-on](https://runivore.com/wp-content/uploads/2023/03/mikan.png)
 
 **AO Mikan**
 
@@ -124,11 +124,11 @@ Regarding taste and consistency, I give Mag-on an A.
 
 The shape of Mag-on is similar to the gels more common in western markets, only slightly larger, about 12 cm long. The longer packaging is justifiable for an energy gel that provides 120 calories and 30 g of carbohydrates.
 
-![](https://runivore.com/wp-content/uploads/2023/03/IMAG0228-225x300.jpg)
+![Photo for Mag-on](https://runivore.com/wp-content/uploads/2023/03/IMAG0228-225x300.jpg)
 
 The opening of the gel, however, is different from anything I've ever tried before. The pre-cut tear is located at the "lid" of the bottle-shaped sachet and is in a different color than the rest of the packaging. It's an easy rip and allows the perfect opening to consume the watery gel. 
 
-![](https://runivore.com/wp-content/uploads/2023/03/IMAG0229-225x300.jpg)
+![Photo for Mag-on](https://runivore.com/wp-content/uploads/2023/03/IMAG0229-225x300.jpg)
 
 Motivational sayings are printed on the front of the sachet. They're inspiring and amusing at the same time.
 

@@ -53,7 +53,7 @@ Cashew Cookie tastes so good that I can eat it as a daily snack. Incredibly, it 
 
 Larabar Orginal is not a big bar, about the length of your palm. It will fit most fuel-carrying gears (belts, shorts pockets, vests, etc.). The wrapping material is standard. Easy to rip open even on the move.
 
-![](https://runivore.com/wp-content/uploads/2022/12/cashew-cookie-300x150.png)
+![Cashew cookie](https://runivore.com/wp-content/uploads/2022/12/cashew-cookie-300x150.png)
 
 #### When should you eat Larabar Original?
 

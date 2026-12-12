@@ -46,7 +46,7 @@ It comes in two sizes - 38 g and 18 g packs. Let's use the smaller version as re
 
 At 18 g, Imuraya Sports Yukan provides 51 calories, 11.9 g of carbohydrates, and modest amounts of four electrolytes. It's not super nutritionally packed but is on par with most energy gels on the market.
 
-![](https://runivore.com/wp-content/uploads/2023/05/yokan1-512x1024.jpeg)
+![Photo for What is Yokan](https://runivore.com/wp-content/uploads/2023/05/yokan1-512x1024.jpeg)
 
 -   Energy: 51 calories
 -   Protein: 0.6 g
@@ -57,7 +57,7 @@ At 18 g, Imuraya Sports Yukan provides 51 calories, 11.9 g of carbohydrates, and
 -   Magnesium: 3 mg
 -   Calcium: 6 mg
 
-![](https://runivore.com/wp-content/uploads/2023/05/yokan2-512x1024.jpeg)
+![Photo for What is Yokan](https://runivore.com/wp-content/uploads/2023/05/yokan2-512x1024.jpeg)
 
 **Ingredients**: maltodextrin, raw adzuki bean (red beans), sugar, [paratinnorth (isomaltulose)](https://en.wikipedia.org/wiki/Isomaltulose), agar, and salt.
 
@@ -73,6 +73,6 @@ Imuraya Sports Yokan is closer to energy chews regarding texture but much less c
 
 The 18 g version is compact at 9 cm x 3.5 cm. You can eat it using just one hand. Simply squeeze down where the "_push_" is to get the yokan to pop out from the top. This unique design takes yokan to the next level as an on-the-go sports nutrition.
 
-![](https://runivore.com/wp-content/uploads/2023/05/yokanpush-768x1024.jpg) ![](https://runivore.com/wp-content/uploads/2023/05/yokan3-768x1024.jpg) ![](https://runivore.com/wp-content/uploads/2023/05/yokaneat-768x1024.jpg)
+![Photo for What is Yokan](https://runivore.com/wp-content/uploads/2023/05/yokanpush-768x1024.jpg) ![Photo for What is Yokan](https://runivore.com/wp-content/uploads/2023/05/yokan3-768x1024.jpg) ![Photo for What is Yokan](https://runivore.com/wp-content/uploads/2023/05/yokaneat-768x1024.jpg)
 
 It's [available on amazon](https://www.amazon.co.jp/-/en/Imuraya-Sports-YO-KAN-Yokan-Pieces/dp/B075NMS94S) if you're interested in learning more and giving it a try.

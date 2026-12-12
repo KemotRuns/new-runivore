@@ -27,7 +27,7 @@ _(I mean, what is there really to say about performance? Tens of thousands of en
 
 I first tried Vanilla Bean at the [Tarawera Ultramarathon](https://www.taraweraultra.co.nz/) 100km in 2017 (great race, highly recommend). The event had it at an aid station around 80km. Free gels? Hells yeah! I grabbed a couple for the final stretch and was pleasantly surprised by the decent taste. This energy gel has been part of my fueling strategy ever since.
 
-![](https://runivore.com/wp-content/uploads/2022/08/gupacket-300x300.png)
+![Photo for Best Tasting Energy Gels](https://runivore.com/wp-content/uploads/2022/08/gupacket-300x300.png)
 
 #### Ingredients and nutritional facts
 
@@ -37,7 +37,7 @@ The majority of the carbohydrates come from [maltodextrin](https://www.healthlin
 
 Compared with other sugars, maltodextrin requires less water to digest, and it's a good way to get quick calories without becoming dehydrated. [We also explain why fructose is used in energy gels here.](/energy-gel-ingredients/)
 
-![](https://runivore.com/wp-content/uploads/2022/08/GUgel.png) (from company website)
+![Photo for Best Tasting Energy Gels](https://runivore.com/wp-content/uploads/2022/08/GUgel.png) (from company website)
 
 #### Taste and consistency
 
@@ -53,7 +53,7 @@ GU is one of the first to package energy gels in this type of broad at the botto
 
 The first energy gel I had ever purchased was from Hammer. The brand offers a wide array of flavors, not quite as many as GU, but with 12 different options, there are plenty to choose from. The company has one of the most diverse product portfolios, ranging from drink mixes, bars, and daily supplements to clothing, books, and even CBD balms.
 
-![](https://runivore.com/wp-content/uploads/2022/08/hammernutri-300x279.png) (from company website)
+![Best Tasting Energy Gels nutrition facts](https://runivore.com/wp-content/uploads/2022/08/hammernutri-300x279.png) (from company website)
 
 #### Ingredients and nutritional facts
 
@@ -81,7 +81,7 @@ I'm a big peanut butter guy. One of those maniacs that eat peanut butter straigh
 
 The energy gel has natural dry roasted peanut butter, which contributes to the pleasant flavor. I sometimes spread the gel over toast for a carbohydrate-dense pre-workout meal. Regarding the texture, it's a thick syrup, the same as other Hammer energy gels. No surprises.
 
-![](https://runivore.com/wp-content/uploads/2022/08/hammergel-300x300.png)
+![Photo for Best Tasting Energy Gels](https://runivore.com/wp-content/uploads/2022/08/hammergel-300x300.png)
 
 #### Packaging
 
@@ -91,7 +91,7 @@ This works well for workouts and longer races where you would bring your own wat
 
 However, packets are still the better option for non-elite marathoners and half-marathoners who won't have the luxury of their own water bottles placed throughout the course.
 
-![](https://runivore.com/wp-content/uploads/2022/08/hammerjug-300x300.png)
+![Photo for Best Tasting Energy Gels](https://runivore.com/wp-content/uploads/2022/08/hammerjug-300x300.png)
 
 #### Conclusion
 

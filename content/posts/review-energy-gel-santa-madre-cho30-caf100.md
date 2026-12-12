@@ -30,19 +30,19 @@ Please allow me to translate in super-duper layperson terms:
 -   The gel has a 1:0.5 glucose-to-fructose ratio. Why doesn't the company just say 2:1 instead...
 -   GLUT1 and GLUT5 are transporters in your body and are responsible for transporting glucose and both glucose and fructose, respectively. 
 
-![](https://runivore.com/wp-content/uploads/2023/09/santacaf100.png)
+![Photo for Santa Madre CHO30 CAF100](https://runivore.com/wp-content/uploads/2023/09/santacaf100.png)
 
 ## What are the ingredients and nutrition facts of the Santa Madre CHO30 CAF100 energy gel?
 
 The energy gel is 55 g or 50 ml per pack. It provides 121 calories, 30 g of carbohydrates, 100 mg of caffeine, and 40 mg of sodium.
 
-![](https://runivore.com/wp-content/uploads/2023/09/santacaf100facts.png)
+![Santa Madre CHO30 CAF100 nutrition facts](https://runivore.com/wp-content/uploads/2023/09/santacaf100facts.png)
 
 ###### Source: company website
 
 The ingredient list is fairly straightforward, with water, "glucose-like" sugars, and fructose as the top items regarding proportion. Everything else is electrolytes, vitamin C, gelling agents, food stabilizers, preservatives, and flavorings. It's a simple, solid energy gel that provides the essentials for endurance performance.
 
-![](https://runivore.com/wp-content/uploads/2023/09/santacaf100ingredients.png)
+![Santa Madre CHO30 CAF100 ingredients](https://runivore.com/wp-content/uploads/2023/09/santacaf100ingredients.png)
 
 ###### Source: company website
 

@@ -45,11 +45,11 @@ For ingredients, please see the graphics below taken from the product website. T
 
 #### **Pink Grapefruit**
 
-![](https://runivore.com/wp-content/uploads/2023/08/sishydrograpefruitnutrition.png) ![](https://runivore.com/wp-content/uploads/2023/08/sishydrograpefruitingred.png)
+![SiS Hydro Go Tablet nutrition facts](https://runivore.com/wp-content/uploads/2023/08/sishydrograpefruitnutrition.png) ![SiS Hydro Go Tablet ingredients](https://runivore.com/wp-content/uploads/2023/08/sishydrograpefruitingred.png)
 
 #### **Lemon**
 
-![](https://runivore.com/wp-content/uploads/2023/08/SiShydrolemonnutrition.png) ![](https://runivore.com/wp-content/uploads/2023/08/SiShydrolemoningred.png)
+![SiS Hydro Go Tablet nutrition facts](https://runivore.com/wp-content/uploads/2023/08/SiShydrolemonnutrition.png) ![SiS Hydro Go Tablet ingredients](https://runivore.com/wp-content/uploads/2023/08/SiShydrolemoningred.png)
 
 ## What are the flavor and consistency of SiS Hydro Go Tablet?
 
@@ -69,7 +69,7 @@ Twenty tablets come in a 14.5 cm tube. It's probably too difficult to pop open t
 
 However, if you plan to take refueling breaks or rest up in aid stations of ultramarathons, the tube is compact enough to fit in belts and packs.
 
-![](https://runivore.com/wp-content/uploads/2023/08/sishydropackage-scaled.jpg)
+![SiS Hydro Go Tablet package](https://runivore.com/wp-content/uploads/2023/08/sishydropackage-scaled.jpg)
 
 Check out two other effervescent tablets we have reviewed:
 

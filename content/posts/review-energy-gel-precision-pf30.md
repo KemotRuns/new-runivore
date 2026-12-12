@@ -21,7 +21,7 @@ In addition to this product review, we have recently used PF 30 Gel and other PF
 
 ## Marketing claims – what is PF 30 Gel?
 
-![](https://runivore.com/wp-content/uploads/2023/05/PF30-1.png)
+![Photo for Precision Fuel 30 Gel](https://runivore.com/wp-content/uploads/2023/05/PF30-1.png)
 
 Here are a few of PF30 Gel's marketing highlights:
 
@@ -33,7 +33,7 @@ Here are a few of PF30 Gel's marketing highlights:
 
 PF 30 is a 50 g energy gel that packs 120 calories and 30 g of carbohydrates, both on the high end. The typical energy gel is around [100 calories and 20-25 g](/whats-an-energy-gel/) of carbohydrates. However, in the last few years, sports nutrition makers have kicked off [an arms race to pack in as much energy as possible](/review-energygel-sis-betafuelgel/).
 
-![](https://runivore.com/wp-content/uploads/2023/05/PF30ingredient.png)
+![Precision Fuel 30 Gel ingredients](https://runivore.com/wp-content/uploads/2023/05/PF30ingredient.png)
 
 PF 30's purpose is to deliver as much carbohydrates, via [maltodextrin](https://www.healthline.com/health/food-nutrition/is-maltodextrin-bad-for-me#how-its-made) and fructose, as possible and little else. As the intro mentions, it provides the essentials and none of the bells and whistles.
 
@@ -56,11 +56,11 @@ As for the more compact PF 30, unless you don't mind holding it while running, y
 
 ## How's the packaging of PF 30?
 
-![](https://runivore.com/wp-content/uploads/2023/05/PF30package-225x300.jpg)
+![Precision Fuel 30 Gel package](https://runivore.com/wp-content/uploads/2023/05/PF30package-225x300.jpg)
 
 The packaging of PF 30 is standard at about 12.5 cm long. It's compact enough to fit in any fuel-carrying gear. The "link" design eliminates little pieces of litter that can easily fall out of your pocket.
 
-![](https://runivore.com/wp-content/uploads/2023/05/PF30LINK-225x300.jpg)
+![Photo for Precision Fuel 30 Gel](https://runivore.com/wp-content/uploads/2023/05/PF30LINK-225x300.jpg)
 
 The opening is small. You have to put in some effort to suck and squeeze out the content, which is not ideal when running at moderate to high intensities.
 

@@ -39,20 +39,20 @@ Energy gels are not a food that is readily found in nature, so you don't know ho
   
 Energy gels are engineered to be consumed with water (there are some exceptions like isotonic gels). If you mix them with [sports drinks](/tips-how-to-choose-sports-drinks-complete-guide/) this may screw up the right balance of inputs and slow consumption or cause irritation. Same goes for mixing with foods and causing "soup" creation in your stomach which can also affect optimal absorption.
 
-![](https://runivore.com/wp-content/uploads/2022/09/EnergyGelProTip-TakeWithWater.png)  
+![EnergyGelProTip TakeWithWater](https://runivore.com/wp-content/uploads/2022/09/EnergyGelProTip-TakeWithWater.png)  
 
 ### How Much and How Often Should You Eat Gels
 
   
 There are limits to how much sugar your body can absorb, this is further impaired during great physical exertion, so make sure to test your body limits during training and read the recommendations of the manufacturers. They (the energy gels makers) want you to consume as much as possible ($$$) but they also don't want to cause injury or bad experiences to their customers.
 
-![](https://runivore.com/wp-content/uploads/2022/09/EnergyGelProTip-DontOverdoIt.png)  
+![EnergyGelProTip DontOverdoIt](https://runivore.com/wp-content/uploads/2022/09/EnergyGelProTip-DontOverdoIt.png)  
 
 ### When and Where During the Race Should You Eat Energy Gels
 
   
 Most energy gel companies provide guidelines with regards to how often to take their energy gels. One key thing to keep in mind is that it's best to take energy gels with water so we recommend eating the gels when you have the next water station in sight. Open the gel, run up to the water station, consume with water, and then discard the sticky packaging so you don't have to deal with that for the rest of the run.
 
-![](https://runivore.com/wp-content/uploads/2022/09/EnergyGelProTip-takewhenapproachingawaterstation.png)
+![EnergyGelProTip takewhenapproachingawaterstation](https://runivore.com/wp-content/uploads/2022/09/EnergyGelProTip-takewhenapproachingawaterstation.png)
 
 We hope these tips help you be your best at the next event. [Shoot us a note](mailto:info@runivore.com) if you have any other tips that you think we should include in this list.

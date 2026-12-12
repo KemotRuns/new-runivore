@@ -21,7 +21,7 @@ Many endurance athletes consider energy gels and energy chews interchangeable. T
 
 Below are my experiences with fueling with energy gels and energy chews and their pros and cons for your consideration.
 
-#### ![](https://runivore.com/wp-content/uploads/2022/11/chews-1-1024x570.jpg)
+#### ![Photo for Energy Gels vs. Energy Chews](https://runivore.com/wp-content/uploads/2022/11/chews-1-1024x570.jpg)
 
 #### What are energy gel and energy chew?
 

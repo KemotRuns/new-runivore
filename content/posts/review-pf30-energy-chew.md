@@ -35,7 +35,7 @@ Feel free to check out our coverage on energy chews if the "gummy" format is you
 3.  (The chews) are designed to be used along our [Precision Hydration](/trailultramarathon-energy-gel-precision-fuel-hydration/) range," says the brand, and hence no electrolytes are included.
 4.  "So good, you'll be lucky to have any left for race day." The brand is implying that the chews are so tasty that you would want to eat them every day. Personally, I'm not so sure.
 
-![](https://runivore.com/wp-content/uploads/2023/05/PF30chew.png)
+![Photo for PF 30 Energy Chew](https://runivore.com/wp-content/uploads/2023/05/PF30chew.png)
 
 ## What are the ingredients and nutritional facts of PF 30 Chew?
 
@@ -45,9 +45,9 @@ Most products specify the types of sugar used, such as maltodextrin, cane syrup,
 
 Just like what the title said, simple with lots of carbohydrates.
 
- ![](https://runivore.com/wp-content/uploads/2023/05/PF30chewnutrition.png)
+ ![PF 30 Energy Chew nutrition facts](https://runivore.com/wp-content/uploads/2023/05/PF30chewnutrition.png)
 
-![](https://runivore.com/wp-content/uploads/2023/05/PF30chewingredients.png)
+![PF 30 Energy Chew ingredients](https://runivore.com/wp-content/uploads/2023/05/PF30chewingredients.png)
 
 ## What are the taste and consistency of PF 30 Chew?
 
@@ -63,7 +63,7 @@ The packaging of PF 30 Chew is compact enough to fit in any running shorts pocke
 
 The packaging is entirely recyclable, says the sports nutrition manufacturer.
 
-![](https://runivore.com/wp-content/uploads/2023/05/PF30chewpackage-225x300.jpg)
+![PF 30 Energy Chew package](https://runivore.com/wp-content/uploads/2023/05/PF30chewpackage-225x300.jpg)
 
 ## How did PF 30 Chew perform?
 

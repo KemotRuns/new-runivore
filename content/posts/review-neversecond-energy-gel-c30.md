@@ -37,17 +37,17 @@ Let's talk about the _Dot System_. On each product package, there are three dots
 
 For example, the C30 energy gel has one dot colored in, meaning that this product provides one unit (30 g) of carbohydrates.
 
-![](https://runivore.com/wp-content/uploads/2023/04/never2dot-300x230.jpg)
+![Photo for Neversecond C30 Energy Gel](https://runivore.com/wp-content/uploads/2023/04/never2dot-300x230.jpg)
 
 Let's look at C90 High Carb Drink Mix. All three dots are filled, meaning it provides three units of carbohydrates (90 g).
 
-![](https://runivore.com/wp-content/uploads/2023/04/never2dot3.png)
+![Photo for Neversecond C30 Energy Gel](https://runivore.com/wp-content/uploads/2023/04/never2dot3.png)
 
 With the simple product naming and dot systems, all you have to do is use its [Guidance System Fuel Calculator](https://n2.guidance.fuelthecore.com/g/GC-4F7D8856EF90396D24DB/step-1) to determine your fueling needs.
 
 At the moment, I'm preparing for a 50 km trail race that is expected to take 8 hours. The calculator indicated that I would need 19 carbohydrate units, about 70 g per hour. It's a good starting point for planning your race fueling.
 
-![](https://runivore.com/wp-content/uploads/2023/04/never2-240x300.jpg)
+![Photo for Neversecond C30 Energy Gel](https://runivore.com/wp-content/uploads/2023/04/never2-240x300.jpg)
 
 ## What are the ingredients and nutritional profile of Neversecond C30 energy gel?
 
@@ -55,7 +55,7 @@ I tested two flavors – C30 Berries and C30+ Cola. Their ingredient labels are 
 
 At 60 ml, Neversecond energy gels provide 120 calories, 30 g of carbohydrates, and 200 mg of sodium, which is significant for an energy gel. The primary sources of sugar are maltodextrin and fructose. As mentioned, Neversecond gels are straightforward. They are nothing fancy and provide what the body needs to function during endurance athletics.
 
-![](https://runivore.com/wp-content/uploads/2023/04/never2profile.png)
+![Photo for Neversecond C30 Energy Gel](https://runivore.com/wp-content/uploads/2023/04/never2profile.png)
 
 ## What are the taste and consistency of Neversecond C30 energy gel?
 
@@ -71,7 +71,7 @@ The Neversecond C30 energy gel sachet is big, slightly longer and [fatter than e
 
 I do like the litter chain design, which eliminates little pieces of litter after you rip open the energy gel.
 
-![](https://runivore.com/wp-content/uploads/2023/04/neversecondpacakage-1024x768.jpg)
+![Photo for Neversecond C30 Energy Gel](https://runivore.com/wp-content/uploads/2023/04/neversecondpacakage-1024x768.jpg)
 
 ## How did Neversecond C30 energy gel perform?
 

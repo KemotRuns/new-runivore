@@ -82,7 +82,7 @@ We do ask that you tell us why you want to join the race - what's your motivatio
 
 Runivore 將完全贊助這場活動。我們負責賽事所有預算：路線規劃、計時、基本補給（水、零食、咖啡）、保險。也會將成績登記到 Backyard Ultra 全球網站上和提供給 Laz。我們唯一的要求就是請你好好評估，為甚麼要參加這場活動。
 
-[![](https://runivore.com/wp-content/uploads/2022/08/REGISTER-HERE-300x150.png)](https://forms.gle/x8r54S5yrsCrcA8t8)
+[![REGISTER HERE](https://runivore.com/wp-content/uploads/2022/08/REGISTER-HERE-300x150.png)](https://forms.gle/x8r54S5yrsCrcA8t8)
 
 #### What's the Course Like for the Taipei Backyard Ultra
 

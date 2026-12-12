@@ -41,7 +41,7 @@ Before we get into the subjective side of things, let's look at the numbers. Her
 1.  It's their caloric and carbohydrate content. Beta Fuel delivers a blistering 158 calories and 40 g of carbohydrates compared with Go's 87 calories and 22 g of carbohydrates (interestingly, only 0.6 g are from sugar). Go's primary source of carbohydrates is [maltodextrin](https://www.webmd.com/diet/what-is-maltodextrin), and Beta Fuel includes both maltodextrin and fructose in a 1:0.8 glucose-to-fructose ratio.
 2.  Go is an isotonic energy gel, and Beta Fuel isn't. An Isotonic gel means that it has the same concentration as cells inside your body; therefore, no osmotic movement of water is required when processing the gel. SiS's isotonic formula "_allows the gels to empty from the stomach quickly as no fluid needs to be drawn into your stomach to dilute the gel, providing fast energy._" The company claims that you can take the gels without a fluid chaser, reducing the risk of stomach bloating from over-drinking.
 
-![](https://runivore.com/wp-content/uploads/2023/06/SiS1.png)
+![Photo for Energy Gel](https://runivore.com/wp-content/uploads/2023/06/SiS1.png)
 
 ## Flavor and consistency of SiS Go and SiS Beta Fuel
 
@@ -59,7 +59,7 @@ Their packaging is the same size at 16 cm x 4.5 cm. SiS Beta Fuel is a hair shor
 
 When I tested them separately before, I mistakenly thought the wrapper material for Beat Fuel was thicker. After comparing them side by side, they feel the same by touch.
 
-![](https://runivore.com/wp-content/uploads/2023/06/sis_betavsgo-1024x768.jpg)
+![Sis betavsgo](https://runivore.com/wp-content/uploads/2023/06/sis_betavsgo-1024x768.jpg)
 
 ## So who should use which one?
 
@@ -75,7 +75,7 @@ SiS Beta Fuel has a whoppin' 40 g of carbohydrates per energy gel. That's a lot!
 
 Remember, just because the latest studies say that you can eat 120 g of carbohydrates per hour, it doesn't mean you have the ability to do it immediately. It takes "practice" to build up a tolerance over time.
 
-![](https://runivore.com/wp-content/uploads/2023/02/betafuelgel.png)
+![Photo for Energy Gel](https://runivore.com/wp-content/uploads/2023/02/betafuelgel.png)
 
 ## How did the energy gels perform? Which one is faster reacting?
 

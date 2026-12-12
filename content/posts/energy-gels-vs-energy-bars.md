@@ -34,7 +34,7 @@ It's in your stomach where the differences take place. The typical energy [bar c
 
 This article goes deeper into the two processes. [Have a read.](https://www.220triathlon.com/training/nutrition-training/energy-gels-versus-energy-bars/)
 
-![](https://runivore.com/wp-content/uploads/2021/04/90167297_525018548433834_606240517935595520_n-225x300.jpg)
+![Photo for Energy Gels vs. Energy Bars](https://runivore.com/wp-content/uploads/2021/04/90167297_525018548433834_606240517935595520_n-225x300.jpg)
 
 #### My top 3 pros and cons of energy gels
 

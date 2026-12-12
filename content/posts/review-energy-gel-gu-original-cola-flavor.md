@@ -15,7 +15,7 @@ seo: {"title":null,"noindex":false}
 
 _**GU Original Cola review summary:** Cola Me-Happy is a cola-flavored, caffeinated energy gel. At 32 g, it delivers 100 calories and 22 g of carbohydrates, of which 7 g are from sugars. Other notables include 60 mg of sodium, 40 mg of potassium, 40 mg of caffeine from green tea extract, and a mix of the three BCAAs. The flavor has a mild spicy kick and a pleasant bitterness to balance the sweetness of the gel. We wouldn't recommend fueling an entire marathon with only this flavor, but it's certainly a nice change of pace to prevent sweetness fatigue._
 
-![](https://runivore.com/wp-content/uploads/2023/07/Untitled-design2-1024x576.jpg)
+![Photo for GU Cola Me-Happy Energy Gel](https://runivore.com/wp-content/uploads/2023/07/Untitled-design2-1024x576.jpg)
 
 [GU Energy Lab,](https://guenergy.com/) one of the most popular sports nutrition brands, offers arguably the most extensive energy gel portfolio. Over the years, Runivore has reviewed the company's three energy gel series – Original, [Roctane](/review-energygel-gu-roctane-strawberry/), and [Liquid](/review-guliquidenergy-drinkableenergyforrunners/) – and consumed many different flavors.
 
@@ -34,7 +34,7 @@ GU Cola Me-Happy is a caffeinated, cola-flavored energy gel. Here are several pr
 
 ## What are the ingredients and nutrition facts of GU Cola Me-Happy energy gel?
 
-![](https://runivore.com/wp-content/uploads/2023/07/GUcolame.png)
+![Photo for GU Cola Me-Happy Energy Gel](https://runivore.com/wp-content/uploads/2023/07/GUcolame.png)
 
 At 32 g, GU Cola Me-Happy contains 100 calories and 22 g of carbohydrates, of which 7 g are from sugars. Other notables include 60 mg of sodium, 40 mg of potassium, 40 mg of caffeine from green tea extract, and a mix of the three BCAAs – l-leucine, l-valine, and l-isoleucine.
 
@@ -53,7 +53,7 @@ Regarding consistency, just like other GU Original gels, it's on the thicker sid
 
 It comes in the standard GU gel sachet – compact and easy to open. It will fit in almost any fuel-carrying gear. It's good to be one of the top-selling energy gel brands because it means most gear manufacturers will ensure their pockets and compartments are designed to accommodate the GU sachet's size and shape.
 
-![](https://runivore.com/wp-content/uploads/2023/07/GUcolamepackage.png)
+![GU Cola Me-Happy Energy Gel package](https://runivore.com/wp-content/uploads/2023/07/GUcolamepackage.png)
 
 ## Is Cola Me-Happy effective?
 

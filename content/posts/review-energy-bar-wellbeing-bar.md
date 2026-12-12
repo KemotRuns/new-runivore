@@ -23,7 +23,7 @@ Below is my experience incorporating three Wellbeing Dark Chocolate & Blood Oran
 
 Wellbeing Dark Chocolate & Blood Orange Bar is a 40 g oat-based energy bar with 772 kj or 184 calories. It delivers 3.5 g of protein, 10.3 g of fats, and 16.2 g of carbohydrates, of which 6.2 g are from sugar. A key marketing highlight is the 3.8 mg of [vitamin E](https://www.hsph.harvard.edu/nutritionsource/vitamin-e/), which is 38% of the recommended daily intake.
 
-![](https://runivore.com/wp-content/uploads/2023/09/wellbeinginformation.png)
+![Photo for Mother Earth Wellbeing Bar](https://runivore.com/wp-content/uploads/2023/09/wellbeinginformation.png)
 
 ###### Source: company website
 
@@ -31,7 +31,7 @@ The bar has a lot of ingredients for a product attempting to craft a natural bra
 
 You might be disappointed if you use Wellbeing Bars as a health bar and want as few artificial ingredients as possible. However, if they're a part of your fueling plan, those same additives play a role in binding all the ingredients and create a moist texture. When runners consume an energy bar on the move, we want it to hold form and not crumble. Additionally, the bar can't be too dry since we don't always have a fluid chaser.
 
-![](https://runivore.com/wp-content/uploads/2023/09/wellbeingingredients.png)
+![Mother Earth Wellbeing Bar ingredients](https://runivore.com/wp-content/uploads/2023/09/wellbeingingredients.png)
 
 ###### Source: company website
 
@@ -58,7 +58,7 @@ No mass-produced energy bars can truly be categorized as healthy since most cont
 
 ## How's the packaging of Mother Earth Wellbeing Bars?
 
-![](https://runivore.com/wp-content/uploads/2023/09/wellbeingpackage-scaled.jpg)
+![Mother Earth Wellbeing Bar package](https://runivore.com/wp-content/uploads/2023/09/wellbeingpackage-scaled.jpg)
 
 The energy bar packaging is compact and should fit in most fuel-carrying gears. However, it's a transparent sachet, so store the bars away from direct sunlight.
 

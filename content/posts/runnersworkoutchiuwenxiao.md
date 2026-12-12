@@ -14,7 +14,7 @@ seo: {"title":null,"noindex":false}
 
 In this space, we will share the key or favorite workouts of our running friends and the elites, and provide all the Runivores out there some training tips. Run with a smile, of course, but be ready to take on some pain!!
 
-![](https://runivore.com/wp-content/uploads/2018/05/32581662_1908243395861560_8656481047212457984_n.jpg)
+![Photo for Runners & Workouts](https://runivore.com/wp-content/uploads/2018/05/32581662_1908243395861560_8656481047212457984_n.jpg)
 
 Wen Hsiao Chiu fell in love with mountaineering and camping as a teenager, and only began trailrunning in the past few years, but has since risen to the upper echelion of the Taiwan running scene.
 
@@ -58,4 +58,4 @@ I still do it once in a while though, but I don't treat it as a workout. I usual
 
 Otherwise, during a training cycle, I believe in just focusing on the workouts to fine-tune my fitness. (Overnight training is typically day > night > day. I don't count it when it's just running at night)
 
-![](https://runivore.com/wp-content/uploads/2018/05/32698224_1908243442528222_7616473773255950336_n.jpg)
+![Photo for Runners & Workouts](https://runivore.com/wp-content/uploads/2018/05/32698224_1908243442528222_7616473773255950336_n.jpg)

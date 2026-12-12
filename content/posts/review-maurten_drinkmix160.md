@@ -15,13 +15,13 @@ seo: {"title":null,"noindex":false}
 
 **_Maurten Drink Mix 160 review summary: Based on the company's patented hydrogel technology, the drink mix comes in 40 g of powder per sachet. When combined with 500 ml of water, it becomes a sports drink that contains 160 calories, 39 g of carbohydrates, and 400 mg of sodium. With just a mild sweetness, the sports drink is palatable and easy on the stomach._**
 
-Aftering fueling several workouts and races with [Maurten Hydrogels](https://www.maurten.com/?fbclid=IwAR2AUzdsRTROgd-oheYMG1QI1YVWIw3RY2nat8rf770hFEC35Q6j4vbAR_Q) in 2022, we have found them effective in sustaining energy levels and easy on the stomach with a pleasant mild sweetness (here are two recent Maurten reviews after testing Maurten Gel100 in a [road ultramarathon](/review-what-is-maurten-hydrogel-the-no-nonsense-energy-gel/) and [a marathon](/review-energygels-maurten-hydrogel/)). So we are eager to try the brand's Drink Mix products, which are extremely popular [among elite endurance athletes](https://www.outsideonline.com/health/training-performance/maurten-sports-drink-research/).
+Aftering fueling several workouts and races with [Maurten Hydrogels](https://www.maurten.com/) in 2022, we have found them effective in sustaining energy levels and easy on the stomach with a pleasant mild sweetness (here are two recent Maurten reviews after testing Maurten Gel100 in a [road ultramarathon](/review-what-is-maurten-hydrogel-the-no-nonsense-energy-gel/) and [a marathon](/review-energygels-maurten-hydrogel/)). So we are eager to try the brand's Drink Mix products, which are extremely popular [among elite endurance athletes](https://www.outsideonline.com/health/training-performance/maurten-sports-drink-research/).
 
 By the way, if you are wondering what the differences are between energy gels and sports drinks and which fueling form factor is suitable for what athletic situations, [this article will answer many of your questions.](/energy-gels-vs-sports-drinks/)
 
 Without further ado, here is our review after fueling a 20km progression run and a 30km long slow distance (LSD) with [Maurten Drink Mix 160](https://www.maurten.com/products/drink-mix-160-box-us).
 
-![](https://runivore.com/wp-content/uploads/2023/02/ddd-220x300.jpg)
+![Photo for Maurten](https://runivore.com/wp-content/uploads/2023/02/ddd-220x300.jpg)
 
 #### Marketing claims – What is Maurten Drink Mix 160?
 
@@ -51,7 +51,7 @@ Drink Mix 160 sachet is 40 g and contains 160 calories, hence the product name. 
 
 Maurten's product portfolio also includes the Drink Mix 320 with double the calories and carbohydrate content.
 
-![](https://runivore.com/wp-content/uploads/2023/02/drinkmixingre.png)
+![Maurten ingredients](https://runivore.com/wp-content/uploads/2023/02/drinkmixingre.png)
 
 #### What are the taste and consistency of Maurten Drink Mix 160?
 

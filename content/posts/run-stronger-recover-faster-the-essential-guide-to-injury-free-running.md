@@ -34,7 +34,7 @@ Key Exercises to Strengthen Hips, Knees, and Ankles:
 
 -   Hip Abductions: Strengthen the muscles around the hip joint, reducing the risk of hip and knee injuries.
 
-![](https://runivore.com/wp-content/uploads/2024/07/runners-squats.jpeg)
+![Runners squats](https://runivore.com/wp-content/uploads/2024/07/runners-squats.jpeg)
 
 Photo by Ketut Subiyanto: [https://www.pexels.com/photo/man-and-woman-doing-squats-during-a-workout-5038859/](https://www.pexels.com/photo/man-and-woman-doing-squats-during-a-workout-5038859/)
 
@@ -58,7 +58,7 @@ Tips for Improving Running Posture and Technique:
 
 -   Stride: Aim for a mid-foot strike, landing below your hips, with a quick cadence.
 
-![](https://runivore.com/wp-content/uploads/2024/07/girl-running.jpeg)
+![Girl running](https://runivore.com/wp-content/uploads/2024/07/girl-running.jpeg)
 
 Photo by Nathan Cowley: [https://www.pexels.com/photo/selective-focus-photography-of-woman-in-pink-shirt-1199590/](https://www.pexels.com/photo/selective-focus-photography-of-woman-in-pink-shirt-1199590/)
 
@@ -70,7 +70,7 @@ Heel striking is another frequent issue. Landing on your heel can lead to injuri
 
 Slouching can result in back and shoulder pain. It's important to keep your chest open and shoulders relaxed to maintain proper posture and prevent discomfort.
 
-![](https://runivore.com/wp-content/uploads/2024/07/track.jpeg)
+![Photo for Run Stronger](https://runivore.com/wp-content/uploads/2024/07/track.jpeg)
 
 Photo by Mateusz Dach: [https://www.pexels.com/photo/blue-athletic-field-332835/](https://www.pexels.com/photo/blue-athletic-field-332835/)
 
@@ -86,7 +86,7 @@ Techniques for Effective Recovery:
 
 -   Stretching: Post-run stretching helps improve flexibility, reduce muscle stiffness, and enhance circulation. It is important to focus on the major muscle groups used during running, such as the hamstrings, quadriceps, calves, and hip flexors.
 
-![](https://runivore.com/wp-content/uploads/2024/07/runner-stretching.jpeg)
+![Runner stretching](https://runivore.com/wp-content/uploads/2024/07/runner-stretching.jpeg)
 
 Photo by Nathan Cowley: [https://www.pexels.com/photo/woman-stretching-her-leg-1317976/](https://www.pexels.com/photo/woman-stretching-her-leg-1317976/)
 
@@ -98,7 +98,7 @@ Photo by Nathan Cowley: [https://www.pexels.com/photo/woman-stretching-her-leg-1
 
 Proper hydration and nutrition are crucial for recovery. After a run, it is important to replenish lost fluids and electrolytes to prevent dehydration. 
 
-![](https://runivore.com/wp-content/uploads/2024/07/water.jpeg)
+![Photo for Run Stronger](https://runivore.com/wp-content/uploads/2024/07/water.jpeg)
 
 Photo by [Steve Johnson](https://unsplash.com/@steve_j?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash) on [Unsplash](https://unsplash.com/photos/clear-drinking-bottle-filled-with-water-N-MqWXXZvNY?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash)
 
@@ -112,7 +112,7 @@ Establishing a consistent sleep routine by going to bed and waking up at the sam
 
 Limiting screen time at least an hour before bed can reduce blue light exposure, which interferes with sleep. Engaging in calming activities such as reading, meditation, or gentle stretching before bed can also help prepare your body for sleep.
 
-![](https://runivore.com/wp-content/uploads/2024/07/runner-resting.jpeg)
+![Runner resting](https://runivore.com/wp-content/uploads/2024/07/runner-resting.jpeg)
 
 Photo by Pixabay: [https://www.pexels.com/photo/person-lying-on-bed-covering-white-blanket-271897/](https://www.pexels.com/photo/person-lying-on-bed-covering-white-blanket-271897/)
 
@@ -124,7 +124,7 @@ Red light therapy [has many benefits](https://www.therapeuticbeams.com/red-light
 
 Integrating red light therapy into your routine can be beneficial for both muscle recovery and injury prevention.
 
-![](https://runivore.com/wp-content/uploads/2024/07/red-light-therapy.png)
+![Red light therapy](https://runivore.com/wp-content/uploads/2024/07/red-light-therapy.png)
 
 [https://www.therapeuticbeams.com/red-light-therapy/benefits](https://www.therapeuticbeams.com/red-light-therapy/benefits)
 

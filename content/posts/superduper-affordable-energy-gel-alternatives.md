@@ -16,7 +16,6 @@ Shhhh...we are giving you our trade secrets today. The energy gel makers are not
 
 Jokes aside, if you're interested in affordable sports fuel options that can be highly individualized, then this article is for you. And if you're not a fan of the chemically syrupy taste and consistency, this article is **DEFINITELY** for you. 
 
-[](https://runivore.com/wp-content/uploads/2022/09/affordable.png)  
 
   
 
@@ -125,7 +124,7 @@ You only need two things.
   
 
   
-[![](https://runivore.com/wp-content/uploads/2022/09/aluminum-300x300.png)](https://runivore.com/wp-content/uploads/2022/09/aluminum.png)
+[![Photo for Superduper Affordable Energy Gel Alternatives](https://runivore.com/wp-content/uploads/2022/09/aluminum-300x300.png)](https://runivore.com/wp-content/uploads/2022/09/aluminum.png)
 
 Squeeze a tablespoon or two of honey into the sachet, then seal it. Voila! you've made an all-natural energy gel for the next big race.
 

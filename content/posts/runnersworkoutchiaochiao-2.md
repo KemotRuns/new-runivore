@@ -28,4 +28,4 @@ In this space, we will share the key or favourite workouts of our running friend
 1.  Rest 10-15 seconds in between reps. Complete each rep at moderate-to-high intensity, and the time for each rep should be similar.
 2.  Depending on your fitness level, you can choose to rest no more than 10-15 seconds in between sets or rest up to 1 minute.
 
-Hsu Ya Chiao Facebook：[https://www.facebook.com/HsuCHIAOx2/](https://www.facebook.com/HsuCHIAOx2/) Keng Sports Facebook：[https://www.facebook.com/KengSportsStudio/](https://www.facebook.com/KengSportsStudio/) ![](https://runivore.com/wp-content/uploads/2018/04/30771761_10214782888713020_1583864435_o-683x1024.jpg)
+Hsu Ya Chiao Facebook：[https://www.facebook.com/HsuCHIAOx2/](https://www.facebook.com/HsuCHIAOx2/) Keng Sports Facebook：[https://www.facebook.com/KengSportsStudio/](https://www.facebook.com/KengSportsStudio/) ![Photo for Runners & Workouts：Hsu Ya Chiao](https://runivore.com/wp-content/uploads/2018/04/30771761_10214782888713020_1583864435_o-683x1024.jpg)

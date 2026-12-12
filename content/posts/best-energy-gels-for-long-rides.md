@@ -92,7 +92,7 @@ With countless energy gels out there, choosing the best can be daunting. But at 
 
 **Taste and Consistency**: The gels have a lighter, more watery consistency, which many find easier to consume compared to the typical syrupy gels. The C30 Berries flavor was described as above average, even if it doesn't distinctly taste like berries. The lighter texture and mild flavor can be advantageous, especially when consuming multiple gels during extended rides.
 
-![](https://runivore.com/wp-content/uploads/2023/04/never2.jpg)
+![Photo for Best Energy Gels for Long Rides](https://runivore.com/wp-content/uploads/2023/04/never2.jpg)
 
 ## PROS
 

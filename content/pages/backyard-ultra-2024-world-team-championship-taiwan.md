@@ -50,7 +50,7 @@ You can check [the official roster on backyardultra.com](https://backyardultra.c
 這次選手的選拔是在2022/8/16 – 2024/8/15期間有參加過世界後花園極限繞圈賽的優秀選手，要加入台灣隊必須是台灣人或是有永久居留權的外國人，名單上的優秀選手都已確認可以代表台灣參賽！  
 也可以到總網站來看到我們的名單 [https://backyardultra.com/2024roster-worldteamchampionship/](https://backyardultra.com/2024roster-worldteamchampionship/)  
 
-[![](https://runivore.com/wp-content/uploads/2024/08/Screen-Shot-2024-08-28-at-4.39.14-PM.png)](https://runivore.com/wp-content/uploads/2024/08/Screen-Shot-2024-08-28-at-4.39.14-PM.png)
+[![Photo for Backyard Ultra 2024 World Team Championship](https://runivore.com/wp-content/uploads/2024/08/Screen-Shot-2024-08-28-at-4.39.14-PM.png)](https://runivore.com/wp-content/uploads/2024/08/Screen-Shot-2024-08-28-at-4.39.14-PM.png)
 
 ## Support Team Taiwan  $$$   
 選手們只要努力跑，那我們能做什麼呢？ 贊助我們的跑者！ 

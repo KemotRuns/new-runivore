@@ -35,7 +35,7 @@ We recommend drinking regularly and definitely before your body sends out the "b
 
 ## How to choose sports drinks? 
 
-![](https://runivore.com/wp-content/uploads/2023/07/How-to-Choose-Sports-Drinks-A-Comprehensive-Guide1.jpg)
+![Photo for How to Choose Sports Drinks and When to Drink Them for Running](https://runivore.com/wp-content/uploads/2023/07/How-to-Choose-Sports-Drinks-A-Comprehensive-Guide1.jpg)
 
 We all have different lifestyles and diverse running abilities and experiences, so the sports drinks that work for some may not work for others. At [Runivore](/new-runivore-mission-learn-everything-there-is-to-know-about-energy-gels/), we aim to provide knowledge to help you select sports nutrition and design fueling strategies that meet your specific needs. Here are a few guidelines for making informed choices.
 
@@ -64,7 +64,7 @@ Understanding the ingredients in your sports drink is crucial, especially if you
 
 Some sports drink products, such as [Maurten Drink Mix 160](/review-maurten_drinkmix160/), focus on replenishing glycogen stores and have higher carbohydrate concentrations. Brands like [Nuun emphasize hydration](/review-sports-drink-nuun-energy/) and deliver electrolytes with minimal added sugar. Other drinks, such as [32GI's Hydrate](/review-sportsdrink-32gi-hydrate/), provide a daily dose of key nutrients pre-run and contain micro-nutrients like vitamins and essential minerals that aren't in the electrolyte category.
 
-![](https://runivore.com/wp-content/uploads/2023/06/nuunenergypackage-225x300.jpg)
+![How to Choose Sports Drinks and When to Drink Them for Running package](https://runivore.com/wp-content/uploads/2023/06/nuunenergypackage-225x300.jpg)
 
 Let's look at the key nutrients and ingredients found in sports drinks.
 

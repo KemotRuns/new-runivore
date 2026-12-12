@@ -27,7 +27,7 @@ Precision has a non-distinctive, fruity flavor that is pleasant but with a mild 
 
 The energy gel, formulated based on a 2:1 glucose-to-fructose ratio, comes in two sizes: a pouch with a resealable twist cap [containing 90 g of carbohydrates](/review-energy-gel-precision-fuel-pf90/) and a more [compact sachet with 30 g of carbohydrates](/review-energy-gel-precision-pf30/).
 
-![](https://runivore.com/wp-content/uploads/2023/03/pf90package.png)
+![4 Best Energy Gels We've Reviewed and Raced with in 2023 package](https://runivore.com/wp-content/uploads/2023/03/pf90package.png)
 
 ## Best integrated energy gel - GU Roctane
 
@@ -46,7 +46,7 @@ Speaking of GU Original, we would like to throw in a bonus recommendation. If yo
 
 It supplies 22 g of carbohydrates and 40 mg of caffeine from green tea extract. The flavor has a mild spicy kick and a pleasant bitterness to balance the sweetness of the gel. We wouldn't recommend fueling an entire marathon with only this option, but it's a nice change of pace to mix into your fueling plan and prevent flavor fatigue.
 
-![](https://runivore.com/wp-content/uploads/2023/07/GUcolamepackage.png)
+![4 Best Energy Gels We've Reviewed and Raced with in 2023 package](https://runivore.com/wp-content/uploads/2023/07/GUcolamepackage.png)
 
 ## Best carb-packed energy gel - SiS Beta Fuel
 
@@ -62,7 +62,7 @@ _**Fun fact:** The first version of Beta Fuel, launched in 2018, was an isotonic
 
 Here's an in-depth [comparison between SiS Beta Fuel and Precision](/review-energy-gel-sis-beta-pf990/).
 
-![](https://runivore.com/wp-content/uploads/2023/06/sis_betavsgo-scaled.jpg)
+![Sis betavsgo](https://runivore.com/wp-content/uploads/2023/06/sis_betavsgo-scaled.jpg)
 
 ## Best energy gel you've never heard of - Mag-On
 
@@ -74,7 +74,7 @@ However, whether the magnesium content makes a difference is hard to tell. I per
 
 If you prefer a watery consistency and tart, fruity flavors, Mag-on won't disappoint. We find the Japanese-made energy gels pleasantly light and tart, especially delightful for hotter temperatures.
 
-![](https://runivore.com/wp-content/uploads/2023/03/IMAG0228-scaled.jpg)
+![Photo for 4 Best Energy Gels We've Reviewed and Raced with in 2023](https://runivore.com/wp-content/uploads/2023/03/IMAG0228-scaled.jpg)
 
 There you have it! Four gels, each with its unique features and benefits. We hope you find the recommendations helpful and feel free to click on the links for full review and comparison articles.
 

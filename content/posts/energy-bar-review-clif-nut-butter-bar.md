@@ -21,7 +21,7 @@ If only one brand can be credited for energy bars' crossover from sports nutriti
 
 ## What is Clif Nut Butter Bar? Ingredients and nutrition facts
 
-![](https://runivore.com/wp-content/uploads/2023/10/clifnutnutri.png)
+![Clif Nut Butter Bar nutrition facts](https://runivore.com/wp-content/uploads/2023/10/clifnutnutri.png)
 
 ###### Source: Clif Bar website
 
@@ -31,7 +31,7 @@ If you want to get technical, the Chocolate and Peanut Butter flavor is not a nu
 
 The majority of the ingredients are organic, and the bar contains a variety of micro-nutrients like electrolytes, trace minerals, and vitamins.
 
-![](https://runivore.com/wp-content/uploads/2023/10/clifnutingre.png)
+![Clif Nut Butter Bar ingredients](https://runivore.com/wp-content/uploads/2023/10/clifnutingre.png)
 
 ###### Source: Clif Bar website
 
@@ -49,7 +49,7 @@ If you're not a super health-conscious person who needs to watch your sugar inta
 
 The bar comes in two other flavors: Peanut Butter and Chocolate Chip & Peanut Butter.
 
-![](https://runivore.com/wp-content/uploads/2023/10/clifnutbar.png)
+![Photo for Clif Nut Butter Bar](https://runivore.com/wp-content/uploads/2023/10/clifnutbar.png)
 
 ## Is Clif Nut Bar healthy?
 
@@ -65,7 +65,7 @@ Despite its high caloric content, Clif Nut Butter Bar comes in a compact 13.5 cm
 
 The wrapper rips open easily, so eating the bar while hiking, running, or cycling shouldn't be an issue.
 
-![](https://runivore.com/wp-content/uploads/2023/10/clifnutpckage-scaled.jpg)
+![Clif Nut Butter Bar package](https://runivore.com/wp-content/uploads/2023/10/clifnutpckage-scaled.jpg)
 
 ## Conclusion - when should you eat Clif Nut Butter Bar?
 

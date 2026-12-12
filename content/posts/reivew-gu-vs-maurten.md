@@ -34,7 +34,7 @@ GU Roctane Strawberry Kiwi versus Maurten Gel 100. Can the king hang on to the t
 
 Read our full [GU Roctane review](/review-energygel-gu-roctane-strawberry/). 
 
-![](https://runivore.com/wp-content/uploads/2023/03/81OI-4jvtLL._AC_SL1500_-300x261.jpg)
+![Photo for Energy Gel Comparison](https://runivore.com/wp-content/uploads/2023/03/81OI-4jvtLL._AC_SL1500_-300x261.jpg)
 
 #### **What is Maurten Gel 100?  
 **
@@ -46,7 +46,7 @@ Read our [full Maurten review](/review-what-is-maurten-hydrogel-the-no-nonsense-
 
 GU Roctane packed all the bells and whistles, more electrolytes and amino acids. Maurten, on the other hand, introduced technology never-before-used in the sports fuel sector and redefined the glucose-fructose combination.
 
-![](https://runivore.com/wp-content/uploads/2023/03/murten-300x300.png)
+![Photo for Energy Gel Comparison](https://runivore.com/wp-content/uploads/2023/03/murten-300x300.png)
 
 ## Ingredients
 
@@ -93,7 +93,7 @@ I tested GU Roctane's Strawberry Kiwi flavor, but the product series consists of
 
 [Maurten offers one other energy gel](/review-energy-gel-maurten-caf100/), Caf 100. It tastes the same but with 100 mg of caffeine added.
 
-![](https://runivore.com/wp-content/uploads/2023/03/copyright-www.trufit.eu-1100-maurten-sports-fuel-gel-caf-100-40g-300x300.png)
+![Photo for Energy Gel Comparison](https://runivore.com/wp-content/uploads/2023/03/copyright-www.trufit.eu-1100-maurten-sports-fuel-gel-caf-100-40g-300x300.png)
 
 I'm of the school that there are no tasty energy gels, but some are palatable. Slamming down a fruity syrup will never be enjoyable, but I have been using GU since I started running, so I'm used to them.  In the flavor department, GU Roctane Strawberry Kiwi offers no surprises. If you're a fan of GU, you should have zero issues. It's light with a pleasant tartness kick. One of the better fruity gels I've tried.
 
@@ -123,7 +123,7 @@ Another tie.
 
 I want to reiterate that GU Roctane and Maurten Gel 100 work very well for me. It's like picking between pancakes or waffles, [Magic or Bird](https://bleacherreport.com/articles/699088-magic-johnson-and-larry-bird-the-rivalry-that-transformed-the-nba), Aspen or Vail. There is no wrong choice.
 
-![](https://runivore.com/wp-content/uploads/2023/03/istockphoto-1168757141-612x612-1-300x300.jpg)
+![Photo for Energy Gel Comparison](https://runivore.com/wp-content/uploads/2023/03/istockphoto-1168757141-612x612-1-300x300.jpg)
 
 However, I have Maurten winning by a hair. The reason is something called taste fatigue.
 

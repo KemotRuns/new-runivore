@@ -59,7 +59,6 @@ I could sense the sloshing and movement of the liquid within the packet (very mu
 
 In this GU Liquid Energy Gel review, I share my experience of trying this new product during a 15-mile training trail run. I tried the [GU Liquid Energy Strawberry Banana](https://guenergy.com/products/liquid-energy-gel?variant=31923924271155), as well as the [Orange](https://guenergy.com/products/liquid-energy-gel?variant=31923924238387) and the [Coffee](https://guenergy.com/products/liquid-energy-gel?variant=31923924140083) flavors, these last two come with 20 and 40 mg of caffeine respectively.
 
-[](https://runivore.com/wp-content/uploads/2022/10/Whats-Inside-Energy-Gels-4.jpg)
 
 #### Marketing Claim – GU gel in a refreshingly light and smooth liquid form
 

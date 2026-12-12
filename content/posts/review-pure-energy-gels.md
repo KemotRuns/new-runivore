@@ -78,7 +78,7 @@ Pure energy gels are right on the mark in nutritional content, providing 20+g of
 
 Unfortunately, _Banana & Manuka Honey_ was one of the worst-tasting energy gels I've had. This is coming from a person that likes banana and honey. Combined with its thick syrupy texture, it wasn't my cup of tea. ([Here's a full review](/review-honey-stinger-organic-energy-gels-instant-surge/) on another honey-based energy gel, Honey Stinger Gold) Orange Lemon Lime was more palatable. Most citric flavor energy gels I've tried are lighter and more tart. This one, however, is a heavy syrup. Of course, when it comes to flavor, it's highly subjective. To be fair, I would like to have on record that most of the guys in my [training group](/inspiration-pros-cons-running-alone/) of eight runners find Pure very acceptable.
 
-#### ![](https://runivore.com/wp-content/uploads/2022/09/purepackage-300x300.png)
+#### ![Pure Energy Gels package](https://runivore.com/wp-content/uploads/2022/09/purepackage-300x300.png)
 
 #### Packaging
 

@@ -43,17 +43,17 @@ Here are several points underscored on the product page:
 -   A ratio of 1:0.8 enhances total exogenous carbohydrate oxidation by 17% compared with a 2:1 ratio. In layperson terms, it's the human body's ability to process ingested carbohydrates.
 -   Based on its research, SiS claims that athletes can process up to 120 g of carbohydrates via SiS Beta Fuel Gel per hour with less stomach stress.
 
-![](https://runivore.com/wp-content/uploads/2023/02/betafuelgel-300x300.png)
+![Photo for SiS](https://runivore.com/wp-content/uploads/2023/02/betafuelgel-300x300.png)
 
 ## What are the ingredients of SiS Beta Fuel Gel?
 
 I wasn't joking when I said super gel. At 60 ml, SiS Beta Fuel Gel provides 158 calories and 40 g of carbohydrates, of which 19 g are from sugar. For reference, a [GU energy gel is typically around 30 ml](/review-best-tasting-energy-gels-gu-hammer/) and contains 100 calories and 20-25 g of carbohydrates.
 
-![](https://runivore.com/wp-content/uploads/2023/02/factsbeta.png)
+![Photo for SiS](https://runivore.com/wp-content/uploads/2023/02/factsbeta.png)
 
 Water, maltodextrin from maize, and fructose are the three main ingredients. Certainly, not a natural gel.
 
-![](https://runivore.com/wp-content/uploads/2023/02/ingredientbeta.png)
+![Photo for SiS](https://runivore.com/wp-content/uploads/2023/02/ingredientbeta.png)
 
 ## What are the taste and consistency of SiS Beta Fuel Gel?
 

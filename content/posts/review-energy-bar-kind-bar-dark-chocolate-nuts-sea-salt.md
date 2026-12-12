@@ -23,13 +23,13 @@ Many energy and protein bars play up their "naturalness," but most are just [can
 
 I have fueled several trail runs with Kind Nut Bars and ate them as an afternoon snack over the past month. Below is a review of the [Dark Chocolate Nuts & Sea Salt flavor](https://www.kindsnacks.com/bars/nut-bars/dark-chocolate-nuts-sea-salt-M17751.html). Let's dive in.
 
-![](https://runivore.com/wp-content/uploads/2023/07/kindbar_box.png)
+![Kindbar box](https://runivore.com/wp-content/uploads/2023/07/kindbar_box.png)
 
 ## What are the ingredients and nutrition facts of Kind Nut Bar?
 
-![](https://runivore.com/wp-content/uploads/2023/07/kindnutri.png)
+![Kind Nut Bar nutrition facts](https://runivore.com/wp-content/uploads/2023/07/kindnutri.png)
 
-![](https://runivore.com/wp-content/uploads/2023/07/kindingred.png)  
+![Kind Nut Bar ingredients](https://runivore.com/wp-content/uploads/2023/07/kindingred.png)  
 
 ###### (_from product website)_
 
@@ -72,4 +72,4 @@ A Kind Nut Bar is slightly longer than the length of your palm. Its wrapper is p
 
 I want to point out one thing. Since the Kind Nut Bar's wrapper is transparent, remember to store the bars in places away from direct sunlight; otherwise, you may find a faster degradation of bar quality and flavor. This is something we learned during our bar-making days.
 
-![](https://runivore.com/wp-content/uploads/2023/07/kindbar_individual.png)
+![Kindbar individual](https://runivore.com/wp-content/uploads/2023/07/kindbar_individual.png)

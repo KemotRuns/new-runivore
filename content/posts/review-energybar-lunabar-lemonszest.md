@@ -43,11 +43,11 @@ Here are the ingredients list and nutritional facts of Luna Bar LemonZest.
 
 At 48 g per bar, the energy bar provides 190 calories, 8 g of protein, 6 g of fat, and 28 g of carbohydrates, of which 9 g are from added sugar. Other nutrients include 3 g of [dietary fiber](https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/fiber/art-20043983), iron, potassium, vitamin E, phosphorus, and magnesium.
 
-![](https://runivore.com/wp-content/uploads/2023/02/lemonzestnutri.png)
+![Luna Bar nutrition facts](https://runivore.com/wp-content/uploads/2023/02/lemonzestnutri.png)
 
 The list is long but includes many ingredients from organic sources. With so many vegetable oils and syrups, I'm pleasantly surprised that the bar only contains 9 g of total sugar and 3 g of saturated fat, both on par with Larabar, [an option with much simpler ingredients.](/review-energy-bar-larabar-peanutbutter-chocolatechip/)
 
-![](https://runivore.com/wp-content/uploads/2023/02/lemoningred.png)
+![Luna Bar ingredients](https://runivore.com/wp-content/uploads/2023/02/lemoningred.png)
 
 #### What are the taste and consistency of Luna Bars?
 
@@ -65,7 +65,7 @@ Besides long outdoor adventures, as mentioned above, Luna Bars can obviously ser
 
 As an energy fuel for pre- and mid-exercise or a quick recovery snack post-workout, they're good options.
 
-![](https://runivore.com/wp-content/uploads/2023/02/LUNABAR-300x300.jpg)
+![Photo for Luna Bar](https://runivore.com/wp-content/uploads/2023/02/LUNABAR-300x300.jpg)
 
 #### Conclusion
 

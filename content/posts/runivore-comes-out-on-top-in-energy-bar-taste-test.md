@@ -12,7 +12,6 @@ legacy: {"wpId":2051,"wpUrl":"https://runivore.com/runivore-comes-out-on-top-in-
 seo: {"title":null,"noindex":false}
 ---
 
-[](https://runivore.com/wp-content/uploads/2015/10/TasteTestWinner_ver2.png)
 
 We were very happy to be part of our first taste test, and the results are in, from the Sports Bar Taste Test at the The Great Relay Hong Kong. Runners were presented with a variety of top bars on the market. See the results below. Thanks Gone Running for sharing!
 
