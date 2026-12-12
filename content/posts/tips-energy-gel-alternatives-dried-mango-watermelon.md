@@ -23,7 +23,7 @@ Ultrarunners! Meet dried mango and watermelon.
 
 ## Why is dried mango a great energy gel alternative?
 
-![](https://runivore.com/wp-content/uploads/2023/06/Untitled-design1-1024x576.jpg)
+![Photo for Best Energy Gel Alternatives for Ultramarathons](https://runivore.com/wp-content/uploads/2023/06/Untitled-design1-1024x576.jpg)
 
 Dried mangoes satisfy several criteria for ultramarathon fueling: delicious, energy- and nutrient-rich, and easy to carry.
 
@@ -63,7 +63,7 @@ It's a solid food containing dietary fiber, so it reacts slower than energy gels
 
 ## Why is watermelon a great energy gel alternative?
 
-![](https://runivore.com/wp-content/uploads/2023/06/Untitled-design-1024x576.jpg)
+![Photo for Best Energy Gel Alternatives for Ultramarathons](https://runivore.com/wp-content/uploads/2023/06/Untitled-design-1024x576.jpg)
 
 If you have crew support, I wholeheartedly recommend including watermelon in your snack repertoire. It's a super delicious option for hydration and getting in some carbohydrates and micro-nutrients.
 

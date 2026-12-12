@@ -37,7 +37,7 @@ So how to bring honey without getting all sticky?
 
 Already [commercialized as an endurance fuel](https://www.maple7.cc/en/products/) and endorsed by world-class athletes, [including ironman Lionel Sanders](https://www.triathlete.com/nutrition/race-fueling/lionel-sanders-fuels-with-maple-syrup-should-you/), maple syrup is widely accepted as one of the best substitutes for energy gels.
 
-![](https://runivore.com/wp-content/uploads/2023/01/Maple-syrup-1024x585.jpg)
+![Maple syrup](https://runivore.com/wp-content/uploads/2023/01/Maple-syrup-1024x585.jpg)
 
 Maple syrup is 67% sugar (primarily sucrose), 33% water, and has an even more diverse micro-nutrient profile than honey. One tablespoon (14.7 ml) of maple syrup provides about 13g of carbohydrates and 52 calories.
 
@@ -49,7 +49,7 @@ When it comes to sustainability, maple syrup gets an A+ in my book. It's vegan-f
 
 Nut butter is a healthy, calorie-packed option for athletes that are fat-adapted, following a low-carb diet or training for lower intensity events.
 
-![](https://runivore.com/wp-content/uploads/2023/01/nut-butter-1024x585.jpg)
+![Nut butter](https://runivore.com/wp-content/uploads/2023/01/nut-butter-1024x585.jpg)
 
 It has a balanced nutritional profile, providing healthy fats, protein, some carbohydrates as well as a plethora of minerals and vitamins. One tablespoon of almond butter, for example, provides 98 calories, 9g of fat, 3.4g of protein, and 3g of carbohydrates.
 
@@ -61,7 +61,7 @@ Here's a pro-tip: keep nut butter closer to your body in lower temperatures. You
 
 Dried mango, berries, dates, and apricots are some of my favorites for going the distance. When I'm power hiking up a huge mountain and have been moving for 20 straight hours, the [last thing I want is another](/what-is-yokan-imuraya-sports-yokan/) energy gel.
 
-![](https://runivore.com/wp-content/uploads/2023/01/dried-fruit-1024x585.jpg)
+![Dried fruit](https://runivore.com/wp-content/uploads/2023/01/dried-fruit-1024x585.jpg)
 
 Dried fruits are delicious, packed with nutrients, full of energy, and easy to take along – best of four freaking worlds!
 

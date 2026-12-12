@@ -27,7 +27,6 @@ Aaannnnd one more thing. I just want to let you know that I cut off caffeine, bo
 
 The things we do to give you helpful reviews.
 
-[](https://runivore.com/wp-content/uploads/2022/10/guarana.png)
 
 #### Marketing claims
 
@@ -49,7 +48,7 @@ In addition, coffee upsets the stomach of some athletes, so guarana is an altern
 
 #### Ingredients and nutritional facts
 
-[![](https://runivore.com/wp-content/uploads/2022/10/32GInutrition.png)](https://runivore.com/wp-content/uploads/2022/10/32GInutrition.png)
+[![32GI Guarana Caffeine Shot nutrition facts](https://runivore.com/wp-content/uploads/2022/10/32GInutrition.png)](https://runivore.com/wp-content/uploads/2022/10/32GInutrition.png)
 
 The Guarana Caffeine Shot still contains 3.3g of carbohydrates, of which 2.3g is sugar, mostly from brown rice syrup.
 
@@ -71,7 +70,7 @@ Just like its energy gels, the caffeine shot comes in the patented one-hand snap
 
 Simply snap it in half with one hand to open up a crack at the center and suck. It's easy and mess-free.
 
-![](https://runivore.com/wp-content/uploads/2023/02/32giproduct-1024x1024.jpg)
+![Photo for 32GI Guarana Caffeine Shot](https://runivore.com/wp-content/uploads/2023/02/32giproduct-1024x1024.jpg)
 
 #### Performance
 

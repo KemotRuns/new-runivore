@@ -42,7 +42,7 @@ As the self-proclaimed best-selling, all-natural energy gel, [Huma](https://www.
 
 Here are the ingredient list and nutritional facts of one of its flavors.
 
-![](https://runivore.com/wp-content/uploads/2023/03/huma.png)
+![Photo for SiS vs. Maurten vs. Huma](https://runivore.com/wp-content/uploads/2023/03/huma.png)
 
 The carbohydrate sources are [fruit puree](/review-energy-gel-powergel-smoothie/) (fructose), cane sugar (sucrose), and brown rice syrup (glucose). Ssugar from natural sources as advertised. The energy gel also provides 1-2 g of dietary fiber, which should theoretically slow sugar absorption, help you avoid big blood sugar spikes and crashes, and make it easier on your digestive system.
 
@@ -103,7 +103,7 @@ Many energy gels in the market consist of at least ten to twenty ingredients wit
 
 #### SiS Go Isotonic Energy Gel – no water needed
 
-![](https://runivore.com/wp-content/uploads/2023/01/SIS-isotonic-apple-225x300.webp)
+![Sis isotonic apple](https://runivore.com/wp-content/uploads/2023/01/SIS-isotonic-apple-225x300.webp)
 
 [_**Isotonic solution:**_](https://uniontestprep.com/hesi-exam/blog/isotonic-hypotonic-and-hypertonic-solutions) A solution with the same salt concentration as cells and blood. It's used as intravenously infused fluids in medical patients.
 
@@ -115,7 +115,7 @@ We [tested the energy gel on a mountain road run](/review-what-is-sis-isotonic-e
 
 Here are the nutritional facts and ingredients of SiS Go Isotonic Energy Gel.
 
-![](https://runivore.com/wp-content/uploads/2023/03/Sis1.png) ![](https://runivore.com/wp-content/uploads/2023/03/Sis2.png)
+![Photo for SiS vs. Maurten vs. Huma](https://runivore.com/wp-content/uploads/2023/03/Sis1.png) ![Photo for SiS vs. Maurten vs. Huma](https://runivore.com/wp-content/uploads/2023/03/Sis2.png)
 
 The majority of the carbohydrates come from maltodextrin. Compared with other sugars, it requires less water to digest. It is an excellent way to get quick calories without dehydrating.
 

@@ -39,4 +39,4 @@ Even though I may not be trying to speed up at the end of an ultra, I need to us
 
 I suggest runners perform this training once or twice a month.
 
-![](https://runivore.com/wp-content/uploads/2017/10/KimDavis-Ambassador-1024x683-1024x683.jpg)
+![KimDavis Ambassador 1024x683](https://runivore.com/wp-content/uploads/2017/10/KimDavis-Ambassador-1024x683-1024x683.jpg)

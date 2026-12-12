@@ -43,7 +43,7 @@ Japanese road races are well organized but known for long waits in the pens. To 
 
 For such a big event, I had to stand and wait for much longer than I was used to. Warmup was almost pointless, especially in such cold weather. Muscles and joints were going to be stiff regardless. I had to find ways to stay warm and keep my energy level up.
 
-![](https://runivore.com/wp-content/uploads/2023/03/333094253_943087090033324_6612402893847927435_n-768x1024.jpg)
+![Photo for Energy Gel](https://runivore.com/wp-content/uploads/2023/03/333094253_943087090033324_6612402893847927435_n-768x1024.jpg)
 
 **My gel selections and reasons:**
 
@@ -61,17 +61,17 @@ The energy gel comes in a resealable design perfect for "micro-dosing," allowing
 
 **1 x 32GI Guarana Caffeine Shot an hour before the race.** 
 
-![](https://runivore.com/wp-content/uploads/2023/03/332886441_598009535133496_8733418116286260231_n-1024x768.jpg)
+![Photo for Energy Gel](https://runivore.com/wp-content/uploads/2023/03/332886441_598009535133496_8733418116286260231_n-1024x768.jpg)
 
 It provides 60 mg of caffeine per 4.5 g pack. Pure liquid guarana is the caffeine source instead of coffee. Guarana is maybe less sensitive to the stomach. The shot also contains 13 calories and 3.3 g of carbohydrates, of which 2.3 g is sugar, mostly from brown rice syrup. It was a long wait, so I took caffeine to stay alert. ([Read our full review](/review-32gi-guarana-caffeine-shot-separating-energy-gel-caffeine/))
 
-![](https://runivore.com/wp-content/uploads/2023/03/caffeine-300x300.png)
+![Photo for Energy Gel](https://runivore.com/wp-content/uploads/2023/03/caffeine-300x300.png)
 
 **1 x [Maurten Gel](/review-energygel-comparison-sis-maurten-huma/) 100 20 minutes before the gun.**
 
 It's a 40 g energy gel with 100 calories and 25 g of carbohydrates at a 1:0.8 glucose-to-fructose ratio. The company claims that the carbohydrates are encapsulated in a hydrogel, which can bypass the stomach to the intestines and can be absorbed faster without causing gastrointestinal distress. The gel also provides 35 mg of sodium and 21.6 mg of calcium. It's mildly sweet with a unique consistency similar to jello that's not quite completely set. ([Read full review](/review-what-is-maurten-hydrogel-the-no-nonsense-energy-gel/))  
 
-![](https://runivore.com/wp-content/uploads/2023/03/murten-300x300.png)
+![Photo for Energy Gel](https://runivore.com/wp-content/uploads/2023/03/murten-300x300.png)
 
 I wasn't too worried about hydration since it was a cold day. I'm not a heavy sweater, to begin with, so water provided by the organizer along the course did the job. 
 
@@ -107,7 +107,7 @@ From 30 km to 36 km, the course was undulating and rose 100 m in elevation. And 
 
 In hindsight, I should have packed one more Maurten hydrogel as a backup.
 
-![](https://runivore.com/wp-content/uploads/2023/03/S__7979186.jpg)
+![Photo for Energy Gel](https://runivore.com/wp-content/uploads/2023/03/S__7979186.jpg)
 
 **To the finish**
 

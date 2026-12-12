@@ -36,7 +36,7 @@ At 32 g per packet, the Strawberry Kiwi energy gel delivers 100 calories and 21g
 
 There are many ingredients, with maltodextrin, water, and fructose topping the list. Lots of chemically sounding items, but they're there to provide electrolytes and amino acids.
 
-![](https://runivore.com/wp-content/uploads/2022/12/GU_-_Strawberry_Kiwi_Energy_Gel_35e20d79-54bf-45bf-9328-666e96f6d714_1200x.jpg)
+![GU   Strawberry Kiwi Energy Gel 35e20d79 54bf 45bf 9328 666e96f6d714 1200x](https://runivore.com/wp-content/uploads/2022/12/GU_-_Strawberry_Kiwi_Energy_Gel_35e20d79-54bf-45bf-9328-666e96f6d714_1200x.jpg)
 
 ## What are the taste and consistency of GU Roctane?
 
@@ -48,7 +48,7 @@ Roctane gels are the exact same size and packaged the same way as Original. It f
 
 ## Does GU Roctane work?
 
-[I wanted to practice eating energy gels](/energy-gel-dos-and-donts/) while running at near-marathon to marathon effort. I had four gels with me - two [Maurten Hydrolgels](https://www.maurten.com/?fbclid=IwAR2AUzdsRTROgd-oheYMG1QI1YVWIw3RY2nat8rf770hFEC35Q6j4vbAR_Q) and two Roctane Strawberry Kiwi gels - and took one every 25-30 minutes.
+[I wanted to practice eating energy gels](/energy-gel-dos-and-donts/) while running at near-marathon to marathon effort. I had four gels with me - two [Maurten Hydrolgels](https://www.maurten.com/) and two Roctane Strawberry Kiwi gels - and took one every 25-30 minutes.
 
 I alternated the gels (Maurten, GU Roctane, Maurten, GU Roctane) to compare the two products. [The Maurten Hydrogel review is one of our most read pieces.](/review-what-is-maurten-hydrogel-the-no-nonsense-energy-gel/)
 
@@ -76,7 +76,7 @@ GU also recommends using Roctane as a pre-race for efforts that are less than on
 
 **November 17, 2023**
 
-![](https://runivore.com/wp-content/uploads/2023/11/GUroctane2.jpg)
+![Photo for GU Roctane](https://runivore.com/wp-content/uploads/2023/11/GUroctane2.jpg)
 
 A few weeks ago, I had the good fortune of running the _Javelina Jundred_. GU was one the main sponsors and provided unlimited Roctane gels, Roctane drinks, and energy chews at all four aid stations along the looped course. Most of the GU Roctane gel flavors were caffeinated, including [Chocolate Coconut and Blueberry Pomegranate](https://guenergy.com/products/roctane-energy-gel?variant=31169163296819).
 
@@ -92,7 +92,7 @@ Regarding performance, the gels were effective in sustaining my energy level and
 
 It was my first time running in the desert. I'm typically a fan of GU products, but if I ever race in low-humidity, high-temperature locations again, I would select more watery options to power me forward.
 
-![](https://runivore.com/wp-content/uploads/2023/11/javelinajundred.jpg)
+![Photo for GU Roctane](https://runivore.com/wp-content/uploads/2023/11/javelinajundred.jpg)
 
 ###### (The start of 2023 Javelina Jundred)
 

@@ -52,7 +52,7 @@ All four flavors of the sports chews have the same nutritional profile: ![Nutri
 
 I was pleasantly surprised to find the chews retained their jelly-like quality throughout a four-hour run. I ate three packs and they stayed intact and did not melt. 
 
-![](https://runivore.com/wp-content/uploads/2023/06/32gi-chew-close-up-1024x697.jpg) ![](https://runivore.com/wp-content/uploads/2023/06/rasberry-chew-1024x666.jpg)
+![Photo for 32GI Sports Chews](https://runivore.com/wp-content/uploads/2023/06/32gi-chew-close-up-1024x697.jpg) ![Rasberry chew](https://runivore.com/wp-content/uploads/2023/06/rasberry-chew-1024x666.jpg)
 
 Although the company claims that the chews could be consumed in parts - as in 1/4 at a time - I would need to open the package more cleanly and then be a little more considerate about carrying them safely. 
 

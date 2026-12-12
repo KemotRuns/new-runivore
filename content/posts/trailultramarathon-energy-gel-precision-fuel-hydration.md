@@ -25,7 +25,7 @@ _(This article is not sponsored by PFH or other companies. We purchased all the 
 
 **I brought in my hydration vest:**
 
-![](https://runivore.com/wp-content/uploads/2023/03/pf90package.png)
+![How I Fueled 50 km Trail Ultra with Precision Fuel & Hydration package](https://runivore.com/wp-content/uploads/2023/03/pf90package.png)
 
 -   2 x PF 90 Gels ([read full review](/review-energy-gel-precision-fuel-pf90/))
 -   2 x PF 30 Gels ([read full review](/review-energy-gel-precision-pf30/))
@@ -34,7 +34,7 @@ _(This article is not sponsored by PFH or other companies. We purchased all the 
 -   2 x 32GI Guarana Caffeine Shots ([read full review](/review-32gi-guarana-caffeine-shot-separating-energy-gel-caffeine/))
 -   Dried mango 
 
-![](https://runivore.com/wp-content/uploads/2023/05/PF30chewpackage-225x300.jpg)
+![How I Fueled 50 km Trail Ultra with Precision Fuel & Hydration package](https://runivore.com/wp-content/uploads/2023/05/PF30chewpackage-225x300.jpg)
 
 **Available at aid stations:**
 
@@ -63,7 +63,7 @@ Water stations were located at 5 km, 16 km, 24 km, 32 km, 43km, and 47km.
 
 Temperatures began at around 23 degrees Celsius and steadily climbed to 30+ degrees.
 
-![](https://runivore.com/wp-content/uploads/2023/05/tnfprofile-1024x319.jpg)
+![Photo for How I Fueled 50 km Trail Ultra with Precision Fuel & Hydration](https://runivore.com/wp-content/uploads/2023/05/tnfprofile-1024x319.jpg)
 
 ## My fueling plan
 
@@ -81,7 +81,7 @@ To the best of my recollection, here is the timetable of what I ate.
 
 10 min before the gun, I took a 32GI Guarana Caffeine Shot. It had 60 mg of caffeine and not much else.
 
-![](https://runivore.com/wp-content/uploads/2023/02/32giproduct-300x300.jpg)
+![Photo for How I Fueled 50 km Trail Ultra with Precision Fuel & Hydration](https://runivore.com/wp-content/uploads/2023/02/32giproduct-300x300.jpg)
 
 #### 4:00-5:30 am  
 0-12 km
@@ -90,12 +90,12 @@ To the best of my recollection, here is the timetable of what I ate.
 -   At the 5 km water station, I only refilled my flasks with water—no caloric intake.
 -   For the first hour and a half, I fueled with the water+PF 90 concoction and two PH Electrolyte Capsules containing 250 mg of sodium and 150 mg of potassium each (the capsules are blister-packed).
 
-![](https://runivore.com/wp-content/uploads/2023/05/PHcapsule-1024x768.jpg)
+![Photo for How I Fueled 50 km Trail Ultra with Precision Fuel & Hydration](https://runivore.com/wp-content/uploads/2023/05/PHcapsule-1024x768.jpg)
 
 #### 5:30-7:00 am  
 12-22 km
 
-![](https://runivore.com/wp-content/uploads/2023/05/S__8618126-1024x683.jpg)
+![Photo for How I Fueled 50 km Trail Ultra with Precision Fuel & Hydration](https://runivore.com/wp-content/uploads/2023/05/S__8618126-1024x683.jpg)
 
 -   I continued to fuel with the second PF 90 I had in my hydration vest, taking [small sips directly from the pouch every 10 minutes](/review-energy-gel-sis-beta-pf990/) or so. I also consumed another PH Electrolyte Capsule.
 -   At the 16 km water station, I filled the two water flasks, one with water and the other with Pocari Sweat. I also munched on a few pieces of watermelon. My body always reacts well to [watermelons since it contains plenty of great nutrients](https://health.clevelandclinic.org/benefits-of-watermelon/) for [ultra-running](/the-best-energy-gels-for-ultramarathons/).
@@ -109,12 +109,12 @@ To the best of my recollection, here is the timetable of what I ate.
 -   I refilled my water flasks at the 24 km station. One flask was half water and half Pocari Sweat.
 -   I also had [half a banana](/whats-better-bananas-versus-energy-gels-as-race-fuel/).
 
-![](https://runivore.com/wp-content/uploads/2023/05/S__8618435-683x1024.jpg)
+![Photo for How I Fueled 50 km Trail Ultra with Precision Fuel & Hydration](https://runivore.com/wp-content/uploads/2023/05/S__8618435-683x1024.jpg)
 
 #### 8am-9am  
 28-36 km
 
-![](https://runivore.com/wp-content/uploads/2023/05/PF30-300x300.png)
+![Photo for How I Fueled 50 km Trail Ultra with Precision Fuel & Hydration](https://runivore.com/wp-content/uploads/2023/05/PF30-300x300.png)
 
 -   I had the same energy gel, energy chew, and electrolyte capsule combo as the previous hour—another 60 g of carbohydrates and 250 g of sodium.
 -   At the 32 km water station, I chowed on more watermelons. I believe this station ran out of Pocari. I downed water before refilling both flasks.
@@ -128,7 +128,7 @@ To the best of my recollection, here is the timetable of what I ate.
 #### 10 am to 11:06 am  
 8 km push to the finish and mostly downhill
 
-![](https://runivore.com/wp-content/uploads/2023/05/2048_486E6C20-EFB7-AA2D-844F-ACFE979F8FDF-683x1024.jpg)
+![Photo for How I Fueled 50 km Trail Ultra with Precision Fuel & Hydration](https://runivore.com/wp-content/uploads/2023/05/2048_486E6C20-EFB7-AA2D-844F-ACFE979F8FDF-683x1024.jpg)
 
 At the 43 km water station, I refilled only one of my flasks to save weight. Just 7 km left! I didn't even stop at the 47 km water station.
 

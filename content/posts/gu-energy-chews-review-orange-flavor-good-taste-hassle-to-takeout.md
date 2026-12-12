@@ -28,7 +28,7 @@ Here's a quick summary of what [GU Energy people](https://guenergy.com/collectio
 
 I tried the orange flavor. Here are the listed ingredients, and some thoughts about them: 
 
-![](https://runivore.com/wp-content/uploads/2023/03/GUEnergyChewsOrangeNutritional-1024x491.webp)
+![Photo for GU Energy Chews](https://runivore.com/wp-content/uploads/2023/03/GUEnergyChewsOrangeNutritional-1024x491.webp)
 
 -   The carbohydrates (fast sugars) are delivered via Tapioca Syrup, Organic Cane Sugar, and [Maltodextrin](https://www.healthline.com/health/food-nutrition/is-maltodextrin-bad-for-me#nutritional-value) which can help you raise your blood sugar fast.
 -   Pectin is there to help gelatinize the product, with sunflower oil and carnauba wax to also help with texture. 
@@ -62,7 +62,7 @@ There used to be a different package for the chews before - a long cylindrical p
 
 I tested the watermelon flavor of the GU Energy Chews. The ingredient list and nutritional content are very similar to that of the orange flavor Runivore Tom tried but with a few more items for coloring and fruity flavoring.
 
-![](https://runivore.com/wp-content/uploads/2023/03/chews-1024x489.png)
+![Photo for GU Energy Chews](https://runivore.com/wp-content/uploads/2023/03/chews-1024x489.png)
 
 I used the chews on a 23 km trail run with 1800 m+ elevation. It's the course of [Explore Your Backyard,](https://www.backyard.run/) a race we organized out here in Taiwan.
 

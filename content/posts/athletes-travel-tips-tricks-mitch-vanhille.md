@@ -14,7 +14,7 @@ seo: {"title":null,"noindex":false}
 
 This post comes from Runivore Ambassador and recent Kona Triathlon finisher Mitch Vanhille (Congrats Mitch!!). As a triathlete and ultra runner based in Singapore - he finds himself traveling quite a bit for races around the world and so he knows how to do it right. Without further ado, take it away Mitch:
 
-![](https://runivore.com/wp-content/uploads/2018/10/Screen-Shot-2018-10-17-at-2.02.13-PM.png)
+![Mitch inKONA](https://runivore.com/wp-content/uploads/2018/10/Screen-Shot-2018-10-17-at-2.02.13-PM.png)
 
 As I sit on the plane traveling to Kona, I thought this is an opportune time to talk about our race (travel) journey.
 
@@ -53,13 +53,13 @@ I always carry a large bottle of water with me that I frequently fill up. I also
 
 Bring healthy snacks along. The food on the plane might be very different from your day to day nutrition. Expect simple carbs, sugars, ‘unhealthy’ fats. I don’t say don’t eat it, yet moderate and top up with some high quality nutrients. For me those snacks can be nuts, avocado, banana, Runivore bites and bars…
 
-![](https://runivore.com/wp-content/uploads/2018/10/nutrition.jpg)
+![Athletes and Their Travel nutrition facts](https://runivore.com/wp-content/uploads/2018/10/nutrition.jpg)
 
 **Compression**
 
 I use both active and passive compression during flights to help me out. The passive compression is your standard compression pants or socks. The active compression are my “boots” that connect to a small compressor that you can use in any airplane electrical plug. For active compression, the compression is 10 times stronger than compression pants while massaging your legs in different zones. It is quite funny to see the look on people’s faces while I have my “boots” on, yet it feels like heaven while being on a flight. Pun intended.
 
-![](https://runivore.com/wp-content/uploads/2018/10/booties.jpg)
+![Photo for Athletes and Their Travel](https://runivore.com/wp-content/uploads/2018/10/booties.jpg)
 
 **Jetlag (especially if you are crossing time zones)**
 

@@ -51,7 +51,7 @@ Maurten simplified the ingredients of Caf 100 to only seven items. Pretty much j
   
 At 40 g per pack, Maurten Caf 100 delivers 100 calories, 100 mg of caffeine, and 25 g of carbohydrates, all from sugar. It also contains 22 mg of sodium and 6.4 mg of calcium. Overall, it's a very simplistic design, providing what is most important for endurance performance without bells and whistles.
 
-###### ![](https://runivore.com/wp-content/uploads/2023/08/caf100nutrition.png)
+###### ![Maurten Caf 100 nutrition facts](https://runivore.com/wp-content/uploads/2023/08/caf100nutrition.png)
 
 ###### Source: Maurten company website
 
@@ -71,7 +71,7 @@ I've recently tested [some big energy gels with high carbohydrate content](/revi
 
 Therefore, it was nice to use a normal-size option again. I had no issue consuming Maurten Caf 100 on the move when running or biking.
 
-![](https://runivore.com/wp-content/uploads/2023/08/caf100package-scaled.jpg)
+![Maurten Caf 100 package](https://runivore.com/wp-content/uploads/2023/08/caf100package-scaled.jpg)
 
 ## Does Maurten Caf 100 work?
 

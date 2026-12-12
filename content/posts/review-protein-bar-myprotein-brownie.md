@@ -21,7 +21,7 @@ Below is my experience consuming the protein bar's chocolate chip flavor and a c
 
 ## What is Myprotein Protein Brownie? Its ingredients and nutrition facts
 
-![](https://runivore.com/wp-content/uploads/2023/09/myproteinnutrition.png)
+![Myprotein Protein Brownie nutrition facts](https://runivore.com/wp-content/uploads/2023/09/myproteinnutrition.png)
 
 ###### Source: company website
 
@@ -31,7 +31,7 @@ Both its protein and carbohydrate content are on the high end compared with simi
 
 The primary protein sources are [milk protein](https://nutritionandmetabolism.biomedcentral.com/articles/10.1186/1743-7075-10-46), oat flour, and [soy protein](https://www.webmd.com/diet/what-to-know-soy-protein-isolate), and the bar also contains the protein-building block [glutamine](https://www.webmd.com/vitamins/ai/ingredientmono-878/glutamine) in peptide form.
 
-![](https://runivore.com/wp-content/uploads/2023/09/myproteiningredients.png)
+![Myprotein Protein Brownie ingredients](https://runivore.com/wp-content/uploads/2023/09/myproteiningredients.png)
 
 ###### Source: company webside
 
@@ -57,7 +57,7 @@ I have high standards when it comes to qualifying the [healthiness of an energy 
 
 Myprotein Protein Brownie is designed for post-exercise. With 23 g of protein, it undoubtedly fits the recovery rule of thumb of consuming 20-30 g of protein within 30-45 minutes after a workout.
 
-![](https://runivore.com/wp-content/uploads/2023/09/myproteinpackage-scaled.jpg)
+![Myprotein Protein Brownie package](https://runivore.com/wp-content/uploads/2023/09/myproteinpackage-scaled.jpg)
 
 The bar comes in pocket-size packaging and contains 27 g of carbohydrates, both valuable for replenishing glycogen mid-run. If you're running an [ultramarathon](/trailultramarathon-energy-gel-precision-fuel-hydration/) or going on a big hike, energy-packed solid foods can help you feel more satisfied during these extended adventures. For activities under 90 minutes, your digestive system likely can't process the bar fast enough to make an impact. Due to the dry texture, make sure you have water on hand to chase it down.
 

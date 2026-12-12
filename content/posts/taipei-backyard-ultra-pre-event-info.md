@@ -20,7 +20,7 @@ seo: {"title":null,"noindex":false}
 
 請仔細閱讀以下事項
 
-_**1\. 我們更換了活動場地與修改了路線（加長了天然地形的路段）。 會場改為 [浮洲兒童遊戲場](https://www.google.com/maps/place/%E6%B5%AE%E6%B4%B2%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4/@25.004817,121.4413814,17z/data=!4m5!3m4!1s0x34681d09a1262061:0x6991d7208d5dbcaf!8m2!3d25.003522!4d121.4406897)，[新路線地圖請點選](https://www.strava.com/routes/3044424583420245684?utm_medium=strava&utm_source=route_embed&strava_deeplink_url=strava%3A%2F%2Froutes%2F3044424583420245684&_branch_match_id=1138636934154625627&_branch_referrer=H4sIAAAAAAAAA32O3QqDMAyFn6a7tNJmIoMxBsM32MWuSqwZiq2W%2FrjXX%2F3Z7SCQ5JDvnPQxunDhPESPCxboXGGGaeSIr%2FJpF%2FqE9sYEvNGYFvWokjfXfmWYvDPR5DpIPdu8%2BDlFCnmQJQAIONcSRJl7VQOTTYpWWeqGZJl87CAT1aqGOXlNWd0cFNmWutN%2BoToitz61hR%2FUL%2F1f4BeW6Qks3AAAAA%3D%3D)。**_
+_**1\. 我們更換了活動場地與修改了路線（加長了天然地形的路段）。 會場改為 [浮洲兒童遊戲場](https://www.google.com/maps/place/%E6%B5%AE%E6%B4%B2%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4/@25.004817,121.4413814,17z/data=!4m5!3m4!1s0x34681d09a1262061:0x6991d7208d5dbcaf!8m2!3d25.003522!4d121.4406897)，[新路線地圖請點選](https://www.strava.com/routes/3044424583420245684)。**_
 
 2\. 活動將於 2023年 1月14日 7:00am 準時起跑。
 
@@ -41,7 +41,7 @@ _**1\. 我們更換了活動場地與修改了路線（加長了天然地形的�
 
 **Please read carefully!!**
 
-1\. We have changed the venue and adjusted the route to include more natural terrain sections. The event begins at [Fuzhou Children’s Park](https://www.google.com/maps/place/%E6%B5%AE%E6%B4%B2%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4/@25.004817,121.4413814,17z/data=!4m5!3m4!1s0x34681d09a1262061:0x6991d7208d5dbcaf!8m2!3d25.003522!4d121.4406897) and here is the [new course](https://www.strava.com/routes/3044424583420245684?utm_medium=strava&utm_source=route_embed&strava_deeplink_url=strava%3A%2F%2Froutes%2F3044424583420245684&_branch_match_id=1138636934154625627&_branch_referrer=H4sIAAAAAAAAA32O3QqDMAyFn6a7tNJmIoMxBsM32MWuSqwZiq2W%2FrjXX%2F3Z7SCQ5JDvnPQxunDhPESPCxboXGGGaeSIr%2FJpF%2FqE9sYEvNGYFvWokjfXfmWYvDPR5DpIPdu8%2BDlFCnmQJQAIONcSRJl7VQOTTYpWWeqGZJl87CAT1aqGOXlNWd0cFNmWutN%2BoToitz61hR%2FUL%2F1f4BeW6Qks3AAAAA%3D%3D).
+1\. We have changed the venue and adjusted the route to include more natural terrain sections. The event begins at [Fuzhou Children’s Park](https://www.google.com/maps/place/%E6%B5%AE%E6%B4%B2%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4/@25.004817,121.4413814,17z/data=!4m5!3m4!1s0x34681d09a1262061:0x6991d7208d5dbcaf!8m2!3d25.003522!4d121.4406897) and here is the [new course](https://www.strava.com/routes/3044424583420245684).
 
 2\. Taipei Backyard Ultra will begin at 7:00am sharp on Jan 14, 2023.
 

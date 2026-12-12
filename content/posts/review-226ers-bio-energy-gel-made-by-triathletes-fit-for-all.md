@@ -47,11 +47,11 @@ The brand spends quite a bit of real estate on the importance of electrolytes on
 
 1.  Bananas and strawberries rank amongst my top five favorite fruits. I don't care that you don't care =). I'm sharing the list here. 1. [Banana](/whats-better-bananas-versus-energy-gels-as-race-fuel/) 2. [Dragon fruit](https://www.webmd.com/food-recipes/benefits-dragon-fruit) 3. Mango 4. Pear 5. Strawberry
 
-This 226er energy gel has two of my favorites, so what can go wrong? Well...somehow, it doesn't taste like either. I don't want to slam the flavor of this product, as taste preference is personal, but it's subpar, to put it mildly. It's a thick-cough-syrupy-too-sweet kind of flavor. The first one I took shocked me. I'm curious to see if other products from the brand follow the same taste and consistency philosophy. ![](https://runivore.com/wp-content/uploads/2022/10/IMAG0171-300x225.jpg)
+This 226er energy gel has two of my favorites, so what can go wrong? Well...somehow, it doesn't taste like either. I don't want to slam the flavor of this product, as taste preference is personal, but it's subpar, to put it mildly. It's a thick-cough-syrupy-too-sweet kind of flavor. The first one I took shocked me. I'm curious to see if other products from the brand follow the same taste and consistency philosophy. ![Photo for 226ers Bio Energy Gel](https://runivore.com/wp-content/uploads/2022/10/IMAG0171-300x225.jpg)
 
 #### Packaging
 
-Yes, it's a tube, like travel-size toothpaste. It's compact, easy to open with a twist, and mess-free. But the tiny tip that breaks off will likely become litter if the athlete doesn't pay attention when breaking open the energy gel. ![](https://runivore.com/wp-content/uploads/2022/10/IMAG0173-225x300.jpg)
+Yes, it's a tube, like travel-size toothpaste. It's compact, easy to open with a twist, and mess-free. But the tiny tip that breaks off will likely become litter if the athlete doesn't pay attention when breaking open the energy gel. ![Photo for 226ers Bio Energy Gel](https://runivore.com/wp-content/uploads/2022/10/IMAG0173-225x300.jpg)
 
 #### Performance
 

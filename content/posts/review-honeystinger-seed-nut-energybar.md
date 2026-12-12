@@ -45,11 +45,11 @@ For your reference, you can review the detailed nutrition labels of the two bars
 
 ##### Honey Stinger Peanut Sunflower Seed Nut + Seed Bar Nutrition info
 
-![](https://runivore.com/wp-content/uploads/2023/06/honeystingerseednut.jpg)
+![Photo for Honey Stinger Seed and Nut Bar](https://runivore.com/wp-content/uploads/2023/06/honeystingerseednut.jpg)
 
 ##### Honey Stinger Almond Pumpkin Seed Nut + Seed Ingredients and Nutritional Info:
 
-![](https://runivore.com/wp-content/uploads/2023/01/Honey-Stinger-Almond-Pumpkin-Seed-nut-nutrition.webp)
+![Honey Stinger Seed and Nut Bar nutrition facts](https://runivore.com/wp-content/uploads/2023/01/Honey-Stinger-Almond-Pumpkin-Seed-nut-nutrition.webp)
 
 #### Conclusion
 

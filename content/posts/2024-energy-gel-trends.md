@@ -64,7 +64,7 @@ They reason that athletes should be more precise with their fueling. By dividing
 
 There is truth to that, but it's also clever marketing. Instead of buying one item, you now need two. And the stripped-down energy gels aren't necessarily cheaper than options with all the bells and whistles.
 
-![](https://runivore.com/wp-content/uploads/2023/06/PFHcapsule.jpg)
+![Photo for 5 Energy Gel Trends to Watch Out For in 2024](https://runivore.com/wp-content/uploads/2023/06/PFHcapsule.jpg)
 
 ###### Source: Precision Hydration website
 
@@ -76,7 +76,7 @@ Since the publishing of research studies concluding the human body can [process 
 
 It began with several brands unveiling energy gels with 30 g of carbohydrates. Then [SiS came out with the Beta Fuel series containing 40 g per pack](/review-energygel-sis-betafuelgel/). Santa Madre recently launched [the 60 g Unusual Gel](/review-energy-gel-santa-madre-unusual-gel/), and Precision Fuel & Hydration introduced a [90 g "Jumbo Gel."](/review-energy-gel-precision-fuel-pf90/) Even Maurten came out with a bigger gel that ramped up carbohydrate content to 40 g from 25 g in the original version.
 
-![](https://runivore.com/wp-content/uploads/2023/08/SANTA.png)
+![Photo for 5 Energy Gel Trends to Watch Out For in 2024](https://runivore.com/wp-content/uploads/2023/08/SANTA.png)
 
 ###### Source: Santa Madre website
 

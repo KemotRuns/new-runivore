@@ -31,7 +31,7 @@ Below are my favorite energy gels for ultramarathons for your reference. Man...t
 
 #### Honey Stinger Gold
 
-![](https://runivore.com/wp-content/uploads/2023/01/Package_Gel_Gold-BV001_Caddy-24Pk-Stack_1024x1024-300x300.webp)
+![Photo for The Best Energy Gels for Ultramarathons](https://runivore.com/wp-content/uploads/2023/01/Package_Gel_Gold-BV001_Caddy-24Pk-Stack_1024x1024-300x300.webp)
 
 At 30 g, [Honey Stinger Gold](http://honeystinger.sjv.io/doYR1y) provides 90 calories and 24 g of carbohydrates. It's 95% organic honey, so it offers an array of micro-nutrients as well, notably vitamin B complex.
 
@@ -39,7 +39,7 @@ The taste and consistency of Honey Stinger Gold are naturally…honey-like. If y
 
 #### Maurten Gel100
 
-![](https://runivore.com/wp-content/uploads/2022/07/207-766-200x300.jpg)
+![Photo for The Best Energy Gels for Ultramarathons](https://runivore.com/wp-content/uploads/2022/07/207-766-200x300.jpg)
 
 In the flavor category, I give [Maurten Gel100](https://www.maurten.com/) two thumbs up. The brand made its energy gels "more tasteless", instead of adding flavoring, to solve the unsolvable gel flavor issue. In a roundabout way, it sort of did provide a good solution.
 
@@ -49,7 +49,7 @@ Each sachet is 40 g and contains 100 calories and 25g of carbohydrates. The down
 
 #### Hammer Peanut Butter
 
-![](https://runivore.com/wp-content/uploads/2022/08/hammergel-300x300.png)
+![Photo for The Best Energy Gels for Ultramarathons](https://runivore.com/wp-content/uploads/2022/08/hammergel-300x300.png)
 
 At 30g, [Hammer](https://hammernutrition.com/) Peanut Butter packs 100 calories and 20g of carbohydrates. Pretty good bang for the weight. I'm one of those maniacs that eat peanut butter straight out of the jar with a spoon, so this flavor is right in my wheelhouse. Hammer plays up its branded chain amino acids (BCAA) content, which helps with preventing muscle tissue breakdown and fatigue during exercise.
 
@@ -57,7 +57,7 @@ Hammer has been in the energy fuel business for decades, so their products are e
 
 #### GU Vanilla Bean
 
-![](https://runivore.com/wp-content/uploads/2022/08/gupacket-300x300.png)
+![Photo for The Best Energy Gels for Ultramarathons](https://runivore.com/wp-content/uploads/2022/08/gupacket-300x300.png)
 
 This 30 g energy gel provides 100 calories and 22 g of carbohydrates per packet, just what the body needs. It also includes extra goodies such as 450 mg of BCAA, 60 mg of sodium, 20 mg of caffeine, and electrolytes potassium and calcium. It's a well-balanced option and my go-to caffeinated fuel.
 
@@ -69,7 +69,7 @@ If you're a fan of vanilla ice-cream or vanilla milkshake, it's a syrupy version
 
 #### Maple7
 
-![](https://runivore.com/wp-content/uploads/2022/07/產品概覽banner-1024x362-1.jpg)
+![Photo for The Best Energy Gels for Ultramarathons](https://runivore.com/wp-content/uploads/2022/07/產品概覽banner-1024x362-1.jpg)
 
 This is a brand based here in our home market, Taiwan. [Maple syrup](https://www.healthline.com/nutrition/maple-syrup) is widely accepted as a [fuel alternative](/energy-gel-alternatives/), so [Maple7 simply packaged pure maple syrup](https://www.maple7.cc/en/index/) into a well-designed sachet.
 
@@ -77,7 +77,7 @@ When it comes to natural and sustainability, it doesn't get any better than 100%
 
 #### 32GI
 
-![](https://runivore.com/wp-content/uploads/2023/01/Sports-Gel-Box-Blood-Orange_1022x-300x300.webp)
+![Sports gel box blood orange](https://runivore.com/wp-content/uploads/2023/01/Sports-Gel-Box-Blood-Orange_1022x-300x300.webp)
 
 [The patented one-hand snap design](/review-32gi-energy-gel/) is where [32GI](https://www.32gi.co.uk/products/sports-gels) gets an A plus plus! Its energy gels come in a flat packet the size of a credit card. Simply snap the package in half with only one hand to open up a crack at the center and suck. It's easy-breezy and mess-free.
 
@@ -85,7 +85,7 @@ At 27 g, it provides 84 calories (on the low side) and 21 g of carbohydrates. Re
 
 #### Morinaga Wieder In Jelly Energy
 
-![](https://runivore.com/wp-content/uploads/2022/08/6156FO8BHnL._SL1500_-200x300.jpg)
+![Photo for The Best Energy Gels for Ultramarathons](https://runivore.com/wp-content/uploads/2022/08/6156FO8BHnL._SL1500_-200x300.jpg)
 
 Westerners probably have never heard of [Morinaga Weider](https://www.amazon.com/Morinaga-Weider-Jelly-energy-pieces/dp/B00S4QIAFY/ref=sr_1_2?keywords=weider+in+jelly&qid=1660626273&sprefix=wieder+in+jelly%2Caps%2C251&sr=8-2), but this is a staple for those of us in East Asia (Japan, Taiwan, or Hong Kong). The company markets the energy pouches as quick meal replacements for working professionals. But endurance athletes soon discovered that they're great as a sports fuel.
 

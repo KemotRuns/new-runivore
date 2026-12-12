@@ -23,11 +23,10 @@ PowerBar is the world's first manufacturer of [energy bars](/energy-gels-vs-ener
 
 90s nostalgia, indeed.
 
-[](https://runivore.com/wp-content/uploads/2022/10/poewrgel.png)
 
 Without further ado, here is my experience after using PowerBar's PowerGel Original energy gels on a 16km run.
 
-[![](https://runivore.com/wp-content/uploads/2022/10/259017-300x225.jpg)](https://runivore.com/wp-content/uploads/2022/10/259017.jpg)
+[![Photo for PowerGel](https://runivore.com/wp-content/uploads/2022/10/259017-300x225.jpg)](https://runivore.com/wp-content/uploads/2022/10/259017.jpg)
 
 ## Marketing claims
 
@@ -77,7 +76,7 @@ Too sweet and thick for me. I prefer more tartness in lemon or lime energy gels.
 
 I applaud energy gel brands that innovate, particularly regarding packaging. Please see photos.
 
-[![](https://runivore.com/wp-content/uploads/2022/10/IMAG0170-225x300.jpg)](https://runivore.com/wp-content/uploads/2022/10/IMAG0170-scaled.jpg)[![](https://runivore.com/wp-content/uploads/2022/10/IMAG0172-225x300.jpg)](https://runivore.com/wp-content/uploads/2022/10/IMAG0172-scaled.jpg)
+[![Photo for PowerGel](https://runivore.com/wp-content/uploads/2022/10/IMAG0170-225x300.jpg)](https://runivore.com/wp-content/uploads/2022/10/IMAG0170-scaled.jpg)[![Photo for PowerGel](https://runivore.com/wp-content/uploads/2022/10/IMAG0172-225x300.jpg)](https://runivore.com/wp-content/uploads/2022/10/IMAG0172-scaled.jpg)
 
 The package has what the company dubbed the "trash chain" near the opening. After you ripped open the gel, the little piece that often becomes litter stayed attached to the sachet. Me likey.
 

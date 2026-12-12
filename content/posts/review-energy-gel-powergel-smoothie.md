@@ -37,13 +37,13 @@ I had high expectations for the smoothie version, hoping, just like its fellow P
 
 At 90 g, PowerGel Smoothie provides 146 calories and 35 g of carbohydrates, of which 15 g are from sugar. Other notables are 147 mg of sodium and 0.37 g of salt, which adds another 143 g of sodium, for a generous 290 g of sodium per pack by my calculation.
 
-![](https://runivore.com/wp-content/uploads/2023/04/powergelnutri.png)
+![PowerGel Smoothie nutrition facts](https://runivore.com/wp-content/uploads/2023/04/powergelnutri.png)
 
 If you're a salty sweater, PowerGel Smoothie is well designed to replenish electrolytes. [Here's a piece to estimate your rate of sweat sodium losses](https://www.precisionhydration.com/performance-advice/hydration/how-to-estimate-sweat-salt-loss/).
 
 For such a heavy energy gel, 35 g of carbohydrates and 146 calories are not a lot. It slightly underwhelms in terms of energy-to-weight ratio.
 
-![](https://runivore.com/wp-content/uploads/2023/04/powergelingred.png)
+![PowerGel Smoothie ingredients](https://runivore.com/wp-content/uploads/2023/04/powergelingred.png)
 
 I tested the Mango Apple flavor, so the 65% fruit puree came from apple and mango. Maltodextrin and fructose are also included for added sugar.
 
@@ -55,7 +55,7 @@ Flavor-wise, I wouldn't say it tastes great, but it wasn't terrible. Due to the 
 
 ## How's the packaging of PowerGel Smoothie?
 
-![](https://runivore.com/wp-content/uploads/2023/04/powersmoothie-225x300.jpg)
+![Photo for PowerGel Smoothie](https://runivore.com/wp-content/uploads/2023/04/powersmoothie-225x300.jpg)
 
 I have reviewed two other products – [Precision PF 90](/review-energy-gel-precision-fuel-pf90/) and [Morinaga Wieder](/review-morinaga-wieder-in-jelly-not-a-bad-training-energy-gel/) – with resealable designs. Although this type of energy gel tends to be heavier in weight, I'm a big fan of the twist cap approach. You can"micro-dose" your energy gels, taking smaller sips frequently instead of [shocking your digestive system](/why-do-energy-gels-upset-your-stomach/) by [consuming a full gel all at once](/when-to-take-energy-gels/).
 
@@ -63,7 +63,7 @@ Due to PowerGel Smoothie's larger size, ensure it fits in your [fuel-carrying ge
 
 The brand also recently redesigned the package graphics. Here's the latest look.
 
-![](https://runivore.com/wp-content/uploads/2023/04/newpackagesmoothie.png)
+![Photo for PowerGel Smoothie](https://runivore.com/wp-content/uploads/2023/04/newpackagesmoothie.png)
 
 ## Performance of PowerGel Smoothie
 

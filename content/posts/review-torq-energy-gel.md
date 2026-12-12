@@ -32,13 +32,13 @@ Two other product highlights are:
 
 At 45 g per pack, Torq Gels deliver 113-114 g calories and 28-30 g of carbohydrates, of which about 11 g are from sugars. As mentioned in the previous segment, the energy gel contains all five electrolytes – 49 mg of sodium, 99 mg of chloride, 24 mg of potassium, 6 mg of calcium, and 1 mg of magnesium.
 
-![](https://runivore.com/wp-content/uploads/2023/08/torqnutri.png)
+![Torq nutrition facts](https://runivore.com/wp-content/uploads/2023/08/torqnutri.png)
 
 ###### _Source: company website._
 
 The ingredient list is one of the simplest I've reviewed, mainly just glucose, fructose, and electrolytes – nutrients that can be used as fuel and helps with hydration. No [exotic ingredients that may or may not make a difference](/review-hvmn-exogenous-ketone-ketoneiq/) or words you can't even pronounce.
 
-###### ![](https://runivore.com/wp-content/uploads/2023/08/torq-ingredients.png)
+###### ![Torq ingredients](https://runivore.com/wp-content/uploads/2023/08/torq-ingredients.png)
 
 ###### _Source: company website._
 
@@ -54,7 +54,7 @@ While Torq is certainly energy-packed, it's not the type of flavor and texture I
 
 Torq is packed in a 14.5 cm x 4 cm sachet. It's long but narrow enough to fit in most fuel-carrying gears, such as running belts and hydration packs. The top of the packaging has a "litter-free tip," but the design is too flimsy. I accidentally ripped off the tip both times, which was annoying.
 
-![](https://runivore.com/wp-content/uploads/2023/08/torq-scaled.jpg)
+![Photo for Torq](https://runivore.com/wp-content/uploads/2023/08/torq-scaled.jpg)
 
 ## Do Torq energy gels work?
 

@@ -56,7 +56,7 @@ As mentioned, [sugars are the most critical ingredients](/energy-gel-ingredients
 
 The absorption process is similar to that of gels described above. One difference that can be considered an advantage over gels is sports drinks should already consist of the right amount of water. Therefore, no additional fluids need to be drawn into the stomach for digestion.
 
-![](https://runivore.com/wp-content/uploads/2022/08/hammer-drink-300x300.jpg)
+![hammer drink](https://runivore.com/wp-content/uploads/2022/08/hammer-drink-300x300.jpg)
 
 ### **The pros of sports drinks  
 **

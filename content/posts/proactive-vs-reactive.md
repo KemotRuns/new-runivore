@@ -16,7 +16,6 @@ Proactive people focus their efforts on things they can influence. The things th
 
 On the other hand, reactive people spend their time on things they have little or no control over: the weather, geopolitics, critics, and macroeconomy.
 
-[](https://runivore.com/wp-content/uploads/2022/10/proactive.png)
 
 It's easy to feel helpless when we place our energy and resources on things we really can't do much about.
 

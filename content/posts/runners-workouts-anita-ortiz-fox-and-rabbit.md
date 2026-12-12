@@ -28,4 +28,4 @@ I guess you can make it as hard as you want. I'm always about to barf at the top
 
 (This workout out will work for any loop course)
 
-![](https://runivore.com/wp-content/uploads/2017/06/anitaphoto_Optimized.jpg)
+![anitaphoto Optimized](https://runivore.com/wp-content/uploads/2017/06/anitaphoto_Optimized.jpg)

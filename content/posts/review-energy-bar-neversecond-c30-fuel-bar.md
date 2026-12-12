@@ -38,7 +38,7 @@ We reviewed another bar/chew product. Have a read if you're interested in this t
 
 Some big statements. Let's look closer and see if Neversecond is true to its claims.
 
-![](https://runivore.com/wp-content/uploads/2023/08/neversecondbar_product.png)
+![Neversecondbar product](https://runivore.com/wp-content/uploads/2023/08/neversecondbar_product.png)
 
 ## What are the ingredients and nutrition facts of Neversecond C30 Fuel Bar?
 
@@ -46,7 +46,7 @@ At 48 g, Neversecond C30 Fuel Bar contains 180 calories and 14 g of carbohydrate
 
 I tested the chocolate flavor. The ingredient list is short and simple. The primary sources of carbohydrates are oat flour, dates, and syrups. The brand highlighted that the bars are formulated based on a 2:1 maltodextrin-to-fructose ratio.
 
-![](https://runivore.com/wp-content/uploads/2023/08/neversecondbar_ingred.png)
+![Neversecond C30 Fuel Bar ingredients](https://runivore.com/wp-content/uploads/2023/08/neversecondbar_ingred.png)
 
 ###### Source: Neversecond product webpage.
 
@@ -62,7 +62,7 @@ I wouldn't categorize Neversecond C30 Fuel Bar as healthy, but to be fair, it's 
 
 ## When should you consume Neversecond C30 Fuel Bar?
 
-![](https://runivore.com/wp-content/uploads/2023/08/fuelbar_neversecond.png)
+![Fuelbar neversecond](https://runivore.com/wp-content/uploads/2023/08/fuelbar_neversecond.png)
 
 Neversecond C30 Fuel Bar is ideal as a quick pre-run snack to fill up glycogen stores or mid-exercise fuel. However, a bar is solid food, so it's best for races and workouts that last more than two hours.
 
@@ -76,7 +76,7 @@ Like the rest of Neversecond's product portfolio, the bar isn't cheap. A box of 
 
 The bar comes in a 14 cm x 4 cm wrapper, but the actual bar is smaller. You can fold the edges of the packaging to make it more compact and convenient to bring on runs, hikes, rides, and other outdoor activities. The wrapper tears open easily, and the whole consumption process was smooth, even when I was on the move.
 
-![](https://runivore.com/wp-content/uploads/2023/08/neversecondbarpackage-scaled.jpg)
+![Neversecond C30 Fuel Bar package](https://runivore.com/wp-content/uploads/2023/08/neversecondbarpackage-scaled.jpg)
 
 ## How did Neversecond C30 Fuel Bar perform?
 

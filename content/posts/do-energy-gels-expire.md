@@ -31,7 +31,7 @@ There is a direct quote from the department of Agriculture to support this: 
 
 Based on our experience, when products are still in their prototype stage they get tested for how long they retain their taste and nutrition. This is done by [accelerated shelf life testing](https://www.rlfoodtestinglaboratory.com/shelf-life-testing/). They look something like this:
 
-[![](https://runivore.com/wp-content/uploads/2023/03/Stability-Testing-Equipment-1024x463.jpg)](https://www.tenney.com/)
+[![Stability testing equipment](https://runivore.com/wp-content/uploads/2023/03/Stability-Testing-Equipment-1024x463.jpg)](https://www.tenney.com/)
 
 The products tested are placed in special ovens which can accelerate aging of the foods. For every week spent in the special oven the foods are aged a month. A product being tested for 12 month shelf life should therefore pass a 12-week accelerated shelf life test. 
 

@@ -42,7 +42,7 @@ Besides carbohydrates, the two energy gels offer little else. Both brands have t
 -   Acidity regulator (citric acid)
 -   Preservatives (potassium sorbate, calcium lactate)
 
-![](https://runivore.com/wp-content/uploads/2023/01/PFnutrition.png)
+![Precision Fuel 90 vs. SiS Beta nutrition facts](https://runivore.com/wp-content/uploads/2023/01/PFnutrition.png)
 
 **SiS Beta Fuel ingredients and nutritional facts**
 
@@ -55,7 +55,7 @@ Besides carbohydrates, the two energy gels offer little else. Both brands have t
 -   Preservatives (sodium benzoate, potassium sorbate)
 -   Sodium Chloride
 
-![](https://runivore.com/wp-content/uploads/2023/02/factsbeta.png)
+![Photo for Precision Fuel 90 vs. SiS Beta](https://runivore.com/wp-content/uploads/2023/02/factsbeta.png)
 
 It's a tie for this category. Although PF90 delivers significantly more energy, it comes in a much heftier package.
 
@@ -72,13 +72,13 @@ PF90 vs. SiS Beta Fuel – packaging designs
 
 PF90 is oversized at 16 cm in length. It's called the Jumbo Gel for a reason. The sachet is resealable via a twist cap, allowing a stomach-friendly way to take in more carbohydrates by "micro-dosing." Take sips frequently and twist it shut instead of having to eat a full gel once you've torn one open.
 
-![](https://runivore.com/wp-content/uploads/2023/03/pf90package.png)
+![Precision Fuel 90 vs. SiS Beta package](https://runivore.com/wp-content/uploads/2023/03/pf90package.png)
 
 Energy gels are essentially thick sugary water. It doesn't matter how the manufacturers tweak the flavor; it will never be something you would consider delicious. Therefore, any option that lets you consume a smaller amount at a time without making a mess and sacrificing convenience is a plus.
 
 SiS Beta Fuel is 16 cm long as well but not nearly as wide and bulky. The packaging is identical to its [original SiS Go Isotonic energy gels](/review-what-is-sis-isotonic-energy-gel/), so there are no surprises.
 
-![](https://runivore.com/wp-content/uploads/2023/03/sisbetapackage.png)
+![Precision Fuel 90 vs. SiS Beta package](https://runivore.com/wp-content/uploads/2023/03/sisbetapackage.png)
 
 As mentioned in the previous segment, SiS Beta Fuel is a 60 ml gel with 158 calories and 40 g of carbohydrates. It's a lot to gulp down all at once. Unfortunately, its sachet isn't resealable, so I recommend taking your time with it. For example, eat one-third, run with it in your hands, take another third, run some more, and finish the rest. Your hands might get a bit sticky, though.
 

@@ -33,7 +33,7 @@ Regardless, below are a few of the selling points and what I managed to decipher
 2.  Contains 60 g of carbohydrates at a **1:0.8 glucose-to-fructose ratio**.
 3.  The gel has something called "**Refresh Technology**," which assists in body thermoregulation and provides your "palate with a refreshing sensation." Once again, zero clarification. More on this in the sections below.
 
-![](https://runivore.com/wp-content/uploads/2023/08/SANTA-263x300.png)
+![Photo for Santa Madre Unusual Gel](https://runivore.com/wp-content/uploads/2023/08/SANTA-263x300.png)
 
 ## What are the taste and consistency of Santa Madre Unusual Gel?
 
@@ -47,7 +47,7 @@ It's a 100 g energy gel, which is very big but understandable. Santa Madre had t
 
 At a whoppin' 100 g or 70 ml, Santa Madre Unusual Gel provides 241 calories and 60 g of carbohydrates, of which 16 g are from sugar. It also delivers electrolytes in 100 mg of sodium, 23.2 mg of magnesium, and what I deduced as 1000 mg of potassium (50% of NRV of 2000 mg).
 
-![](https://runivore.com/wp-content/uploads/2023/08/santanutri1.png) ![](https://runivore.com/wp-content/uploads/2023/08/santanutri2.png)
+![Photo for Santa Madre Unusual Gel](https://runivore.com/wp-content/uploads/2023/08/santanutri1.png) ![Photo for Santa Madre Unusual Gel](https://runivore.com/wp-content/uploads/2023/08/santanutri2.png)
 
 ###### Source: company product website.
 
@@ -61,13 +61,13 @@ Water, maltodextrin, isomaltulose, dextrose, fructose, sodium chloride, magnesiu
 
 It's a big gel, which it had to be considering the water and carbohydrate content. At 17.5 cm x 5 cm, the sachet is not fitting in normal-size shorts pockets and most front compartments of hydration vests. If you want to bring this product on runs and rides, make sure you have appropriate [fuel-carrying gears](/best-way-to-carry-energygels/) (running belts or back pockets of bike jerseys).
 
-![](https://runivore.com/wp-content/uploads/2023/08/santasis-scaled.jpg)
+![Photo for Santa Madre Unusual Gel](https://runivore.com/wp-content/uploads/2023/08/santasis-scaled.jpg)
 
 ###### (Santa Madre Unusual Gel dwarfs SiS Go, another big gel. )
 
 I'm a fan of sachets with a "connected" tear design, which prevents tiny pieces of litter. It's especially convenient when you're biking and have to open the sachet with just one hand and your teeth.
 
-![](https://runivore.com/wp-content/uploads/2023/08/santatear-scaled.jpg)
+![Photo for Santa Madre Unusual Gel](https://runivore.com/wp-content/uploads/2023/08/santatear-scaled.jpg)
 
 Ignoring the inconveniences of such a big pack, the overall consumption experience, from ripping it open to eating the gel, was positive.
 

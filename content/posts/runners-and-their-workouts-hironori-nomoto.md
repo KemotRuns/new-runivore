@@ -16,7 +16,7 @@ In this space, we will share the key or favorite workouts of our running friends
 
 We love volunteering at races, especially at tough ultra races, because this is where you see the transformation in people occur. You also get to see the difference between regular human beings fighting just to survive, and you get to see those runners with seemingly superhuman abilities taking on the course and conquering it with a smile.
 
-![](https://runivore.com/wp-content/uploads/2017/07/Hironori-TBR-1024x684.jpg)
+![Hironori TBR](https://runivore.com/wp-content/uploads/2017/07/Hironori-TBR-1024x684.jpg)
 
 This week we share a workout strategy of one of these super human [badasses](/runners-and-their-workouts-mike-wardian-60-minute-out-and-back-2/) - Hironori Nomoto. We first met him at the 2017 DeLoop by Taiwan Beast Runners, where he stood out from the competition by seemingly getting stronger with every 25k loop he completed while other runners were dropping like flies due to this year's very tough course conditions.  
 
@@ -83,4 +83,4 @@ One time a month I join an ultra marathon of 100km or trail race.
 
 Finally, I examine any problems and improve my training method.
 
-![](https://runivore.com/wp-content/uploads/2017/07/Hironori-Win.jpg)
+![Hironori Win](https://runivore.com/wp-content/uploads/2017/07/Hironori-Win.jpg)

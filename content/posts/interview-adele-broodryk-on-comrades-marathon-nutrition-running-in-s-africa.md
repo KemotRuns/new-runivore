@@ -53,7 +53,7 @@ This was an absolute dream come true for me. I grew up in a household where we w
 
 For two years, I kept building on my dream – to run it. I had this image of how I will progress over the positions for Comrades. First Comrades – just try and finish it. Second race – aim for top 20 and then progress to hopefully win it one day. So for me to place overall 3rd and as the first South African Lady at my debut race was definitely not what I had planned years ago!  
 
-##### ![](https://runivore.com/wp-content/uploads/2022/10/Comrades-Marathon-Day-2022-1202-1024x683.jpg)
+##### ![Comrades Marathon Day 2022   (1202)](https://runivore.com/wp-content/uploads/2022/10/Comrades-Marathon-Day-2022-1202-1024x683.jpg)
 
   
 
@@ -116,7 +116,7 @@ My typical fueling included:
   
 All of the above, I trained for during smaller events or training sessions, thereby training my gut as well, which is as important as training the body.
 
-![](https://runivore.com/wp-content/uploads/2022/10/Comrades-Marathon-Day-2022-303-1024x683.jpg)  
+![Comrades Marathon Day 2022   (303)](https://runivore.com/wp-content/uploads/2022/10/Comrades-Marathon-Day-2022-303-1024x683.jpg)  
 
 ##### How about post-race? What was your first meal after the race? What's your approach to diet, in general, to help you recover and stay in top form?
 

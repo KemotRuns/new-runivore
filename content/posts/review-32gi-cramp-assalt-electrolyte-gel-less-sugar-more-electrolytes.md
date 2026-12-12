@@ -58,7 +58,7 @@ According to WebMD, [glutamine](https://www.google.com/search?client=firefox-b-d
 
 Looks like the capsicum annum content comes from cayenne peppers.
 
-![](https://runivore.com/wp-content/uploads/2022/11/ingredient.png)
+![32GI Cramp Assalt Electrolyte Gel ingredients](https://runivore.com/wp-content/uploads/2022/11/ingredient.png)
 
 #### Nutritional facts
 
@@ -91,7 +91,7 @@ However, an accident happened this time. I had the gels in the front pocket slot
 
 When carrying the gel, make sure it's kept flat.
 
-![](https://runivore.com/wp-content/uploads/2022/11/IMAG0179-225x300.jpg)
+![Photo for 32GI Cramp Assalt Electrolyte Gel](https://runivore.com/wp-content/uploads/2022/11/IMAG0179-225x300.jpg)
 
 #### Performance
 

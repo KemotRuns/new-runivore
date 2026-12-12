@@ -18,7 +18,6 @@ We love running and other forms of endurance sports. That's why we do it, to beg
 
 I've found that a good podcast episode is an excellent way to help break up the monotony. Here are five running and endurance sports podcasts that I listen to regularly.
 
-[](https://runivore.com/wp-content/uploads/2022/10/podcast.png)
 
 #### [The Free Trail Podcast with Dylan Bowman](https://open.spotify.com/show/3Ohhp3U4j81S6oY0NQodku)
 

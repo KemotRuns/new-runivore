@@ -35,11 +35,11 @@ We recently received its [Protein Flapjack Chocolate Chunk](https://www.grenade.
 
 At 45 g, the Chocolate Chunk flavor provides 143 calories, 5 g of fat, 11 g of protein, and 14 g of carbohydrates, of which 1.3 g are from sugar. It also has a decent amount of dietary fiber for such a small bar.
 
-![](https://runivore.com/wp-content/uploads/2023/02/reloadfacts2.png)
+![Photo for Grenade Bar](https://runivore.com/wp-content/uploads/2023/02/reloadfacts2.png)
 
 The ingredient list is intense. However, looking at it more closely, I appreciate that the bar has multiple protein-rich ingredients (whey, soy, wheat, nuts, milk, and oats).
 
-![](https://runivore.com/wp-content/uploads/2023/02/ingredients2.png)
+![Photo for Grenade Bar](https://runivore.com/wp-content/uploads/2023/02/ingredients2.png)
 
 Did you know different protein sources have varying compositions of the nine [essential amino acids](https://en.wikipedia.org/wiki/Essential_amino_acid)? Soybeans, for example, are high in leucine and lysine. And whey is rich in the three [BCAAs (branded chain amino acids)](https://www.healthline.com/nutrition/benefits-of-bcaa) leucine, isoleucine, and valine. A diverse blend of amino acids is beneficial to protein synthesis.
 
@@ -69,7 +69,7 @@ With a diverse and balanced protein profile, we are comfortable recommending thi
 
 Although the brand markets the Protein Flapjack series as an everyday snack as well, I don't find it tasty enough to serve that purpose—a very subjective opinion, of course.
 
-![](https://runivore.com/wp-content/uploads/2023/02/reload-1024x828.png)
+![Photo for Grenade Bar](https://runivore.com/wp-content/uploads/2023/02/reload-1024x828.png)
 
 #### Conclusion
 

@@ -80,7 +80,7 @@ The SiS gel sachet is noticeably bigger than the more standard packages of [GU a
 
 In terms of tearing open and consuming the energy gel on the move, it's very well designed. Despite the watery consistency, it wasn't messy and no accidental spillage occurred.
 
-![](https://runivore.com/wp-content/uploads/2023/01/SIS-isotonic-apple-225x300.webp)
+![Sis isotonic apple](https://runivore.com/wp-content/uploads/2023/01/SIS-isotonic-apple-225x300.webp)
 
 ## SiS Go gel performance – tested on a 36km long slow distance run
 

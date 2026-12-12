@@ -33,7 +33,7 @@ Each category serves a unique purpose, but remember, the best energy bar for you
 
 Pre-workout bars are designed to provide your body with the fuel it needs to perform intense exercise. They are usually high in carbohydrates and contain some protein, with a moderate amount of fat. A great example of a pre-workout bar is the [Lara Bar (full review)](/review-energy-bar-larabar-peanutbutter-chocolatechip/) known for being minimally processed and its simple ingredients. 
 
-![](https://runivore.com/wp-content/uploads/2023/06/Larabar-1024x779.jpeg)
+![Photo for Deep Dive Into Different Types of Energy Bars](https://runivore.com/wp-content/uploads/2023/06/Larabar-1024x779.jpeg)
 
 ### Protein bars and post workout bars
 
@@ -49,13 +49,13 @@ At the time of writing this round up - Honey Stinger had a [good deal going for 
 
 These energy bars cater to a variety of dietary needs. For example, [Clif](https://www.clifbar.com/clifbuilders) [Builders Gluten Free Bar](https://www.clifbar.com/clifbuilders) is an energy bar that is not only vegan but also falls into the protein bar category featuring 20 g of protein. 
 
-![](https://runivore.com/wp-content/uploads/2023/06/clifbuilder.jpg)
+![Photo for Deep Dive Into Different Types of Energy Bars](https://runivore.com/wp-content/uploads/2023/06/clifbuilder.jpg)
 
 ### Activity bars for endurance sports
 
 Activity bars for endurance sports are designed to provide long-lasting energy for endurance athletes. These bars often have a high carbohydrate content for sustained energy release. Texture wise, these bars should be easy to chew and digest. Packaging should also be easy to open during runs or [long rides](/best-energy-gels-for-long-rides/).  One such bar is the [Maurten Solid (full review)](/energy-bar-review-maurten-solid225/) favored by ultramarathon runners and long-distance cyclists for its mega load of carbs.
 
-![](https://runivore.com/wp-content/uploads/2023/04/solidphoto-751x1024.png)
+![Photo for Deep Dive Into Different Types of Energy Bars](https://runivore.com/wp-content/uploads/2023/04/solidphoto-751x1024.png)
 
 ### Meal replacement bars
 

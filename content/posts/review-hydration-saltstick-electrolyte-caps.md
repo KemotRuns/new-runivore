@@ -23,7 +23,7 @@ Therefore, handling your "electrolyte business" with a tasteless, sugar-free opt
 
 Below is my experience using the Saltstick capsule on a 42 km trail run that lasted just under six hours.
 
-## What are Saltstick Electrolyte Caps? Marketing claims![](https://runivore.com/wp-content/uploads/2023/09/saltstick.png)
+## What are Saltstick Electrolyte Caps? Marketing claims![Photo for Saltstick Electrolyte Caps](https://runivore.com/wp-content/uploads/2023/09/saltstick.png)
 
 Saltstick Electrolyte Caps are vegetarian-friendly capsules containing five of the six main electrolytes to help with electrolyte balance and hydration during exercise. Here are four selling points underscored on the product website.
 
@@ -43,7 +43,7 @@ Other ingredients include:
 -   Magnesium stearate and stearic acid (has lubricant properties for capsules and tablets).
     
 
-![](https://runivore.com/wp-content/uploads/2023/09/saltstickingredients-scaled.jpg)
+![Saltstick Electrolyte Caps ingredients](https://runivore.com/wp-content/uploads/2023/09/saltstickingredients-scaled.jpg)
 
 ## When and how should you take Saltstick Electrolyte Caps?
 
@@ -55,7 +55,7 @@ I'm a regular sweater, so a capsule per hour is about right for me, and sometime
 
 Depending on how comfortable you are with swallowing pills, make sure you have an adequate amount of fluids on hand to help you take the capsule. It's not small.
 
-![](https://runivore.com/wp-content/uploads/2023/09/saltstickpill-scaled.jpg)
+![Photo for Saltstick Electrolyte Caps](https://runivore.com/wp-content/uploads/2023/09/saltstickpill-scaled.jpg)
 
 ## How's the packaging of Saltstick Electrolyte Caps?
 

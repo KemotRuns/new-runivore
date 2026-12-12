@@ -47,7 +47,7 @@ I was pleasantly surprised. It has a nice citrus tartness and light consistency.
 
 #### Packaging
 
-The NutriSport Sprint Energy gel is long, about 15cm but not bulgy like the smaller GU gels. It's an oversized GU. It tears open easily, and the gel goes down smoothly. Everything works. Just be sure it fits in your shorts pockets or other fuel-carrying gear. ![](https://runivore.com/wp-content/uploads/2022/11/IMAG0176-225x300.jpg)
+The NutriSport Sprint Energy gel is long, about 15cm but not bulgy like the smaller GU gels. It's an oversized GU. It tears open easily, and the gel goes down smoothly. Everything works. Just be sure it fits in your shorts pockets or other fuel-carrying gear. ![Photo for NutriSport Sprint Energy Gel](https://runivore.com/wp-content/uploads/2022/11/IMAG0176-225x300.jpg)
 
 #### Performance
 

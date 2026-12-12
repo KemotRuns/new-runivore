@@ -49,7 +49,7 @@ The company recommends blending 50 g of the powdered mix with 750 ml of water to
 
 The primary sources of carbohydrates are Isomaltulose, fructose, and maltodextrin. It comes in a 900 g tub or 50 g single sachets.
 
-![](https://runivore.com/wp-content/uploads/2023/05/32GInutrition.png)
+![32GI Endure Sports Drink nutrition facts](https://runivore.com/wp-content/uploads/2023/05/32GInutrition.png)
 
 ## What is the taste of 32GI Endure Sports Drink?
 
@@ -59,7 +59,7 @@ It's no fresh-squeezed orange juice but more than palatable as a fluid designed 
 
 The product line includes four other flavors: Blueberry, Lime, Peach, and Raspberry.
 
-![](https://runivore.com/wp-content/uploads/2023/05/32GI-tup.png)
+![Photo for 32GI Endure Sports Drink](https://runivore.com/wp-content/uploads/2023/05/32GI-tup.png)
 
 ## When should you use 32GI Endure Sports Drink?
 
@@ -69,7 +69,7 @@ As a recovery drink, it's excellent for replenishing depleted glycogen stores an
 
 ## How did 32GI Endure Sports Drink perform?
 
-![](https://runivore.com/wp-content/uploads/2023/05/32gienduresachet-225x300.jpg)
+![32GI Endure Sports Drink sachet](https://runivore.com/wp-content/uploads/2023/05/32gienduresachet-225x300.jpg)
 
 I ran a 3 km+ uphill out-and-back route six times, with a warm-up and cool-down along a flat paved road. Total distance and time on feet for the run were 22 km and 2 hours 47 minutes.
 

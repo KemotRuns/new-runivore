@@ -47,9 +47,9 @@ The [ingredient list](/energy-gel-ingredients/) on the website is incomplete. Pl
 
 With protein and carbohydrates included to complement the electrolytes and BCAAs, Nuun Recovery offers a more well-rounded recovery tool.
 
-![](https://runivore.com/wp-content/uploads/2023/05/Nuunnutritional.png)
+![Photo for Nuun Recover](https://runivore.com/wp-content/uploads/2023/05/Nuunnutritional.png)
 
-![](https://runivore.com/wp-content/uploads/2023/05/Nuuningredients.png)
+![Nuun Recover ingredients](https://runivore.com/wp-content/uploads/2023/05/Nuuningredients.png)
 
 ## What are the taste and consistency of Nuun Recover?
 
@@ -61,7 +61,7 @@ It comes in one flavor - Blackberry Lemon. The sweetness is mild, and the taste 
 
 Nuun Recover comes in a standard sachet and that rips open easily. It's also fairly compact. Bring one in your workout bag to make a sports drink immediately after your run or other forms of exercise.
 
-![](https://runivore.com/wp-content/uploads/2023/05/Nuunpackage-225x300.jpg)
+![Nuun Recover package](https://runivore.com/wp-content/uploads/2023/05/Nuunpackage-225x300.jpg)
 
 ## When should you drink Nuun Recover?
 

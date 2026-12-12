@@ -29,7 +29,7 @@ First let us make sure we understand how to interpret the ingredients list of an
 
 So when it comes to energy gels if we see **maltodextrin** listed first followed by **water** and then **fructose** as in the example below. We know that Maltodextrin is the most prominent ingredient, followed by Water and then Fructose, and so on.
 
-![](http://tomaszh2.sg-host.com/wp-content/uploads/2022/07/GU_Energy_Gel_Cola_me-happy_-_Nutritionals_1200x-1024x538.webp)
+![Photo for Overview of Key Energy Gel Ingredients](http://tomaszh2.sg-host.com/wp-content/uploads/2022/07/GU_Energy_Gel_Cola_me-happy_-_Nutritionals_1200x-1024x538.webp)
 
 We'll take a look at some of the key individual ingredients in a bit, but first let's go over some of the other important pieces of information using the above label as an example:
 

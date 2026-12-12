@@ -46,7 +46,7 @@ Find out how many calories, carbohydrates, and [electrolytes](/sodium-role-in-en
 
 Study what [the pros use](/top-ultra-runners-and-their-favorite-energy-gels/) and [what other's are saying](/the-very-best-energy-gels-of-2022-based-on-sales-and-reviews/), but ultimately it's about you. Research and practice to ensure you have picked the best sports fuel for you.
 
-![](https://runivore.com/wp-content/uploads/2022/07/207-766-200x300.jpg)
+![Photo for Energy Gel Dos and Don'ts](https://runivore.com/wp-content/uploads/2022/07/207-766-200x300.jpg)
 
 **DO hydrate but DON't over drink**
 
@@ -68,7 +68,7 @@ Getting the best performance out of yourself is more than the energy gels, [spo
 
 Race-day fueling begins way **WAY** before you toe the line and starts with what you eat daily to fuel and recover from workouts. [Here is a complete guide to fueling, from lifestyle to recovery to race day.](/the-complete-guide-for-fueling-daily-nutrition-recovery-energy-gel-strategy/)
 
-![](https://runivore.com/wp-content/uploads/2023/02/healthy-diet-1024x664.jpg)
+![Healthy diet](https://runivore.com/wp-content/uploads/2023/02/healthy-diet-1024x664.jpg)
 
 ##### DO practice opening an energy gel on the move and DON'T pick something that doesn't fit your pocket or pouch
 

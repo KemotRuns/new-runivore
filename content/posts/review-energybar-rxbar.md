@@ -35,7 +35,7 @@ A Rxbar is 52 g and provides 12 g of protein. They are well-rounded bars that al
 
 **Peanut Butter Chocolate**: dates, peanuts, egg whites, chocolate, natural flavors, sea salt, and cocoa.
 
-#### ![](https://runivore.com/wp-content/uploads/2022/12/RXbar-1-263x300.png)
+#### ![Photo for Rxbar](https://runivore.com/wp-content/uploads/2022/12/RXbar-1-263x300.png)
 
 ## What are the taste and consistency of Rxbar?
 
@@ -85,7 +85,7 @@ Whether you need a healthy snack or energy-packed sports fuel, we are comfortabl
 
 **(November 16, 2023)**
 
-![](https://runivore.com/wp-content/uploads/2023/11/34447.jpg)
+![Photo for Rxbar](https://runivore.com/wp-content/uploads/2023/11/34447.jpg)
 
 I was recently gifted [a box of Chocolate Sea Salt](https://shop.rxbar.com/shop/chocolate-sea-salt-box-of-12-bars.html), which I had never tried before. Just like the other flavors, it's a date-based protein bar made with simple, natural ingredients, including egg whites, cashews, almonds, chocolate, cocoa, and sea salt. 
 
@@ -93,7 +93,7 @@ The bar also delivers the familiar RXbar nutritional profile, packing in 23 g of
 
 Despite having "sea salt" in its name, the bar contains "only" 190 mg of sodium compared with Peanut Butter Chocolate's 320 mg. However, 190 mg is still a generous dosage of the key electrolyte.
 
-![](https://runivore.com/wp-content/uploads/2023/11/LINE_ALBUM_Humphreys-peak_231116_1.jpg)
+![Photo for Rxbar](https://runivore.com/wp-content/uploads/2023/11/LINE_ALBUM_Humphreys-peak_231116_1.jpg)
 
 ###### (Humphrey's Peak, Flagstaff, Arizona 3800+ m)
 

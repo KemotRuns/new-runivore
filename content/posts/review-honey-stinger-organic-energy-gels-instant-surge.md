@@ -24,7 +24,6 @@ First, let's get all the disclaimers out of the way. Every athlete is different,
 
 However, the surge I felt after eating a [Honey Stinger energy gel](https://honeystinger.sjv.io/MX7QJN) happened much faster and more noticeably than anything I had previously tried.
 
-[](https://runivore.com/wp-content/uploads/2022/07/honeystinger.png)
 
 [Honey is a well-established energy gel substitute](/energy-gel-alternatives/), and Honey Stinger is a pioneer in using this honey bee-made fuel in sports nutrition. Let's dig deeper and see if what I experienced made scientific sense or was it all in my head.
 
@@ -69,7 +68,7 @@ Honey Stinger Gold specifically underscored its vitamin B complex content in the
 -   Cardiovascular health
 -   Muscle tone
 
-![](https://runivore.com/wp-content/uploads/2023/01/PDP_EnergyGel-Gold_NFP_d21dc8a1-83b2-4891-8157-da21667f0c63_1024x1024-300x300.webp)
+![Photo for Honey Stinger Organic Energy Gels](https://runivore.com/wp-content/uploads/2023/01/PDP_EnergyGel-Gold_NFP_d21dc8a1-83b2-4891-8157-da21667f0c63_1024x1024-300x300.webp)
 
 #### Nutritional facts - loaded with micro-nutrients
 
@@ -101,7 +100,7 @@ I prefer the taste of honey over that of syrupy gels, so it's a nice change of p
 
 Honey Stinger's packaging is compact and fits in most belts, vests, and packs. It's easy to tear open and won't make a mess. Everything makes sense. Simple as that.
 
-![](https://runivore.com/wp-content/uploads/2023/01/Package_Gel_Gold-BV001_Caddy-24Pk-Stack_1024x1024-300x300.webp)
+![Photo for Honey Stinger Organic Energy Gels](https://runivore.com/wp-content/uploads/2023/01/Package_Gel_Gold-BV001_Caddy-24Pk-Stack_1024x1024-300x300.webp)
 
 #### Performance – 30km trail race with 845m elevation
 

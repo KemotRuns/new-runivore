@@ -17,7 +17,7 @@ seo: {"title":null,"noindex":false}
 
 Unlike some brands that [focus on providing the essentials and removing unnecessary additives](/review-what-is-maurten-hydrogel-the-no-nonsense-energy-gel/), Amino Saurus energy gels went the other way, including "fancy" ingredients and concepts that are rarely seen. In this review, we share our experiences fueling a four-hour [long slow distance (LSD](/workout-treadmill-long-distance-run/)) run with Amino Saurus energy gels.
 
-![](https://runivore.com/wp-content/uploads/2023/06/aminosaurus.png)
+![Photo for Amino Saurus Energy Gel](https://runivore.com/wp-content/uploads/2023/06/aminosaurus.png)
 
 Although Runivore is a website mainly focused on the Western market, we take pride in finding interesting sports nutrition products from all over the world. We have recently reviewed other energy gels and energy gel alternatives from Japan.
 
@@ -90,13 +90,13 @@ The consistency of the gels falls somewhere in the middle of the spectrum. Overa
 
 The packaging of Amino Saurus energy gels is long at 14 cm, which is understandable given the above-average weight (45 g), carbohydrate content (22-25 g), and calorie count (111-124).
 
-![](https://runivore.com/wp-content/uploads/2023/06/aminosauruspackage-768x1024.jpg)
+![Amino Saurus Energy Gel package](https://runivore.com/wp-content/uploads/2023/06/aminosauruspackage-768x1024.jpg)
 
 However, the packet itself isn't bulky, so the gels should fit in [most fuel-carrying gear](/best-way-to-carry-energygels/) such as compression belts, shorts pockets, and different compartments of hydration packs.
 
 The tear is located at the very top of the sachet, and it's best to rip it open with your teeth. Be careful not to lose track of the tiny ripped piece of litter. The opening is also small, requiring more "sucking" and "squeezing" to consume.
 
-![](https://runivore.com/wp-content/uploads/2023/06/aminosaurusrip-1024x768.jpg)
+![Amino Saurus Energy Gel opened sachet](https://runivore.com/wp-content/uploads/2023/06/aminosaurusrip-1024x768.jpg)
 
 One interesting thing to note is that the mango flavor has "1" printed on the sachet, while the lemon flavor has "2" printed on it.
 
