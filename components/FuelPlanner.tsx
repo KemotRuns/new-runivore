@@ -51,7 +51,7 @@ export function FuelPlanner({ products }: { products: Product[] }) {
   const [mm, setMm] = useState("45");
   const [weight, setWeight] = useState("65");
   const [experience, setExperience] = useState<Experience>("new");
-  const [mainId, setMainId] = useState((carbSources.find((p) => p.sodiumMg != null) ?? carbSources[0])?.id ?? "");
+  const [mainId, setMainId] = useState((carbSources.find((p) => p.type === "gel" && p.sodiumMg != null) ?? carbSources[0])?.id ?? "");
   const [caffeineId, setCaffeineId] = useState("");
 
   const preset = DISTANCES.find((d) => d.id === distanceId)!;
