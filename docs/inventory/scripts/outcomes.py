@@ -31,23 +31,19 @@ RESULTS_RE = re.compile(r'results|backyard|bts20|beat-the-sunset|world-team', re
 def hub(r):
     s = (r.get('slug') or '') + ' ' + (r.get('title') or '').lower()
     c = set(r.get('categories') or [])
-    if 'interviews' in c or 'interview' in s or 'runners-and-their-workouts' in s:
+    if 'interviews' in c or 'interview' in s or 'runners-and-their-workouts' in s or 'runners & workouts' in s:
         return 'Interviews'
-    if c & {'races', 'ultramission'} or re.search(r'race|marathon|ultra-|backyard|trail-104|50km|100k|results', s):
-        if re.search(r'taipei|taiwan|formosa', s):
-            return 'Races and Community'
-        return 'Races and Community'
-    if re.search(r'taipei|taiwan|formosa|tuesday-night', s):
-        return 'Races and Community'  # decided 2026-12-11: Running in Taiwan folds into this hub
-    if 'review' in s or 'reivew' in s or 'reviews' in c:
+    if re.search(r'review|reivew|best-energy-gels|best-tasting|comparison|-vs-', s):
         return 'Reviews'
-    if c & {'energygels', 'protein', 'running-and-superfoods'} or re.search(r'gel|fuel|carb|protein|nutrition|electrolyte|caffeine|eat|drink|bar', s):
-        return 'Nutrition and Fueling'
-    if c & {'workouts', 'running-tips', 'advice'} or re.search(r'workout|training|tempo|interval|repeats|pace|habit|run', s):
+    if re.search(r'runivore-workouts|workouts-|repeats|tempo|interval|treadmill|training', s):
         return 'Training'
-    if 'inspiration' in c:
-        return 'Interviews'
-    return 'Unassigned'
+    if 'reviews' in c:
+        return 'Reviews'
+    if c & {'races', 'ultramission'} or re.search(r'taipei|taiwan|formosa|tuesday-night|backyard|race-report|marathons|50km|100k|results|xterra|trail-104|ultra-report', s):
+        return 'Races and Community'  # Running in Taiwan folds in here (decided 2026-12-11)
+    if c & {'energygels', 'protein', 'running-and-superfoods'} or re.search(r'gel|fuel|carb|protein|nutrition|electrolyte|caffeine|eat|drink|bar|sodium|potassium|yokan|banana', s):
+        return 'Nutrition and Fueling'
+    return 'Training'
 
 
 def g(u):
