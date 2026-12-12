@@ -32,7 +32,7 @@ img { max-width: 100%; height: auto; }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; }
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; color: var(--ink); display: flex; flex-direction: column; }
 .card:hover { text-decoration: none; border-color: var(--ink); }
-.card .thumb { aspect-ratio: 4 / 3; background: var(--slot); object-fit: cover; width: 100%; }
+.card .thumb { aspect-ratio: 16 / 9; background: var(--slot); object-fit: cover; width: 100%; }
 .card .body { padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 8px; }
 .card .title { font-family: var(--head); font-size: 19px; line-height: 1.25; font-weight: 700; }
 .card.sponsored { background: var(--sponsor-bg); border: 2px solid var(--ink); }
@@ -65,7 +65,7 @@ img { max-width: 100%; height: auto; }
 .hub-head { background: var(--surface); border-bottom: 1px solid var(--line); padding: 40px 0 32px; }
 .hub-head h1 { font-size: 48px; margin: 0 0 12px; letter-spacing: -1px; }
 .hub-head p { font-size: 18px; color: var(--body); max-width: 680px; margin: 0 0 24px; }
-.section { padding: 40px 0; }
+.section { padding-top: 40px; padding-bottom: 40px; }
 .section h2 { font-size: 28px; margin: 0 0 18px; }
 .hero { display: flex; flex-wrap: wrap; gap: 40px; align-items: center; padding-top: 56px; padding-bottom: 40px; }
 .hero > * { flex: 1 1 440px; min-width: 0; }
@@ -75,3 +75,6 @@ img { max-width: 100%; height: auto; }
 .tile:first-child { background: var(--orange); border-color: var(--orange); }
 .tile strong { font-family: var(--head); font-size: 24px; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.not-found { padding: 80px 0 120px; }
+.not-found h1 { font-size: 40px; margin: 0 0 12px; }

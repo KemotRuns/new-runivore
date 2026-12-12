@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Hub } from "@/components/Hub";
-import { PRODUCT_LABELS, PRODUCT_TYPES, type ProductType } from "@/lib/schema";
+import { PRODUCT_TYPES, REVIEW_TITLES, type ProductType } from "@/lib/schema";
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -11,7 +11,7 @@ type Props = { params: Promise<{ type: ProductType }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { type } = await params;
-  return { title: `${PRODUCT_LABELS[type]} reviews` };
+  return { title: REVIEW_TITLES[type] };
 }
 
 export default async function TypePage({ params }: Props) {

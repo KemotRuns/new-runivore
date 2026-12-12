@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { editorial, isAd, loadAll } from "@/lib/content";
-import { PRODUCT_LABELS, PRODUCT_TYPES, TOPIC_LABELS, type ProductType, type Topic } from "@/lib/schema";
+import { PRODUCT_LABELS, PRODUCT_TYPES, REVIEW_TITLES, TOPIC_LABELS, type ProductType, type Topic } from "@/lib/schema";
 import { PostCard } from "./PostCard";
 
 export function Hub({ topic, type }: { topic: Topic; type?: ProductType }) {
@@ -8,7 +8,7 @@ export function Hub({ topic, type }: { topic: Topic; type?: ProductType }) {
   const inTopic = posts.filter((p) => p.primaryTopic === topic);
   const shown = type ? inTopic.filter((p) => p.productType === type) : inTopic;
   const picks = editorial(inTopic).filter((p) => p.startHere);
-  const label = type ? `${PRODUCT_LABELS[type]} reviews` : TOPIC_LABELS[topic].label;
+  const label = type ? REVIEW_TITLES[type] : TOPIC_LABELS[topic].label;
   const types = topic === "reviews" ? PRODUCT_TYPES.filter((t) => inTopic.some((p) => p.productType === t)) : [];
   return (
     <>
@@ -20,8 +20,12 @@ export function Hub({ topic, type }: { topic: Topic; type?: ProductType }) {
           <h1>{label}</h1>
           <p>
             {TOPIC_LABELS[topic].blurb}
-            {topic === "reviews" ? " Sponsored articles are labeled and kept out of our review rankings." : null}{" "}
-            <Link href="/about/#our-approach-to-reviews">How we test</Link>
+            {topic === "reviews" ? (
+              <>
+                {" "}Sponsored articles are labeled and kept out of our review rankings.{" "}
+                <Link href="/about/#our-approach-to-reviews">How we test</Link>
+              </>
+            ) : null}
           </p>
           {types.length ? (
             <nav aria-label="Product type" className="chips">

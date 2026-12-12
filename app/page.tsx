@@ -39,7 +39,7 @@ export default function Home() {
           {TOPICS.map((t) => (
             <Link key={t} href={`/${t}/`} className="tile">
               <strong>{TOPIC_LABELS[t].label}</strong>
-              <span>{TOPIC_LABELS[t].blurb}{count(t) ? ` · ${count(t)} articles` : ""}</span>
+              <span>{TOPIC_LABELS[t].blurb}{count(t) ? ` · ${count(t)} ${count(t) === 1 ? "article" : "articles"}` : ""}</span>
             </Link>
           ))}
         </div>

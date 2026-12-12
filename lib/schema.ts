@@ -94,6 +94,15 @@ export const TOPIC_LABELS: Record<Topic, { label: string; blurb: string }> = {
   interviews: { label: "Interviews", blurb: "Conversations with runners and their favorite workouts." },
 };
 
+export const REVIEW_TITLES: Record<ProductType, string> = {
+  gel: "Energy gel reviews",
+  bar: "Energy bar reviews",
+  drink: "Sports drink reviews",
+  chew: "Energy chew reviews",
+  electrolyte: "Electrolyte reviews",
+  other: "Other product reviews",
+};
+
 export const PRODUCT_LABELS: Record<ProductType, string> = {
   gel: "Gels",
   bar: "Bars",
