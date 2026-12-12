@@ -69,6 +69,8 @@ export const pageSchema = z.object({
   title: z.string().min(1),
   slug: z.string().regex(/^[a-z0-9][a-z0-9-]*$/),
   description: z.string().max(160).optional(),
+  // "Retain outside search" pages stay reachable but ask search engines not to index them.
+  noindex: z.boolean().default(false),
 });
 
 export const authorSchema = z.object({

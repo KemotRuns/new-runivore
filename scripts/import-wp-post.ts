@@ -1,16 +1,18 @@
 // Converts WordPress posts from a WXR export into validated Markdown files.
-// Usage: npm run import:wp -- [--topic=<topic>] <export.xml> <slug|old=new> [...]
+// Usage: npm run import:wp -- [--topic=<topic>] [--pages] <export.xml> <slug|old=new> [...]
+// --pages imports WordPress pages into content/pages instead of posts.
 // The export itself is never committed. Raw HTML, scripts, iframes and shortcodes are dropped.
 import fs from "node:fs";
 import path from "node:path";
 import TurndownService from "turndown";
 // @ts-expect-error: no types published
 import { gfm } from "turndown-plugin-gfm";
-import { postSchema } from "../lib/schema";
+import { pageSchema, postSchema } from "../lib/schema";
 
 // --topic=<topic> files every post in this run under one hub (the inventory's approved topic).
 const args = process.argv.slice(2);
 const forcedTopic = args.find((a) => a.startsWith("--topic="))?.slice(8);
+const asPages = args.includes("--pages");
 const [xmlPath, ...slugs] = args.filter((a) => !a.startsWith("--"));
 if (!xmlPath || !slugs.length) {
   console.error("usage: npm run import:wp -- [--topic=<topic>] <export.xml> <slug|old=new> [...]");
@@ -119,6 +121,33 @@ function clean(html: string) {
 const yaml = (v: unknown) => JSON.stringify(v);
 fs.mkdirSync("content/posts", { recursive: true });
 let failed = 0;
+if (asPages) {
+  for (const arg of slugs) {
+    const [wpSlug, newSlug] = arg.split("=");
+    const slug = newSlug ?? wpSlug;
+    const it = items.find((i) => tag(i, "wp:post_name") === wpSlug && tag(i, "wp:post_type") === "page");
+    if (!it) { console.error(`${slug}: not found as a page`); failed++; continue; }
+    const m = meta(it);
+    const fm = {
+      title: tag(it, "title"),
+      slug,
+      description: m._yoast_wpseo_metadesc && !m._yoast_wpseo_metadesc.includes("%%") ? m._yoast_wpseo_metadesc.slice(0, 160) : undefined,
+      noindex: m["_yoast_wpseo_meta-robots-noindex"] === "1",
+    };
+    const check = pageSchema.safeParse(fm);
+    if (!check.success) { console.error(`${slug}: ${check.error.issues.map((i) => `${i.path.join(".")} ${i.message}`).join("; ")}`); failed++; continue; }
+    const body = td
+      .turndown(clean(tag(it, "content:encoded")))
+      .replace(/https?:\/\/(www\.)?runivore\.com\/(?!wp-content)/g, "/")
+      .replace(/http:\/\/(www\.)?runivore\.com\/wp-content/g, "https://runivore.com/wp-content")
+      .replace(/\n{3,}/g, "\n\n")
+      .trim();
+    const front = Object.entries(fm).filter(([, v]) => v !== undefined).map(([k, v]) => `${k}: ${yaml(v)}`).join("\n");
+    fs.writeFileSync(path.join("content/pages", `${slug}.md`), `---\n${front}\n---\n\n${body}\n`);
+    console.log(`${slug}: written (page, ${body.split(/\s+/).length} words)`);
+  }
+  process.exit(failed ? 1 : 0);
+}
 // "old=new" imports the post at old under a new slug (for non-ASCII WordPress slugs); add a redirect for it.
 for (const arg of slugs) {
   const [wpSlug, newSlug] = arg.split("=");

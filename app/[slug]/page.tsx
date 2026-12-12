@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: post?.seo.title ?? item.title,
     description: item.description,
     alternates: { canonical: post?.seo.canonical ?? `/${item.slug}/` },
-    robots: post?.seo.noindex ? { index: false } : undefined,
+    robots: post?.seo.noindex || page?.noindex ? { index: false } : undefined,
     openGraph: post?.heroImage ? { images: [post.heroImage.src] } : undefined,
   };
 }
