@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://runivore.com"),
   title: { default: "Runivore: Reviews, Interviews, and Advice for Runners by Runners", template: "%s | Runivore" },
   description: "Independent reviews of energy gels, bars, drinks and electrolytes, plus interviews and advice for runners.",
+  openGraph: { siteName: "Runivore", type: "website", images: [{ url: "/brand/og-default.png", width: 1200, height: 630, alt: "Runivore" }] },
   robots: ALLOW_INDEXING ? undefined : { index: false, follow: false },
 };
 

@@ -1,17 +1,17 @@
 :root {
   --ground: #f7f6f2; --surface: #ffffff; --ink: #16181b; --muted: #5b6168; --body: #3d4248;
-  --line: #dedbd3; --slot: #e9e6de; --orange: #e8602c; --green: #1e5a47; --green-dark: #123a2e;
+  --line: #dedbd3; --slot: #e9e6de; --brand: #ed2124; --brand-strong: #c41a1e; --brand-dark: #9e1418;
   --sponsor: #ffe08a; --sponsor-bg: #fffbeb;
   --head: "Space Grotesk", system-ui, sans-serif; --text: Inter, system-ui, sans-serif;
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--ground); color: var(--ink); font-family: var(--text); font-size: 16px; line-height: 1.55; }
-a { color: var(--green); text-decoration: none; }
-a:hover { color: var(--green-dark); text-decoration: underline; }
+a { color: var(--brand-strong); text-decoration: none; }
+a:hover { color: var(--brand-dark); text-decoration: underline; }
 h1, h2, h3 { font-family: var(--head); line-height: 1.15; }
 img { max-width: 100%; height: auto; }
 .wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
-.eyebrow { margin: 0 0 8px; font-size: 13px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--green); }
+.eyebrow { margin: 0 0 8px; font-size: 13px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--brand-strong); }
 .muted { color: var(--muted); }
 .btn { display: inline-block; background: var(--ink); color: #fff; padding: 13px 22px; border-radius: 6px; font-weight: 600; }
 .btn:hover { color: #fff; text-decoration: none; opacity: 0.9; }
@@ -19,11 +19,11 @@ img { max-width: 100%; height: auto; }
 
 .site-header { background: var(--surface); border-bottom: 1px solid var(--line); }
 .site-header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; padding-top: 14px; padding-bottom: 14px; }
-.logo { font-family: var(--head); font-weight: 700; font-size: 26px; color: var(--ink); letter-spacing: -0.5px; }
-.logo span { color: var(--orange); }
+.logo { display: block; line-height: 0; }
+.logo img { display: block; height: 40px; width: auto; }
 .main-nav { display: flex; flex-wrap: wrap; gap: 4px 22px; font-weight: 600; font-size: 15px; }
 .main-nav a { color: var(--ink); padding: 10px 0; }
-.newsletter-btn { background: var(--green); color: #fff; padding: 11px 18px; border-radius: 6px; font-weight: 600; font-size: 15px; }
+.newsletter-btn { background: var(--brand-strong); color: #fff; padding: 11px 18px; border-radius: 6px; font-weight: 600; font-size: 15px; }
 .newsletter-btn:hover { color: #fff; }
 
 .site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px 32px; padding-top: 32px; padding-bottom: 48px; font-size: 14px; color: var(--muted); }
@@ -72,8 +72,10 @@ img { max-width: 100%; height: auto; }
 .hero h1 { font-size: clamp(38px, 6vw, 56px); line-height: 1.05; letter-spacing: -1.5px; margin: 0 0 20px; }
 .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
 .tile { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 22px; min-height: 140px; color: var(--ink); display: flex; flex-direction: column; justify-content: space-between; }
-.tile:first-child { background: var(--orange); border-color: var(--orange); }
+.tile:first-child { background: var(--brand-strong); border-color: var(--brand-strong); color: #fff; }
 .tile strong { font-family: var(--head); font-size: 24px; }
+.tile:hover { text-decoration: none; color: var(--ink); border-color: var(--ink); }
+.tile:first-child:hover { color: #fff; background: var(--brand-dark); border-color: var(--brand-dark); }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 .not-found { padding: 80px 0 120px; }

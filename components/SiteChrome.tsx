@@ -6,7 +6,7 @@ export function Header() {
     <header className="site-header">
       <div className="wrap">
         <Link href="/" className="logo">
-          Runivore<span>.</span>
+          <img src="/brand/runivore-logo.png" alt="Runivore" width={180} height={40} />
         </Link>
         <nav aria-label="Main" className="main-nav">
           {TOPICS.map((t) => (
