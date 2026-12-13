@@ -19,7 +19,7 @@ Summer is getting ridiculously hot in some parts of the world with frequent rain
 
 Read on if you're ready to chop wood, carry water, and consistently show up.
 
-!
+![](https://runivore.com/wp-content/uploads/2023/06/Untitled-design-1-1024x576.jpg)
 
 ## 4 x 12 minutes of 10-15% incline + 5 minutes 0%
 

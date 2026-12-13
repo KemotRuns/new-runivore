@@ -26,7 +26,7 @@ You recall a conversation before taking off from work Friday afternoon:
 
 **You:** _The average person doesn't [run on weekend mornings](/tips-to-run-in-the-morning/)._
 
-!
+![](https://runivore.com/wp-content/uploads/2020/10/IMG_20200510_170351_309-1024x768.jpg)
 
 **Don't forget to properly fuel your weekend adventures. Here are some useful articles to help you find the right energy gels for you.  
 **
@@ -39,4 +39,4 @@ You recall a conversation before taking off from work Friday afternoon:
 
 [To Eat or Not to Eat Before Workouts? Energy Gels as Daily Fuel](/to-eat-or-not-to-eat-before-a-workout/)
 
-!
+![](https://runivore.com/wp-content/uploads/2020/10/satrun.png)

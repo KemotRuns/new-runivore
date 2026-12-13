@@ -44,7 +44,7 @@ Although the workout is a repetition session, feel free to just stride. If this 
 
 #### How to find your workout pace?
 
-!
+![](https://runivore.com/wp-content/uploads/2023/05/vdot.png)
 
 We use [Jack Daniel's VDOT Calculator](https://vdoto2.com/calculator/). When typing in your reference result, use a time based on your current fitness level, not a time from your peak.
 

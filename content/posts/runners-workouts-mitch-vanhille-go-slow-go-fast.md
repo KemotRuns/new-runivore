@@ -14,7 +14,7 @@ seo: {"title":null,"noindex":false}
 
 In this space, we will share the key or favorite workouts of our running friends and provide all the Runivores out there some training tips. Run with a smile, of course, but be ready to take on some pain!! This one comes to us from our Triathlon / Ultra ambassador Mitch Vanhille.
 
-!
+![](https://runivore.com/wp-content/uploads/2018/08/mvanhille.jpg)
 
 While riding on my [indoor](/an-indoor-adventure-how-to-keep-cycling-during-the-summer-heat/) bike trainer in my "pain cave", I ponder what to write for this post. What's the one piece of advice I could give to you? What is that one inspiration?
 
