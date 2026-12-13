@@ -31,6 +31,9 @@ export function Hub({ topic, type }: { topic: Topic; type?: ProductType }) {
             <p>
               <Link href="/race-fuel-planner/" className="btn-outline">
                 Plan your race fuel
+              </Link>{" "}
+              <Link href="/gel-and-drink-explorer/" className="btn-outline">
+                Compare gels and drinks
               </Link>
             </p>
           ) : null}

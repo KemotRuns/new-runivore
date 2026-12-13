@@ -82,6 +82,8 @@
     "carbsG": 25,
     "sodiumMg": 38.8,
     "caffeineMg": 75,
+    "priceUsd": 2.46,
+    "priceNote": "About USD 2.46 per gel.",
     "review": "review-energy-gel-amino-saurus"
   },
   {
@@ -106,6 +108,8 @@
     "carbsG": 23.1,
     "sodiumMg": 20,
     "caffeineMg": null,
+    "priceUsd": 1.36,
+    "priceNote": "NT$169 (US$5.42) for a box of 4.",
     "review": "review-energygel-decathlon"
   },
   {
@@ -142,6 +146,8 @@
     "carbsG": 23,
     "sodiumMg": 70,
     "caffeineMg": null,
+    "priceUsd": 2.0,
+    "priceNote": "About $2 on the GU website.",
     "review": "review-guliquidenergy-drinkableenergyforrunners",
     "note": "The review says just over 70 mg of sodium. Orange has 20 mg and Coffee 40 mg of caffeine."
   },
@@ -230,6 +236,8 @@
     "carbsG": 25,
     "sodiumMg": 35,
     "caffeineMg": null,
+    "priceUsd": 3.63,
+    "priceNote": "USD 43.5 for a box of 12.",
     "review": "review-energygels-maurten-hydrogel"
   },
   {
@@ -242,6 +250,8 @@
     "carbsG": 25,
     "sodiumMg": 22,
     "caffeineMg": 100,
+    "priceUsd": 4.17,
+    "priceNote": "USD 50 for a box of 12.",
     "review": "review-energy-gel-maurten-caf100"
   },
   {
@@ -279,6 +289,8 @@
     "carbsG": 30,
     "sodiumMg": 200,
     "caffeineMg": null,
+    "priceUsd": 3.5,
+    "priceNote": "USD 42 for a box of 12.",
     "review": "review-neversecond-energy-gel-c30",
     "note": "C30+ is the same gel with caffeine."
   },
