@@ -17,6 +17,9 @@ export const productSchema = z
     carbsG: z.number().nonnegative().nullable(),
     sodiumMg: z.number().nonnegative().nullable(),
     caffeineMg: z.number().nonnegative().nullable(),
+    // Price per serving in US dollars, only where the review states a price, with the review's own wording.
+    priceUsd: z.number().positive().optional(),
+    priceNote: z.string().min(1).optional(),
     review: z.string().regex(/^[a-z0-9_-]+$/),
     note: z.string().optional(),
   })
@@ -30,6 +33,8 @@ export function loadProducts(): Product[] {
   for (const p of products) {
     if (ids.has(p.id)) throw new Error(`data/products.json: duplicate id "${p.id}"`);
     ids.add(p.id);
+    if ((p.priceUsd === undefined) !== (p.priceNote === undefined))
+      throw new Error(`data/products.json: "${p.id}" needs both priceUsd and priceNote, or neither`);
   }
   return products;
 }

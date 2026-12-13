@@ -35,6 +35,7 @@ export function Footer() {
         <nav aria-label="Footer">
           <Link href="/about/">About</Link>
           <Link href="/race-fuel-planner/">Race fuel planner</Link>
+          <Link href="/gel-and-drink-explorer/">Gel and drink explorer</Link>
           <Link href="/contact-us/">Contact</Link>
           <Link href="/about/#sponsored-content">Sponsored content policy</Link>
           <Link href="/privacy/">Privacy</Link>
