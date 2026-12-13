@@ -82,7 +82,11 @@ export function BackyardLapChart({ races, survivorsByRace }: Props) {
       ? `A new ${race.loopKm} km loop starts every hour. Press play to watch the field shrink.`
       : loop === maxLoop
         ? `The last ${surv[maxLoop - 1]} runners started loop ${maxLoop}; only the winner made it back in time.`
-        : `${stoppedHere} ${stoppedHere === 1 ? "runner" : "runners"} dropped out on this loop. That's hour ${loop}, ${(loop * race.loopKm).toFixed(2)} km in.`;
+        : `${
+            stoppedHere === 0
+              ? "Nobody dropped out on this loop."
+              : `${stoppedHere} ${stoppedHere === 1 ? "runner" : "runners"} dropped out on this loop.`
+          } That's hour ${loop}, ${(loop * race.loopKm).toFixed(2)} km in.`;
 
   // Chart geometry
   const iw = W - PAD.left - PAD.right;
