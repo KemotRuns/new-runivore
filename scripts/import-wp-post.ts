@@ -203,7 +203,7 @@ for (const arg of slugs) {
     .replace(/!\[[^\]]*\]\(([^)\s]+)\)\n*/, (img, src: string) =>
       heroBase && src.replace(/^https?:/, "").replace(/-\d+x\d+(?=\.\w+$)/, "").replace(/\.\w+$/, "") === heroBase ? "" : img,
     ) // drop the first image when it repeats the hero image
-    .replace(/\[\]\([^)\s]+\)/g, "") // links left empty once their image is gone
+    .replace(/(?<!!)\[\]\([^)\s]+\)/g, "") // links left empty once their image is gone
     .replace(/\n{3,}/g, "\n\n")
     .trim();
   const front = Object.entries(fm)

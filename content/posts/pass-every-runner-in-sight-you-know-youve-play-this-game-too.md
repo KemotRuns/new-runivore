@@ -16,7 +16,7 @@ On our runs, we have all played this "secret" game called _pass every runner in 
 
 The game lasts as long as our moods demand on any given run, and the only rule is: when we see runners ahead, we have to past them, senior citizens on bikes included (who knew old ladies on bikes can get so competitive).
 
-! photo credit: Sports Note. 2012 Taipei Marathon
+![](https://runivore.com/wp-content/uploads/2017/10/passrunner-679x1024.png) photo credit: Sports Note. 2012 Taipei Marathon
 
 Most runners ignore us since, umm...you know, we’re the only ones that know the game is ongoing. Sometimes we would nod politely as we pass a fellow runner, but mostly “other players” just [continue on with their own running](/the-continuous-evolution-of-the-meaning-of-running/).
 
@@ -50,4 +50,4 @@ Don't forget to properly fuel your [runs and workouts](/runners-workouts-chou-ch
 
 [To Eat or Not to Eat Before Workouts? Energy Gels as Daily Fuel](/to-eat-or-not-to-eat-before-a-workout/)
 
-!
+![](https://runivore.com/wp-content/uploads/2017/10/passrunner-1.png)

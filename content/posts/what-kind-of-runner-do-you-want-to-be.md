@@ -24,7 +24,7 @@ First, I ran a PR in a half marathon with a time of 1:45, was happy until I real
 
 Next, I went to a talk given by a Western States champion - [Anita Ortiz](/runners-workouts-anita-ortiz-fox-and-rabbit/) - about how she trains for her races. Living in Taiwan we don't get too many badasses visiting us here so it was a great honor to have her share some wisdom with us.
 
-!
+![](https://runivore.com/wp-content/uploads/2017/06/anitaphoto_Optimized.jpg)
 
 The slide shows her typical week, the slide doesn't show things like the fact that she wakes up at 3:30AM in the morning to get her workouts int. It doesn't show that the rest day is often skipped when training for longer races as per her words "you need to learn how to run on tired legs." Finally, it doesn't say anything about the many injuries she has fought through while competing. In short, it showed a level of dedication that I was certainly not ready to put my body through.
 

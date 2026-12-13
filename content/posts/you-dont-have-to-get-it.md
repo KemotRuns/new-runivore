@@ -65,4 +65,4 @@ Got a big challenge coming up and looking to create your fueling plan and choose
 -   [The Complete Guide to Fueling (Daily Nutrition, Recovery, Energy Gel Strategy)](/the-complete-guide-for-fueling-daily-nutrition-recovery-energy-gel-strategy/)
 -   [To Eat or Not to Eat Before Workouts? Energy Gels as Daily Fuel](/to-eat-or-not-to-eat-before-a-workout/)
 
-!
+![](https://runivore.com/wp-content/uploads/2020/12/received_1437233053128273-1024x759.jpeg)

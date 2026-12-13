@@ -26,7 +26,7 @@ We were able to capture the food serving area while the runners were still getti
 
 #### What we saw runners eat during the 48 HR ultramarathon
 
-While helping to crew the current world champion during the second night shift of the 48 hr ultramarathon, we didn't just get to see what she ate, we actually had to prepare it. We had the best seats in the house. Also, due to the close distribution of feeding stations, we got to look over what the other runners were eating and speak with other crew members.  !
+While helping to crew the current world champion during the second night shift of the 48 hr ultramarathon, we didn't just get to see what she ate, we actually had to prepare it. We had the best seats in the house. Also, due to the close distribution of feeding stations, we got to look over what the other runners were eating and speak with other crew members.  ![](https://runivore.com/wp-content/uploads/2023/02/Patrycja-Bereznowska-Pre-48HR-Race-1024x727.jpg)
 
 ##### What Patrycja Bereznowska ate during her 48 HR utramarthon
 
@@ -40,7 +40,7 @@ We worked alongside Pati's crew lead Karolina and we prepared and served the fol
 -   Scrambled eggs - protein packed energy.
 -   Avocado - crushed up and served sprinkled with salt.
 -   [Endugen](https://olimpsport.com/uk/endugen-3057) - a composition of carefully selected plant extracts in pill form, taken every 6 to 8 hrs - helps with tiredness (contains some green tea). 
--   Jello candies - these were a [Polish brand of candy from Wawel](https://www.wawel.com.pl/).[!](https://www.wawel.com.pl/)
+-   Jello candies - these were a [Polish brand of candy from Wawel](https://www.wawel.com.pl/).[![](https://runivore.com/wp-content/uploads/2023/02/eng_pl_Wawel-fresh-fruity-candy-from-galaret-160g-3761_1.png)](https://www.wawel.com.pl/)
 -   Cheese sandwiches - there was a request in the morning as a craving for salty and fatty foods arose. 
 -   Cookies, brownies, crackers.
 
@@ -50,7 +50,7 @@ These items give you a good idea of what Pati ate during the race. 
 
 Of course just as important was the fluid intake, there was a heat wave that came through about 24 hours into the race. These were the drinks Pati took on during the race:
 
-!
+![](https://runivore.com/wp-content/uploads/2023/02/Pati-heatwave-259x300.jpg)
 
 -   [HID-Ration a Polish hypotonic drink](https://hid-ration.com/en/).
 -   Other sport drinks
