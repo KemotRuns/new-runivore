@@ -27,6 +27,13 @@ export function Hub({ topic, type }: { topic: Topic; type?: ProductType }) {
               </>
             ) : null}
           </p>
+          {topic === "nutrition" || (topic === "reviews" && (!type || ["gel", "chew", "drink"].includes(type))) ? (
+            <p>
+              <Link href="/race-fuel-planner/" className="btn-outline">
+                Plan your race fuel
+              </Link>
+            </p>
+          ) : null}
           {types.length ? (
             <nav aria-label="Product type" className="chips">
               <Link href="/reviews/" className={type ? "chip" : "chip active"}>
