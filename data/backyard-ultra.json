@@ -1,0 +1,46 @@
+[
+  {
+    "id": "2024",
+    "name": "Taipei Backyard Ultra 2024",
+    "start": "2024-01-13",
+    "loopKm": 6.71,
+    "raceResultId": "274332",
+    "resultsPage": "taipei-backyard-ultra-results-2024",
+    "eventPage": "taipei-backyard-ultra-january-13-2024",
+    "winner": {
+      "name": "Hsiao Chun Huang",
+      "loops": 34
+    },
+    "didNotStart": 8,
+    "loopsPerStarter": [34, 33, 32, 24, 24, 20, 18, 18, 18, 18, 18, 18, 16, 15, 15, 15, 15, 15, 15, 13, 13, 13, 13, 13, 13, 13, 13, 13, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 10, 10, 10, 10, 10, 10, 9, 9, 9, 9, 9, 9, 9, 8, 8, 8, 8, 8, 8, 8, 8, 8, 7, 7, 7, 7, 7, 6, 6, 6, 6, 6, 6, 6, 5, 5, 5, 5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 2, 2]
+  },
+  {
+    "id": "2025",
+    "name": "Taipei Backyard Ultra 2025",
+    "start": "2025-01-11",
+    "loopKm": 6.71,
+    "raceResultId": "319976",
+    "resultsPage": "taipei-backyard-ultra-results-2025",
+    "eventPage": "taipei-backyard-ultra-january-11-2025",
+    "winner": {
+      "name": "Wen Ya Tsai",
+      "loops": 37
+    },
+    "didNotStart": 0,
+    "loopsPerStarter": [37, 36, 30, 29, 28, 28, 28, 27, 26, 21, 19, 18, 18, 17, 17, 17, 17, 16, 16, 15, 15, 15, 15, 15, 15, 15, 15, 15, 14, 13, 13, 13, 13, 13, 12, 12, 12, 12, 12, 12, 12, 10, 10, 10, 10, 10, 10, 10, 9, 9, 8, 8, 8, 8, 8, 7, 7, 7, 6, 6, 6, 6, 4, 3, 2, 1]
+  },
+  {
+    "id": "2026",
+    "name": "Taipei Backyard Ultra 2026",
+    "start": "2026-01-10",
+    "loopKm": 6.71,
+    "raceResultId": "376896",
+    "resultsPage": "taipei-backyard-ultra-results-2026",
+    "winner": {
+      "name": "Min Feng Lee",
+      "loops": 39
+    },
+    "didNotStart": 0,
+    "loopsPerStarter": [39, 38, 38, 27, 24, 22, 22, 21, 21, 20, 20, 20, 18, 18, 18, 18, 16, 16, 16, 16, 16, 15, 15, 15, 15, 15, 15, 15, 15, 14, 14, 14, 14, 13, 13, 13, 13, 13, 13, 12, 12, 12, 12, 12, 12, 12, 12, 11, 11, 11, 11, 10, 10, 10, 10, 10, 10, 10, 10, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 5, 5, 5, 5, 5, 5, 4, 4, 4, 4, 3, 3, 2]
+  }
+]
