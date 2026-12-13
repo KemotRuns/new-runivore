@@ -37,6 +37,13 @@ export function Hub({ topic, type }: { topic: Topic; type?: ProductType }) {
               </Link>
             </p>
           ) : null}
+          {topic === "races" ? (
+            <p>
+              <Link href="/backyard-ultra-lap-chart/" className="btn-outline">
+                Backyard Ultra lap chart
+              </Link>
+            </p>
+          ) : null}
           {types.length ? (
             <nav aria-label="Product type" className="chips">
               <Link href="/reviews/" className={type ? "chip" : "chip active"}>

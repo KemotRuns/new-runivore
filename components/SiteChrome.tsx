@@ -36,6 +36,7 @@ export function Footer() {
           <Link href="/about/">About</Link>
           <Link href="/race-fuel-planner/">Race fuel planner</Link>
           <Link href="/gel-and-drink-explorer/">Gel and drink explorer</Link>
+          <Link href="/backyard-ultra-lap-chart/">Backyard Ultra lap chart</Link>
           <Link href="/contact-us/">Contact</Link>
           <Link href="/about/#sponsored-content">Sponsored content policy</Link>
           <Link href="/privacy/">Privacy</Link>
