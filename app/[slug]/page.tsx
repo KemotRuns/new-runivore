@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Hub } from "@/components/Hub";
 import { PostCard, SponsoredLabel } from "@/components/PostCard";
+import { SiteForm } from "@/components/SiteForm";
 import { editorial, formatDate, headings, isAd, loadAll, renderMarkdown } from "@/lib/content";
 import { PRODUCT_LABELS, TOPICS, TOPIC_LABELS, type Post, type Topic } from "@/lib/schema";
 
@@ -48,6 +49,7 @@ export default async function SlugPage({ params }: Props) {
         <div className="article-main">
           <h1>{page.title}</h1>
           <div className="prose" dangerouslySetInnerHTML={{ __html: renderMarkdown(page.body) }} />
+          {page.form ? <SiteForm kind={page.form} path={`/${page.slug}/`} /> : null}
         </div>
       </div>
     );

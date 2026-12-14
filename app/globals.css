@@ -196,3 +196,15 @@ img { max-width: 100%; height: auto; }
 }
 .lapchart .field-label { font-weight: 600; font-size: 15px; color: var(--ink); }
 .lapchart button.btn { border: 0; cursor: pointer; font: inherit; font-weight: 600; }
+
+/* Contact and volunteer forms (Netlify Forms) */
+.site-form { display: flex; flex-direction: column; gap: 16px; margin: 32px 0 8px; max-width: 560px; }
+.site-form label { display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 15px; }
+.site-form label .muted { font-weight: 400; }
+.site-form input, .site-form textarea { font: inherit; font-weight: 400; min-height: 44px; padding: 8px 12px; border: 1.5px solid #c9c5bb; border-radius: 6px; background: var(--surface); color: var(--ink); width: 100%; }
+.site-form textarea { resize: vertical; }
+.site-form button.btn { border: 0; cursor: pointer; font: inherit; font-weight: 600; align-self: flex-start; min-height: 44px; }
+.site-form button.btn:disabled { opacity: 0.6; cursor: default; }
+.site-form-trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.site-form-error { color: var(--brand-strong); margin: 0; }
+.site-form-sent { margin: 32px 0 8px; max-width: 560px; font-weight: 600; }
