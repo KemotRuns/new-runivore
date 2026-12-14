@@ -71,6 +71,8 @@ export const pageSchema = z.object({
   description: z.string().max(160).optional(),
   // "Retain outside search" pages stay reachable but ask search engines not to index them.
   noindex: z.boolean().default(false),
+  // Adds a Netlify form under the page body.
+  form: z.enum(["contact", "volunteer"]).optional(),
 });
 
 export const authorSchema = z.object({
