@@ -78,15 +78,21 @@ export function SiteForm({ kind, path }: { kind: Kind; path: string }) {
       {kind === "volunteer" ? (
         <>
           <label>
-            Phone <span className="muted">(optional)</span>
+            <span>
+              Phone <span className="muted">(optional)</span>
+            </span>
             <input name="phone" type="tel" autoComplete="tel" />
           </label>
           <label>
-            Which event would you like to help at? <span className="muted">(optional)</span>
+            <span>
+              Which event would you like to help at? <span className="muted">(optional)</span>
+            </span>
             <input name="event" />
           </label>
           <label>
-            Anything else we should know? <span className="muted">(optional)</span>
+            <span>
+              Anything else we should know? <span className="muted">(optional)</span>
+            </span>
             <textarea name="message" rows={4} />
           </label>
         </>
