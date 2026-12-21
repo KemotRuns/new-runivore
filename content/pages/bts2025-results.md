@@ -10,4 +10,4 @@ noindex: false
 
 More about the race on the [Beat the Sunset website](https://beatthesunset.run/).
 
-![Beat the Sunset logo](https://runivore.com/wp-content/uploads/2025/05/bts-logo1-300x232.png)
+![Beat the Sunset logo](/images/2025/05/bts-logo1-300x232.webp)

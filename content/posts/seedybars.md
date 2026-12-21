@@ -7,7 +7,7 @@ primaryTopic: "nutrition"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2016/12/image00.jpg","alt":"How to make awesome Chia seed bars at home"}
+heroImage: {"src":"/images/2016/12/image00.webp","alt":"How to make awesome Chia seed bars at home"}
 legacy: {"wpId":4155,"wpUrl":"https://runivore.com/seedybars/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -90,7 +90,7 @@ And even if they do taste fantastic, fret not; the basis of this recipe is SEEDS
   
 Serving size: 1 bar Calories: 238 Fat: 9g, Saturated fat: 1.2g, Carbohydrates: 33.8g, Sugar: 19g, Sodium: 18mg, Fiber: 6.2g, Protein: 6.8g  
 
-_[![Screen Shot 2016-07-19 at 1.17.59 PM](https://runivore.com/wp-content/uploads/2016/07/Screen-Shot-2016-07-19-at-1.17.59-PM-150x150.png)](https://runivore.com/wp-content/uploads/2016/07/Screen-Shot-2016-07-19-at-1.17.59-PM.png)_
+_[![Screen Shot 2016-07-19 at 1.17.59 PM](/images/2016/07/Screen-Shot-2016-07-19-at-1.17.59-PM-150x150.webp)](/images/2016/07/Screen-Shot-2016-07-19-at-1.17.59-PM.webp)_
 
   
 

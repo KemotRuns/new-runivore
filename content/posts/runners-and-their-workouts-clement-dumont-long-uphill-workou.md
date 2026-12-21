@@ -8,7 +8,7 @@ primaryTopic: "interviews"
 contentType: "interview"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/02/Screen-Shot-2023-02-03-at-5.45.52-PM.png","alt":"Clement Dumont"}
+heroImage: {"src":"/images/2023/02/Screen-Shot-2023-02-03-at-5.45.52-PM.webp","alt":"Clement Dumont"}
 legacy: {"wpId":4609,"wpUrl":"https://runivore.com/runners-and-their-workouts-clement-dumont-long-uphill-workou/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

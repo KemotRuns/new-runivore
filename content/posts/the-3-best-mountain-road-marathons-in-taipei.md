@@ -7,7 +7,7 @@ primaryTopic: "races"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2025/10/Ruivore-EYB-banner.webp","alt":"The 3 Best Mountain Road Marathons in Taipei"}
+heroImage: {"src":"/images/2025/10/Ruivore-EYB-banner.webp","alt":"The 3 Best Mountain Road Marathons in Taipei"}
 legacy: {"wpId":222598,"wpUrl":"https://runivore.com/the-3-best-mountain-road-marathons-in-taipei/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

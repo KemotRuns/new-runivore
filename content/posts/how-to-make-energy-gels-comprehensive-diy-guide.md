@@ -8,7 +8,7 @@ primaryTopic: "nutrition"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/07/32GI-Sports-Chews-Review-by-Runivore-8.jpg","alt":"chefs hat and cooking utensil cartoon - with title How to Make Your Own Energy Gels: A Comprehensive DIY Guide"}
+heroImage: {"src":"/images/2023/07/32GI-Sports-Chews-Review-by-Runivore-8.webp","alt":"chefs hat and cooking utensil cartoon - with title How to Make Your Own Energy Gels: A Comprehensive DIY Guide"}
 legacy: {"wpId":220632,"wpUrl":"https://runivore.com/how-to-make-energy-gels-comprehensive-diy-guide/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -31,7 +31,7 @@ Energy gels primarily use carbohydrates as their main energy component, deliveri
 
 While [fat-based energy gels do exist](/review-springenergy-speednut-awesomesauce-koffee/), our emphasis here will be on carbohydrate-centric gels, aligning with the preferences of many endurance athletes.
 
-![major Carbohydrate based energy gels vs fat based energy gels](https://runivore.com/wp-content/uploads/2023/07/32GI-Sports-Chews-Review-by-Runivore-9.jpg)
+![major Carbohydrate based energy gels vs fat based energy gels](/images/2023/07/32GI-Sports-Chews-Review-by-Runivore-9.webp)
 
 ## Ingredients you'll need to make your own energy gels
 

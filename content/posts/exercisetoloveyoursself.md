@@ -7,14 +7,14 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2018/06/loveyourself.png","alt":"Exercise Because You Love Yourself, Not to Hate Yourself"}
+heroImage: {"src":"/images/2018/06/loveyourself.webp","alt":"Exercise Because You Love Yourself, Not to Hate Yourself"}
 legacy: {"wpId":208656,"wpUrl":"https://runivore.com/exercisetoloveyoursself/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
 
 Do you remember the sound of the recess bell? We couldn't wait to run out to the playground and cause all kinds of havoc -- hopscotch, swings, tag, dodge ball, catch, soccer, and maybe even the occasional wrestling match in the sand pit... We didn't care that it was too hot or too cold, and we weren't afraid to get our clothes dirty and sweaty. We just ran and jumped with smiles ear to ear. ...and then came adulthood and everything changed. Responsibilities at work and home leave limited time for healthy activities, and being a couch potato is just way too easy. We watch the number on the weight scale gradually increase, and listen to doctors bring up more and more issues at annual checkups. Pants purchased in our twenties now stay up without a belt, and whenever we jog, it feels like a heart attack waiting to happen. How did we get here?      Unfortunately, when we do finally decide to workout again, it's often accompanied with a [negative](/have-you-ever-met-a-hater-doing-better-than-you/) voice. _**"I've been sweating around this track for weeks! This beer gut is relentless!"**_ _**"I hate my chubby arms. I'm gonna look horrible in that strapless dress."**_ _**"I want my butt to look as great as that girl I saw on Instagram."**_ _**"Why did I eat that pizza late last night? Now I have to work it off on the stinkin' treadmill!"**_ We used to move to have fun, for the form of joy that originates from deep down, but as an adult, we exercise because we look down upon ourselves and hate our current states. We compare ourselves with others and feel inferior. Workouts have become almost a form of punishment, and often times, we feel worse emotionally afterwards.  
 
-![](https://runivore.com/wp-content/uploads/2018/06/happy1.jpg) _Start moving and get your groove back...joy from deep down and true confidence._
+![](/images/2018/06/happy1.webp) _Start moving and get your groove back...joy from deep down and true confidence._
 
   As the title states, we believe the proper reason to exercise is to be kind to yourself, not to hate yourself. The keys to building a healthy lifestyle are **1) have fun** and **2) do it for you.**  
 

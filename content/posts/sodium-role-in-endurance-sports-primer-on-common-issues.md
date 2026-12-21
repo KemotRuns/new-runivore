@@ -7,7 +7,7 @@ primaryTopic: "nutrition"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/08/Whats-Inside-Energy-Gels-3.png","alt":"Electrolyte primer by Runivore"}
+heroImage: {"src":"/images/2022/08/Whats-Inside-Energy-Gels-3.webp","alt":"Electrolyte primer by Runivore"}
 legacy: {"wpId":214587,"wpUrl":"https://runivore.com/sodium-role-in-endurance-sports-primer-on-common-issues/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "bar"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/01/Clif-Builders-Protein-Bar-Candy-Bar-in-Disguise.jpg","alt":"Clif Builders Protein Bar Review – A Candy Bar in Disguise"}
+heroImage: {"src":"/images/2023/01/Clif-Builders-Protein-Bar-Candy-Bar-in-Disguise.webp","alt":"Clif Builders Protein Bar Review – A Candy Bar in Disguise"}
 legacy: {"wpId":216628,"wpUrl":"https://runivore.com/review-protein-bar-clif-builders/","redirectsFrom":["/clif-builders-protein-bar-review-a-candy-bar-in-disguise/","/products/clif-builders-protein-bar-review/","/protein-bar/clif-builders-protein-bar-review/"]}
 seo: {"title":null,"noindex":false}
 ---
@@ -28,7 +28,7 @@ Each CLIF Builders provides 20 g of protein. The bars contain no trans-fat, no h
 
 ## Understanding Clif Builders Protein Bar's nutrition: a detailed look at their ingredients and health impact
 
-![Photo for Clif Builders Protein Bar](https://runivore.com/wp-content/uploads/2023/01/label.png)
+![Photo for Clif Builders Protein Bar](/images/2023/01/label.webp)
 
 Clif Builders Chocolate Peanut Butter is a 68 g protein bar with 290 calories. It provides 11 g of fat, of which 6 g are saturated fat, 20 g of protein, and 29 g of carbohydrates, of which 17 g are from sugars. It also contains a broad range of micro-nutrients.
 
@@ -48,7 +48,7 @@ Saturated fats are widely used in junk foods, contributing to their bad reputati
 
 ## What are the ingredients of Clif Builders?
 
-![Clif Builders Protein Bar ingredients](https://runivore.com/wp-content/uploads/2023/01/ingredients-300x207.png)
+![Clif Builders Protein Bar ingredients](/images/2023/01/ingredients-300x207.webp)
 
 That's a long list. While I applaud that many ingredients are organic and [Rainforest Alliance Certified](https://www.rainforest-alliance.org/), some can be categorized as unhealthy. (We recently [reviewed a Larabar](/review-energy-bar-larabar-cashewcookie/), which only contains two ingredients.)
 

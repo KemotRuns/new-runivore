@@ -7,7 +7,7 @@ primaryTopic: "races"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/08/Blue-and-Pink-Heart-Race-Valentines-Day-Card.png","alt":"Taipei Backyard Ultra"}
+heroImage: {"src":"/images/2022/08/Blue-and-Pink-Heart-Race-Valentines-Day-Card.webp","alt":"Taipei Backyard Ultra"}
 legacy: {"wpId":214505,"wpUrl":"https://runivore.com/taipei-backyard-ultra-january-14-2023/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -82,7 +82,7 @@ We do ask that you tell us why you want to join the race - what's your motivatio
 
 Runivore 將完全贊助這場活動。我們負責賽事所有預算：路線規劃、計時、基本補給（水、零食、咖啡）、保險。也會將成績登記到 Backyard Ultra 全球網站上和提供給 Laz。我們唯一的要求就是請你好好評估，為甚麼要參加這場活動。
 
-[![REGISTER HERE](https://runivore.com/wp-content/uploads/2022/08/REGISTER-HERE-300x150.png)](https://forms.gle/x8r54S5yrsCrcA8t8)
+[![REGISTER HERE](/images/2022/08/REGISTER-HERE-300x150.webp)](https://forms.gle/x8r54S5yrsCrcA8t8)
 
 #### What's the Course Like for the Taipei Backyard Ultra
 
@@ -216,24 +216,24 @@ Feel free to [download the GPX for the course](https://drive.google.com/drive/fo
 
 Here are some pics from the course:
 
-![Ramp up to Crescent Bridge](https://runivore.com/wp-content/uploads/2022/08/IMG_2554-300x139.png) Ramp up to Crescent Bridge
+![Ramp up to Crescent Bridge](/images/2022/08/IMG_2554-300x139.webp) Ramp up to Crescent Bridge
 
-![Over the river and towards trails](https://runivore.com/wp-content/uploads/2022/08/IMG_2553-300x139.png) Over the river and towards trails
+![Over the river and towards trails](/images/2022/08/IMG_2553-300x139.webp) Over the river and towards trails
 
-![Riverside Trails](https://runivore.com/wp-content/uploads/2022/08/IMG_2552-300x139.png) Riverside Trails of the Taipei Backyard Ultra
+![Riverside Trails](/images/2022/08/IMG_2552-300x139.webp) Riverside Trails of the Taipei Backyard Ultra
 
-![Run through nature](https://runivore.com/wp-content/uploads/2022/08/IMG_2551-300x139.png) Run through nature
+![Run through nature](/images/2022/08/IMG_2551-300x139.webp) Run through nature
 
-![Run among lakes and ponds](https://runivore.com/wp-content/uploads/2022/08/IMG_2550-300x139.png) Run among lakes and ponds
+![Run among lakes and ponds](/images/2022/08/IMG_2550-300x139.webp) Run among lakes and ponds
 
-![Wild feeling right in the city](https://runivore.com/wp-content/uploads/2022/08/IMG_2549-300x139.png) Wild feeling right in the city
+![Wild feeling right in the city](/images/2022/08/IMG_2549-300x139.webp) Wild feeling right in the city
 
-![Water fowl](https://runivore.com/wp-content/uploads/2022/08/IMG_2548-300x139.png) Water fowl
+![Water fowl](/images/2022/08/IMG_2548-300x139.webp) Water fowl
 
-![Lots of beauty all around](https://runivore.com/wp-content/uploads/2022/08/IMG_2547-300x139.png) Lots of beauty all around
+![Lots of beauty all around](/images/2022/08/IMG_2547-300x139.webp) Lots of beauty all around
 
-![Riverside paved path](https://runivore.com/wp-content/uploads/2022/08/IMG_2542-300x139.png) Riverside paved path
+![Riverside paved path](/images/2022/08/IMG_2542-300x139.webp) Riverside paved path
 
-![Crescent bridge ](https://runivore.com/wp-content/uploads/2022/08/IMG_2541-300x139.png) Crescent bridge
+![Crescent bridge ](/images/2022/08/IMG_2541-300x139.webp) Crescent bridge
 
 [Get in touch with us](/contact-us/) if you still have questions.

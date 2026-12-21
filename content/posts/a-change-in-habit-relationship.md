@@ -7,7 +7,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2021/02/habit.png","alt":"A Change in Habit Relationship"}
+heroImage: {"src":"/images/2021/02/habit.webp","alt":"A Change in Habit Relationship"}
 legacy: {"wpId":213201,"wpUrl":"https://runivore.com/a-change-in-habit-relationship/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

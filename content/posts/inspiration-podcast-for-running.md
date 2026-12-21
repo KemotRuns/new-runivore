@@ -8,7 +8,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: ["conan o'brien needs a friend","Derek Thompsion.","podcast","rewatchables","runivore","running entertainment","running podcast","this american life"]
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/03/Best-Podcasts-to-Pass-Time-on-Long-Runs.jpg","alt":"Runivore's podcast recommendation for runners."}
+heroImage: {"src":"/images/2023/03/Best-Podcasts-to-Pass-Time-on-Long-Runs.webp","alt":"Runivore's podcast recommendation for runners."}
 legacy: {"wpId":218253,"wpUrl":"https://runivore.com/inspiration-podcast-for-running/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

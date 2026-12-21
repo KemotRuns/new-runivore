@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "electrolyte"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/06/Precision-Electrolyte-Capsules-Flavor-less-Keeps-Hydration-Simple.jpg","alt":"Precision Fuel & Hydration Review – Electrolyte Capsules, Flavor-less and Keeps Hydration Simple"}
+heroImage: {"src":"/images/2023/06/Precision-Electrolyte-Capsules-Flavor-less-Keeps-Hydration-Simple.webp","alt":"Precision Fuel & Hydration Review – Electrolyte Capsules, Flavor-less and Keeps Hydration Simple"}
 legacy: {"wpId":219786,"wpUrl":"https://runivore.com/review-precision-hydration-electrolyte-capsules/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -23,7 +23,7 @@ Precision Fuel & Hydration's (PFH) [PH Electrolyte Capsules](https://www.precisi
 
 Below is our review of PH Electrolyte Capsules.
 
-## ![Photo for Precision Fuel & Hydration](https://runivore.com/wp-content/uploads/2023/06/PFHcapsule-300x300.jpg)
+## ![Photo for Precision Fuel & Hydration](/images/2023/06/PFHcapsule-300x300.webp)
 
 ## What are PH Electrolyte Capsules? Marketing claims
 
@@ -51,7 +51,7 @@ Potassium: 125 mg
 
 ## How is the packaging of PH Electrolyte Capsules?
 
-![Photo for Precision Fuel & Hydration](https://runivore.com/wp-content/uploads/2023/06/PHcapsule-1024x768.jpg)
+![Photo for Precision Fuel & Hydration](/images/2023/06/PHcapsule-1024x768.webp)
 
 Each pack of PH Electrolyte Capsules includes 15 blister-packed capsules. Depending on the distance and total time of your races or activities, you can cut up the appropriate number of capsules to bring along with you.
 

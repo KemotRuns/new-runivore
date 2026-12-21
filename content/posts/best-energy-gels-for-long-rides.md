@@ -8,28 +8,28 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "gel"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/05/32GI-Sports-Chews-Review-by-Runivore-2.jpg","alt":"Best Energy Gels for Long Rides title slide with riders and title"}
+heroImage: {"src":"/images/2023/05/32GI-Sports-Chews-Review-by-Runivore-2.webp","alt":"Best Energy Gels for Long Rides title slide with riders and title"}
 legacy: {"wpId":219422,"wpUrl":"https://runivore.com/best-energy-gels-for-long-rides/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
 
 **Last Updated July 20, 2023**
 
-![Banner image with riders racing and our recommended energy gels above them SIS Go, Maurten, Neversecond](https://runivore.com/wp-content/uploads/2023/07/Add-a-heading-1.jpg)
+![Banner image with riders racing and our recommended energy gels above them SIS Go, Maurten, Neversecond](/images/2023/07/Add-a-heading-1.webp)
 
 #### Never again falter on a tough climb. Imagine the perfect energy boost right in your pocket, propelling you to the peak.
 
 With countless energy gels out there, choosing the best can be daunting. But at Runivore, we've done the heavy lifting. After testing 50+ gels on training rides, tours, and challenging races like KOM Taiwan, we've honed in on the top performers. Guided by critical rider-centric criteria, we present the ultimate energy gels for long rides. Dive in and find your perfect match.
 
- [![SiS Go Isotonic Energy](https://runivore.com/wp-content/uploads/2023/06/SiS1.png) SiS Go Isotonic Energy_☆__☆__☆__☆__☆_Best Overall Read More](https://www.amazon.com/Science-Isotonic-Energy-Variety-Sports/dp/B01CZ5WWN0?&_encoding=UTF8&tag=runivore-20&linkCode=ur2&linkId=8f6b80b4a38b4acceccfc45bf58480e9&camp=1789&creative=9325) **Good Taste** - not overly sweet, and a great selection of flavors.  
+ [![SiS Go Isotonic Energy](/images/2023/06/SiS1.webp) SiS Go Isotonic Energy_☆__☆__☆__☆__☆_Best Overall Read More](https://www.amazon.com/Science-Isotonic-Energy-Variety-Sports/dp/B01CZ5WWN0?&_encoding=UTF8&tag=runivore-20&linkCode=ur2&linkId=8f6b80b4a38b4acceccfc45bf58480e9&camp=1789&creative=9325) **Good Taste** - not overly sweet, and a great selection of flavors.  
 **Solid Performance** \- good consistent energy boost, no gastro issues.  
 **Isotonic Properties** \- easy consumption without additional water.  
   
-[Check Prices ](https://www.amazon.com/Science-Isotonic-Energy-Variety-Sports/dp/B01CZ5WWN0?&_encoding=UTF8&tag=runivore-20&linkCode=ur2&linkId=8f6b80b4a38b4acceccfc45bf58480e9&camp=1789&creative=9325)[![Maurten 100](https://runivore.com/wp-content/uploads/2023/03/murten.png) Maurten 100_☆__☆__☆__☆__☆_Runner Up Read More](https://thefeed.com/collections/maurten) **Mild Taste and Consistency** \- mellow flavor and not syrupy like other gels.  
+[Check Prices ](https://www.amazon.com/Science-Isotonic-Energy-Variety-Sports/dp/B01CZ5WWN0?&_encoding=UTF8&tag=runivore-20&linkCode=ur2&linkId=8f6b80b4a38b4acceccfc45bf58480e9&camp=1789&creative=9325)[![Maurten 100](/images/2023/03/murten.webp) Maurten 100_☆__☆__☆__☆__☆_Runner Up Read More](https://thefeed.com/collections/maurten) **Mild Taste and Consistency** \- mellow flavor and not syrupy like other gels.  
 **Performance** \- fast energy delivery no stomach issues.  
 **Hydrogel Technology** \- bypass stomach alleviates gastro issues.  
   
-[Check Prices ](https://thefeed.com/collections/maurten)[![Neversecond](https://runivore.com/wp-content/uploads/2023/04/never2.jpg) Neversecond_☆__☆__☆__☆__☆_Third Place Read More](https://thefeed.com/collections/neversecond) **Effective Nutritional Profile** - 2:1 glucose-to-fructose ratio, ensuring optimal carbohydrate absorption.  
+[Check Prices ](https://thefeed.com/collections/maurten)[![Neversecond](/images/2023/04/never2.webp) Neversecond_☆__☆__☆__☆__☆_Third Place Read More](https://thefeed.com/collections/neversecond) **Effective Nutritional Profile** - 2:1 glucose-to-fructose ratio, ensuring optimal carbohydrate absorption.  
 **Taste and Consistency** \- light texture and mild flavor good for consuming multiple gels.  
   
 [Check Prices](https://thefeed.com/collections/neversecond)
@@ -44,7 +44,7 @@ With countless energy gels out there, choosing the best can be daunting. But at 
 
 **Taste and Consistency**: The SiS Go Isotonic Energy Gel is described as one of the better-tasting gels on the market. Its main ingredient, maltodextrin, is almost tasteless, making the gel less syrupy and more palatable, akin to thickened, fruit-flavored water. This can be a significant advantage for athletes who struggle with the often overpowering sweetness of other gels.
 
-![SiS Go in box](https://runivore.com/wp-content/uploads/2023/06/SiS1.png)
+![SiS Go in box](/images/2023/06/SiS1.webp)
 
 ## PROS
 
@@ -66,7 +66,7 @@ With countless energy gels out there, choosing the best can be daunting. But at 
 
 **Performance and Versatility**: We used Maurten energy gels in various scenarios, including mountain rides and flat fast coastal rides. The gels provided consistent energy without any adverse taste or stomach issues. The lack of a strong aftertaste meant the gels could be consumed without needing to wash them down with water. We also found that Maurten's mild flavor allowed us to consume multiple gels without experiencing sugariness overdose.
 
-![Maurten 100 energy gel without caffeine](https://runivore.com/wp-content/uploads/2023/03/murten-1024x1024.png)
+![Maurten 100 energy gel without caffeine](/images/2023/03/murten-1024x1024.webp)
 
 ## PROS
 
@@ -92,7 +92,7 @@ With countless energy gels out there, choosing the best can be daunting. But at 
 
 **Taste and Consistency**: The gels have a lighter, more watery consistency, which many find easier to consume compared to the typical syrupy gels. The C30 Berries flavor was described as above average, even if it doesn't distinctly taste like berries. The lighter texture and mild flavor can be advantageous, especially when consuming multiple gels during extended rides.
 
-![Photo for Best Energy Gels for Long Rides](https://runivore.com/wp-content/uploads/2023/04/never2.jpg)
+![Photo for Best Energy Gels for Long Rides](/images/2023/04/never2.webp)
 
 ## PROS
 

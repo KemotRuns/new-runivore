@@ -7,7 +7,7 @@ primaryTopic: "nutrition"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/09/Whats-Inside-Energy-Gels.png","alt":"Potassium importance in Endurance Sports"}
+heroImage: {"src":"/images/2022/09/Whats-Inside-Energy-Gels.webp","alt":"Potassium importance in Endurance Sports"}
 legacy: {"wpId":214762,"wpUrl":"https://runivore.com/potassiums-role-in-endurance-sport-primer-on-common-issues/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

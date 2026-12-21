@@ -8,7 +8,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/07/Add-a-heading1.jpg","alt":"Don't Place Arbitrary Limits on Time"}
+heroImage: {"src":"/images/2023/07/Add-a-heading1.webp","alt":"Don't Place Arbitrary Limits on Time"}
 legacy: {"wpId":220300,"wpUrl":"https://runivore.com/inspiration-no-limit-on-time/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

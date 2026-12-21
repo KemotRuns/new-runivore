@@ -7,7 +7,7 @@ primaryTopic: "interviews"
 contentType: "interview"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/08/Whats-Inside-Energy-Gels-4.png","alt":"Running mission justin daniels"}
+heroImage: {"src":"/images/2022/08/Whats-Inside-Energy-Gels-4.webp","alt":"Running mission justin daniels"}
 legacy: {"wpId":214686,"wpUrl":"https://runivore.com/interview-on-running-missions-working-with-brands-with-justin-daniels/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

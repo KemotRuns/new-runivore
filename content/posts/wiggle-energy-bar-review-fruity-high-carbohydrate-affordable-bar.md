@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "bar"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/06/wiggle-energy-bar-review.jpg","alt":"image of unwrapped wiggle energy bar with headline title of blog post - wiggle energy bar review - fruity carbo boost"}
+heroImage: {"src":"/images/2023/06/wiggle-energy-bar-review.webp","alt":"image of unwrapped wiggle energy bar with headline title of blog post - wiggle energy bar review - fruity carbo boost"}
 legacy: {"wpId":219954,"wpUrl":"https://runivore.com/wiggle-energy-bar-review-fruity-high-carbohydrate-affordable-bar/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -44,7 +44,7 @@ The ingredients of the Wiggle energy bars are the following: 
 
 **Fruit Mix - consisting of date paste, dried apple pieces and fruit juice concentrate, rice starch, apple paste, oat blend - consisting of rolled oats and oat flour, humectant-glycerol (this helps the ingredients retain moisture, which I have to say it did the job), Crisp Rice - made from rice flour with sugar and sunflower oil, Emulsifier was soya lecithin (this prevents the ingredients from separating), there was also maltodextrin, sunflower oil, some artificial flavoring and antioxidant e306 (this helps with preservation).**
 
-![wiggle bar ingredients](https://runivore.com/wp-content/uploads/2023/06/Screen-Shot-2023-06-19-at-5.01.13-PM-1024x327.png) Sorry for the poor shooting skills here. Tried to find a list on the website but couldn't. I threw the wrapper away after taking the poor shots.
+![wiggle bar ingredients](/images/2023/06/Screen-Shot-2023-06-19-at-5.01.13-PM-1024x327.webp) Sorry for the poor shooting skills here. Tried to find a list on the website but couldn't. I threw the wrapper away after taking the poor shots.
 
 So not a short list of ingredients, usually shorter is better, but not overwhelming either.  
 
@@ -52,7 +52,7 @@ So not a short list of ingredients, usually shorter is better, but not overwhelm
 
 As I mentioned in the intro, I was quite happy with the flavor. It was zesty and you could tell that actual fruit was contained in the bar. I never tasted anything artificial. 
 
-![Wiggle bar with wrapper off](https://runivore.com/wp-content/uploads/2023/06/wiggle-opened-bar-1024x768.jpg)The texture was perfect for the event. I despise hard to chew nutrition products, especially when trying to preserve all my energy. 
+![Wiggle bar with wrapper off](/images/2023/06/wiggle-opened-bar-1024x768.webp)The texture was perfect for the event. I despise hard to chew nutrition products, especially when trying to preserve all my energy. 
 
 ## My Final Conclusions about Wiggle Energy Bar
 
@@ -60,4 +60,4 @@ I would highly recommend the Wiggle energy bar for events that last quite a bit 
 
 I believe they are a good alternative to energy gels or [nutrition that you can only take from the bottle](/energy-gels-vs-sports-drinks/) while riding. They are quite dense and the 60 g (45 g of which are carbs) are jammed into quite a small package. 
 
-![wiggle bar with specialized bike in the background](https://runivore.com/wp-content/uploads/2023/06/wiggle-bike-in-background-1024x768.jpg)
+![wiggle bar with specialized bike in the background](/images/2023/06/wiggle-bike-in-background-1024x768.webp)

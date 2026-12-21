@@ -7,7 +7,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2016/08/training-plan-2-1.jpg","alt":"training-plan-2 (1)"}
+heroImage: {"src":"/images/2016/08/training-plan-2-1.webp","alt":"training-plan-2 (1)"}
 legacy: {"wpId":3429,"wpUrl":"https://runivore.com/sticking-to-running-plan/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -44,6 +44,6 @@ _Yes and no_. My personal advice (I know, I just got done telling you that takin
 
 **5\. Fill in the dots.** From here, you can see how you’re going to build up to your peak week. This doesn’t mean a linear growth to your peak week. Every 3rd or 4th week should include a little bit of recovery. Remember to focus on strength as you start and speed as you finish. Keep in mind holidays/events where you may be busy and adjust it to be how you like. **6\. Plan it with a pencil.** This is one of the most important parts. You’re going to learn a lot during the course of your training; both about your body and about how to train. And life happens. It will be fantastic if nothing goes wrong, but you’ll_probably_ need to make adjustments to for injury, illness, or anything else. Maybe you’ll even find it’s too easy for you and you will want to step up your training. Changing course halfway is fine. Better to change course halfway than steam off in the wrong direction. **7\. Get running!** Running isn’t about making spreadsheets. It’s about listening to your body and enjoying being out there on your feet. The most important thing is that you’re enjoying yourself and the changes your making to your body. Don’t overthink it. If you feel good, step it up. If you feel awful after a few days, consider editing. But most of all: **have fun.** Happy runners train harder and run faster.
 
-_[![Screen Shot 2016-07-19 at 1.17.59 PM](https://runivore.com/wp-content/uploads/2016/07/Screen-Shot-2016-07-19-at-1.17.59-PM-150x150.png)](https://runivore.com/wp-content/uploads/2016/07/Screen-Shot-2016-07-19-at-1.17.59-PM.png)_
+_[![Screen Shot 2016-07-19 at 1.17.59 PM](/images/2016/07/Screen-Shot-2016-07-19-at-1.17.59-PM-150x150.webp)](/images/2016/07/Screen-Shot-2016-07-19-at-1.17.59-PM.webp)_
 
 _Cory is an American trail runner hailing from Upstate NY. After studying biology and chemistry in the Appalachian Mountains, he ran all over the West Coast, Alaska and Spain and found himself in the trail running oasis of Taipei, Taiwan. He specializes in medium-length road races, long distance trail runs and ultra-marathons. His blog is [here.](https://fishcounterblog.wordpress.com/)_

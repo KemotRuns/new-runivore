@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "gel"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/10/guarana.png","alt":"Review: 32GI Guarana Caffeine Shot, Separating Energy Gel & Caffeine"}
+heroImage: {"src":"/images/2022/10/guarana.webp","alt":"Review: 32GI Guarana Caffeine Shot, Separating Energy Gel & Caffeine"}
 legacy: {"wpId":214914,"wpUrl":"https://runivore.com/review-32gi-guarana-caffeine-shot-separating-energy-gel-caffeine/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -48,7 +48,7 @@ In addition, coffee upsets the stomach of some athletes, so guarana is an altern
 
 #### Ingredients and nutritional facts
 
-[![32GI Guarana Caffeine Shot nutrition facts](https://runivore.com/wp-content/uploads/2022/10/32GInutrition.png)](https://runivore.com/wp-content/uploads/2022/10/32GInutrition.png)
+[![32GI Guarana Caffeine Shot nutrition facts](/images/2022/10/32GInutrition.webp)](/images/2022/10/32GInutrition.webp)
 
 The Guarana Caffeine Shot still contains 3.3g of carbohydrates, of which 2.3g is sugar, mostly from brown rice syrup.
 
@@ -64,13 +64,13 @@ But the flavor and texture aren't the primary concerns. 4.5g is such a small amo
 
 #### Packaging – one-hand convenience
 
-![How to take 32GI ](https://runivore.com/wp-content/uploads/2023/02/32gishot-1024x917.jpg)
+![How to take 32GI ](/images/2023/02/32gishot-1024x917.webp)
 
 Just like its energy gels, the caffeine shot comes in the patented one-hand snap design. It's a flat packet smaller than a credit card, so it's super easy to carry along for any endurance activity.
 
 Simply snap it in half with one hand to open up a crack at the center and suck. It's easy and mess-free.
 
-![Photo for 32GI Guarana Caffeine Shot](https://runivore.com/wp-content/uploads/2023/02/32giproduct-1024x1024.jpg)
+![Photo for 32GI Guarana Caffeine Shot](/images/2023/02/32giproduct-1024x1024.webp)
 
 #### Performance
 

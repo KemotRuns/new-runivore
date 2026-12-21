@@ -7,7 +7,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/10/Whats-Inside-Energy-Gels.jpg","alt":"First Post Covid Run Experience"}
+heroImage: {"src":"/images/2022/10/Whats-Inside-Energy-Gels.webp","alt":"First Post Covid Run Experience"}
 legacy: {"wpId":214952,"wpUrl":"https://runivore.com/experience-sharing-my-first-post-covid-run/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -42,21 +42,21 @@ On the evening of day 15 I decided that the next day would be my comeback run.
   
 Over the last few weeks of zero running, I watched my [Garmin Fenix 6](https://www.garmin.com/en-US/p/641479) showing me the status of my training change from **productive** to **maintaining** to **unproductive** and finally landing on the dreaded **detraining**. I was very excited to go for that first [run and to start to turn things](/running-my-versatile-thing/) around. I did make sure to keep it short and easy. I chose a nice woody trail run and told myself that 5k is enough. I did go over the 5k as I was really enjoying the moment.
 
-[![Strava record of first post covid run](https://runivore.com/wp-content/uploads/2022/10/IMG_2828-156x300.jpg)](https://runivore.com/wp-content/uploads/2022/10/IMG_2828.jpg) Easy run/jog after experiencing Covid
+[![Strava record of first post covid run](/images/2022/10/IMG_2828-156x300.webp)](/images/2022/10/IMG_2828.webp) Easy run/jog after experiencing Covid
 
-[![Poplar Grove Running Trail North Carolina](https://runivore.com/wp-content/uploads/2022/10/Popplar-Grove-Running-Trail-North-Carolina-300x225.jpg)](https://runivore.com/wp-content/uploads/2022/10/Popplar-Grove-Running-Trail-North-Carolina-scaled.jpg) Poplar Grove Running Trail North Carolina
+[![Poplar Grove Running Trail North Carolina](/images/2022/10/Popplar-Grove-Running-Trail-North-Carolina-300x225.webp)](/images/2022/10/Popplar-Grove-Running-Trail-North-Carolina-scaled.webp) Poplar Grove Running Trail North Carolina
 
 I started the run at a very very relaxed pace and just wanted to monitor how my body felt. Although the pace was slow it felt right in the sense that something was telling me that I should not go much faster just yet. I did feel awesome mentally as this run was a signal that I could start ramping up the running again. As I started to put a few hundred meters behind me, I did have an occasional cough and I did have to clear the nostrils a few times but overall was feeling good. At kilometer 3 something loosened in my lungs and I had a stronger coughing/lung clearing session, but it was nothing strong enough to make me stop the run.
 
 I went past my 5k goal by a little bit and even did one time sprint of a few hundred meters to see how that would affect me - no problems, all systems go.
 
-[![Heart rate steadily increasing during run](https://runivore.com/wp-content/uploads/2022/10/IMG_2829-139x300.png)](https://runivore.com/wp-content/uploads/2022/10/IMG_2829.png)
+[![Heart rate steadily increasing during run](/images/2022/10/IMG_2829-139x300.webp)](/images/2022/10/IMG_2829.webp)
 
 I finished the run feeling a little more tired than I typically would feel after a 7 kilometer jog/run - see the steadily increasing heart rate above. My [Garmin](/garmin-superpowers-discovered/) did tell me that my training status was **STRAINED**, and suggested a 22 hour recovery period.
 
-[![Strained training status Garmin fenix 6](https://runivore.com/wp-content/uploads/2022/10/Strained-300x225.jpg)](https://runivore.com/wp-content/uploads/2022/10/Strained-scaled.jpg) My watch telling me I've gone too hard?
+[![Strained training status Garmin fenix 6](/images/2022/10/Strained-300x225.webp)](/images/2022/10/Strained-scaled.webp) My watch telling me I've gone too hard?
 
-[![Recovery time suggestion from Garmin Fenix 6](https://runivore.com/wp-content/uploads/2022/10/Vo2max-300x225.jpg)](https://runivore.com/wp-content/uploads/2022/10/Vo2max-scaled.jpg) My watch telling me to take it easy.
+[![Recovery time suggestion from Garmin Fenix 6](/images/2022/10/Vo2max-300x225.webp)](/images/2022/10/Vo2max-scaled.webp) My watch telling me to take it easy.
 
 Interestingly, my VO2 Max was still recording at the same level as pre-covid. It would adjust down the next day when I tried to run a little bit faster and longer. Perhaps my Garmin watch needed a little more data to assess that my lung capacity has been affected. It is currently at 51.  
 

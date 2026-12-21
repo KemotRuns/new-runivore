@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "bar"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/06/32GI-Sports-Chews-Review-by-Runivore-3.jpg","alt":"An image with lots of types of energy bars"}
+heroImage: {"src":"/images/2023/06/32GI-Sports-Chews-Review-by-Runivore-3.webp","alt":"An image with lots of types of energy bars"}
 legacy: {"wpId":219732,"wpUrl":"https://runivore.com/types-energy-bars/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -33,7 +33,7 @@ Each category serves a unique purpose, but remember, the best energy bar for you
 
 Pre-workout bars are designed to provide your body with the fuel it needs to perform intense exercise. They are usually high in carbohydrates and contain some protein, with a moderate amount of fat. A great example of a pre-workout bar is the [Lara Bar (full review)](/review-energy-bar-larabar-peanutbutter-chocolatechip/) known for being minimally processed and its simple ingredients. 
 
-![Photo for Deep Dive Into Different Types of Energy Bars](https://runivore.com/wp-content/uploads/2023/06/Larabar-1024x779.jpeg)
+![Photo for Deep Dive Into Different Types of Energy Bars](/images/2023/06/Larabar-1024x779.webp)
 
 ### Protein bars and post workout bars
 
@@ -41,7 +41,7 @@ Protein bars are excellent for those looking to boost their protein intake. They
 
 Also, if you don't want to overload your body with too much protein and still want some good quality real food ingredients then we recommend looking into [Honey Stinger Seed and Nut bars](https://honeystinger.sjv.io/0ZmVXL). The bars have 14 grams of protein and have that perfect combination of sweet and salty flavor making them a nice and effective post workout treat. [Check out our full review of nut and seed bars here](/review-honeystinger-seed-nut-energybar/).
 
-![Honey Stinger Seed and nut bar box ](https://runivore.com/wp-content/uploads/2023/06/Bars-Nut_Seed_CaddyFilm_PeanutSunflower_1024x1024.jpeg)
+![Honey Stinger Seed and nut bar box ](/images/2023/06/Bars-Nut_Seed_CaddyFilm_PeanutSunflower_1024x1024.webp)
 
 At the time of writing this round up - Honey Stinger had a [good deal going for a marathon training pack](https://honeystinger.sjv.io/0ZmVXL) of their products.
 
@@ -49,19 +49,19 @@ At the time of writing this round up - Honey Stinger had a [good deal going for 
 
 These energy bars cater to a variety of dietary needs. For example, [Clif](https://www.clifbar.com/clifbuilders) [Builders Gluten Free Bar](https://www.clifbar.com/clifbuilders) is an energy bar that is not only vegan but also falls into the protein bar category featuring 20 g of protein. 
 
-![Photo for Deep Dive Into Different Types of Energy Bars](https://runivore.com/wp-content/uploads/2023/06/clifbuilder.jpg)
+![Photo for Deep Dive Into Different Types of Energy Bars](/images/2023/06/clifbuilder.webp)
 
 ### Activity bars for endurance sports
 
 Activity bars for endurance sports are designed to provide long-lasting energy for endurance athletes. These bars often have a high carbohydrate content for sustained energy release. Texture wise, these bars should be easy to chew and digest. Packaging should also be easy to open during runs or [long rides](/best-energy-gels-for-long-rides/).  One such bar is the [Maurten Solid (full review)](/energy-bar-review-maurten-solid225/) favored by ultramarathon runners and long-distance cyclists for its mega load of carbs.
 
-![Photo for Deep Dive Into Different Types of Energy Bars](https://runivore.com/wp-content/uploads/2023/04/solidphoto-751x1024.png)
+![Photo for Deep Dive Into Different Types of Energy Bars](/images/2023/04/solidphoto-751x1024.webp)
 
 ### Meal replacement bars
 
 Meal replacement bars are created to offer a balanced nutrient profile, substituting a meal for those always on-the-go. These bars usually contain a protein, carbohydrates, fats, and in some cases essential vitamins and minerals. A popular choice in this category is the [Kind Bar](https://www.kindsnacks.com/bars/protein-bars/), praised for real ingredients that you can actually see and bite into. 
 
-![Kind bar](https://runivore.com/wp-content/uploads/2023/06/Screen-Shot-2023-06-07-at-4.01.36-PM.png)
+![Kind bar](/images/2023/06/Screen-Shot-2023-06-07-at-4.01.36-PM.webp)
 
 These categories should provide a good starting point in your search for the perfect energy bar. Remember, the best bar for you will depend on your individual nutritional needs, taste preferences, and lifestyle.
 

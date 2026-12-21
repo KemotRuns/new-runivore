@@ -7,7 +7,7 @@ primaryTopic: "interviews"
 contentType: "interview"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2017/03/15304512_10210323684382760_5497223656675276824_o.jpg","alt":"Runners & Workouts: Ruth Croft 4 x 10min Hills (for Fast Ultra Course)"}
+heroImage: {"src":"/images/2017/03/15304512_10210323684382760_5497223656675276824_o.webp","alt":"Runners & Workouts: Ruth Croft 4 x 10min Hills (for Fast Ultra Course)"}
 legacy: {"wpId":4526,"wpUrl":"https://runivore.com/runners-workouts-ruth-croft-4-x-10min-hills/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

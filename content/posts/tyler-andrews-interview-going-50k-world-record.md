@@ -7,7 +7,7 @@ primaryTopic: "interviews"
 contentType: "interview"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2018/04/Tyler.jpg","alt":"Tyler Andrews Interview - Going for 50k World Record"}
+heroImage: {"src":"/images/2018/04/Tyler.webp","alt":"Tyler Andrews Interview - Going for 50k World Record"}
 legacy: {"wpId":207606,"wpUrl":"https://runivore.com/tyler-andrews-interview-going-50k-world-record/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

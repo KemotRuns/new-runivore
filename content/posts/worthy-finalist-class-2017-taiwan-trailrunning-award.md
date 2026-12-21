@@ -7,7 +7,7 @@ primaryTopic: "races"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2018/01/TrailAward-Cover.jpg","alt":"Worthy Finalist Class of 2017 Taiwan Trailrunning Award"}
+heroImage: {"src":"/images/2018/01/TrailAward-Cover.webp","alt":"Worthy Finalist Class of 2017 Taiwan Trailrunning Award"}
 legacy: {"wpId":207337,"wpUrl":"https://runivore.com/worthy-finalist-class-2017-taiwan-trailrunning-award/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

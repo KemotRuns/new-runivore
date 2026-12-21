@@ -7,7 +7,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2021/05/gettingback.png","alt":"Getting Back at it is Easier Than You Think"}
+heroImage: {"src":"/images/2021/05/gettingback.webp","alt":"Getting Back at it is Easier Than You Think"}
 legacy: {"wpId":213658,"wpUrl":"https://runivore.com/getting-back-at-it-is-easier-than-you-think/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -16,7 +16,7 @@ After my goal marathon was canceled in January, I straight up slacked off. I had
 
 So it was a bit of a letdown, and I told myself that it was okay to take it easy, AKA, I got lazy.
 
-![](https://runivore.com/wp-content/uploads/2021/05/1618110540682-1-856x1024.jpg)
+![](/images/2021/05/1618110540682-1-856x1024.webp)
 
 There were real-world responsibilities as well, so running and exercising weren't at the top of my priorities.
 
@@ -33,4 +33,4 @@ It's okay. Cut yourself some slack. Obstacles are part of the process. The impor
 
 Moving your body is just one part of the health equation. The other part is eating well so you can move well. Here's a [complete guide to fueling your workouts, daily nutrition and race day.](/the-complete-guide-for-fueling-daily-nutrition-recovery-energy-gel-strategy/)
 
-![](https://runivore.com/wp-content/uploads/2021/05/gettingback.png)
+![](/images/2021/05/gettingback.webp)

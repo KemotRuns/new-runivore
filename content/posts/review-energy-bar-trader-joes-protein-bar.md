@@ -8,14 +8,14 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "bar"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/06/Trader-Joes-Protein-Bar-Well-Rounded-Less-Than-a-Dollar.jpg","alt":"Trader Joe's Protein Bar Review: Well-Rounded Nutrition Profile at Less Than a Dollar"}
+heroImage: {"src":"/images/2023/06/Trader-Joes-Protein-Bar-Well-Rounded-Less-Than-a-Dollar.webp","alt":"Trader Joe's Protein Bar Review: Well-Rounded Nutrition Profile at Less Than a Dollar"}
 legacy: {"wpId":219873,"wpUrl":"https://runivore.com/review-energy-bar-trader-joes-protein-bar/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
 
 _**Trader Joe's Protein Bar review summary: At 40 g, the bar provides 190 calories, 11 g of fat, 15 g of carbohydrates, 10 g of protein, and a generous amount of electrolytes such as sodium, calcium, and potassium. Its chocolate-peanut butter flavor is tasty, and the best part is that the bar costs less than a dollar!**_
 
-![Trader joes protein bar well rounded less than dollar](https://runivore.com/wp-content/uploads/2023/06/Trader-Joes-Protein-Bar-Well-Rounded-Less-Than-a-Dollar-1-1024x576.jpg)
+![Trader joes protein bar well rounded less than dollar](/images/2023/06/Trader-Joes-Protein-Bar-Well-Rounded-Less-Than-a-Dollar-1-1024x576.webp)
 
 Many sports nutrition products cost an arm and leg, making them impractical for daily training and snacking. I reserve some of [my favorite energy gels](/review-neversecond-energy-gel-c30/), energy bars, and [sports drinks strictly for race day](/review-maurten_drinkmix160/) because some of these products can cost up to USD 3-4 per item.
 
@@ -37,13 +37,13 @@ The brand achieved a passing grade and provided the bare minimum but won me over
 
 At 40 g, Trader Joe's Chewy Chocolate & Peanut Butter Protein Bar provides 190 calories, 11 g of fat, 15 g of carbohydrates, 10 g of protein, and a generous amount of electrolytes such as sodium, calcium, and potassium.
 
-![Trader Joe's Protein Bar nutrition facts](https://runivore.com/wp-content/uploads/2023/06/tradernutrition.png)
+![Trader Joe's Protein Bar nutrition facts](/images/2023/06/tradernutrition.webp)
 
 It's a well-rounded bar on paper, but 10 g of protein is considered on the low end of the protein bar category. [Here's an option that really packs in](/review-protein-bar-clif-builders/).
 
 The ingredient list is lengthy, with many processed items. To be fair, the brand didn't set out to [create a natural bar](https://honeystinger.com/products/marathon-training-pack?irgwc=1&irclickid=1bJ0LZ0IhxyPR7QUNZUeSUTuUkFx2BT5fWon3Q0&utm_source=impact&utm_medium=affiliate&utm_campaign=bb_affiliate&utm_content=Online%20Tracking%20Link&utm_term=Runivore).
 
-![Trader Joe's Protein Bar ingredients](https://runivore.com/wp-content/uploads/2023/06/traderingredient.png)
+![Trader Joe's Protein Bar ingredients](/images/2023/06/traderingredient.webp)
 
 Two more things worth pointing out regarding the primary ingredients – peanut butter and soy protein.
 
@@ -83,4 +83,4 @@ However, if eating healthy is not your top priority, the Trader Joe's bar can ce
 2.  Many non-whole food ingredients.
 3.  10 g is not a lot of protein for a protein bar.
 
-![Photo for Trader Joe's Protein Bar](https://runivore.com/wp-content/uploads/2023/06/traderjoebar2-768x1024.jpg)
+![Photo for Trader Joe's Protein Bar](/images/2023/06/traderjoebar2-768x1024.webp)

@@ -7,7 +7,7 @@ primaryTopic: "interviews"
 contentType: "interview"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2017/05/17634697_10155179235238866_6751968387418405251_n.jpg","alt":"Runners & Workouts: John Ellis – Pyramid Intervals (For Speed-Endurance)"}
+heroImage: {"src":"/images/2017/05/17634697_10155179235238866_6751968387418405251_n.webp","alt":"Runners & Workouts: John Ellis – Pyramid Intervals (For Speed-Endurance)"}
 legacy: {"wpId":27617,"wpUrl":"https://runivore.com/runners-and-their-workouts-john-ellis-pyramid-intervals/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

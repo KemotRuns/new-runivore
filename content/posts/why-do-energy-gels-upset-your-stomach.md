@@ -7,7 +7,7 @@ primaryTopic: "nutrition"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/09/upsetstomach.png","alt":"Why do Energy Gels Upset Your Stomach?"}
+heroImage: {"src":"/images/2022/09/upsetstomach.webp","alt":"Why do Energy Gels Upset Your Stomach?"}
 legacy: {"wpId":214781,"wpUrl":"https://runivore.com/why-do-energy-gels-upset-your-stomach/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

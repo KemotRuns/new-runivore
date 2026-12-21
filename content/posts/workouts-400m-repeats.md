@@ -8,7 +8,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/05/Build-Speed-with-400m-200m-100m-Repeats.jpg","alt":"Runivore Workouts: 5x400m, 5x200m, 5x100m Repeats"}
+heroImage: {"src":"/images/2023/05/Build-Speed-with-400m-200m-100m-Repeats.webp","alt":"Runivore Workouts: 5x400m, 5x200m, 5x100m Repeats"}
 legacy: {"wpId":219314,"wpUrl":"https://runivore.com/workouts-400m-repeats/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -44,7 +44,7 @@ Although the workout is a repetition session, feel free to just stride. If this 
 
 #### How to find your workout pace?
 
-![](https://runivore.com/wp-content/uploads/2023/05/vdot.png)
+![](/images/2023/05/vdot.webp)
 
 We use [Jack Daniel's VDOT Calculator](https://vdoto2.com/calculator/). When typing in your reference result, use a time based on your current fitness level, not a time from your peak.
 

@@ -7,7 +7,7 @@ primaryTopic: "races"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2025/07/complete-guide-to-formosa-trail104.jpg","alt":"Complete Guide to Running Formosa Trail 104"}
+heroImage: {"src":"/images/2025/07/complete-guide-to-formosa-trail104.webp","alt":"Complete Guide to Running Formosa Trail 104"}
 legacy: {"wpId":222473,"wpUrl":"https://runivore.com/formosa-trail-104-guide/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -50,7 +50,7 @@ You can check the official distances and cut off times at [https://formosatrail.
 -   **Elevation Gain:** 1 413 m
 -   **Highest Peak:** 1 669 m (Old Wujieyue / 舊武界越)
 
-[!](https://runivore.com/wp-content/uploads/2025/07/formosa-trail104-section1.jpg)
+[!](/images/2025/07/formosa-trail104-section1.webp)
 
 It starts as a nice 4 km nighttime jog through the city of Puli as you make your way toward nature. Once you hit the trees, you’ll immediately encounter the first big climb. Enjoy those first 4 km of flatness—you won’t see much of it for a while. The climb lasts and lasts—about 5 km of distance and 1000 m of elevation gain—before anything feels even remotely flat. You’ll summit Old Wujieyue (舊武界越) at 1,669 m, then hit “Point X” on the official Formosa Trail map. My suggestion: find a smooth climbing groove and don’t push too hard—it’s going to be a long day (and night). I definitely relied on my poles here to keep moving; there are a few slippery spots, and poles help with stability and spreading some work into your upper body.
 
@@ -64,7 +64,7 @@ After Point X, take a left and head toward CPA. From X to CPA, it’s a bit of u
 -   **Elevation Gain:** 450 m
 -   **Highest Point:** 1 544 m
 
-[!](https://runivore.com/wp-content/uploads/2025/07/formosaTrail-section2.jpg)
+[!](/images/2025/07/formosaTrail-section2.webp)
 
 Refill your bottles and brace yourself for a runnable out-and-back section. As I started this stretch, I saw the eventual winner finishing—he was about 9 km ahead of me by then. I gave up any hope of podiuming and settled into this 9.5 km of rolling forest roads. There’s a great view at the turnaround—take a quick glance and head back. It took me about 1 hr 40 min for the round trip. Make sure to refill fully before heading out again, because more technical trails await.
 
@@ -76,7 +76,7 @@ When you return to CPA 2, you’ll see 40 km runners—most will be happy and sm
 -   **Elevation Gain:** 1 430 m
 -   **Highest Point:** 1 640 m
 
-[!](https://runivore.com/wp-content/uploads/2025/07/formosaTrailsection3.jpg)
+[!](/images/2025/07/formosaTrailsection3.webp)
 
 After refueling, get ready for trail variety—Petr (the organizer) calls some upcoming sections “Wild.” Make sure you top off your water, as temperatures might start warming up. Although this section is under 12 km, it took me 2 hr 45 min to complete—the technical terrain makes it challenging. You’ll run along a ridge with nice views to your right, but do not stray from the marked course: the drop on your right is quite dramatic. The section finishes when you hit a farm road with more stunning scenery (there is no lack of nice views in this race). My average pace here was about 15 min/km—mainly due to the highly technical second half.
 
@@ -92,7 +92,7 @@ It was in this section of the race where I latched onto Coach JP, an experienced
 -   **Elevation Gain:** 550 m
 -   **Highest Point:** 1 605 m
 
-[!](https://runivore.com/wp-content/uploads/2025/07/FormosaTrail-section4.jpg)
+[!](/images/2025/07/FormosaTrail-section4.webp)
 
 Refill, eat, and say goodbye to your 40 km runner friends—this is where the field thins out. You have fewer friends now, but the friendships you have grow closer. The next 11 km are mostly on country roads, featuring beautiful views. It was the fastest section for me, with an average pace of about 11 min/km. I was already fantasizing about my drop bag goodies at CPC and a fresh pair of socks.
 
@@ -104,7 +104,7 @@ Refill, eat, and say goodbye to your 40 km runner friends—this is where the fi
 -   **Elevation Gain:** 1 610 m
 -   **Highest Point:** 2 017 m
 
-[!](https://runivore.com/wp-content/uploads/2025/07/FormosaTrailSection5.jpg)
+[!](/images/2025/07/FormosaTrailSection5.webp)
 
 You’ll remember this 27 km for the rest of your life. You start at CPC 1 (45 km mark) and don’t return until 72 km—a 6.5-hour stretch for me. There’s a small Support Point D that officially offers 1 liter of water per runner (unofficially, some cheerleaders bring extra beverages and snacks).
 
@@ -130,7 +130,7 @@ If you make it to the top, you’ll find a much more civilized way down—a runn
 -   **Elevation Gain:** 830 m
 -   **Highest Point:** 1 500 m
 
-[!](https://runivore.com/wp-content/uploads/2025/07/FormosaTrailsection6.jpg)
+[!](/images/2025/07/FormosaTrailsection6.webp)
 
 The hardest part here is leaving CPC. There’s a cozy fire and warm noodles, but my partner in crime was vigilant about the time. After what felt like five minutes, he reminded me we’d already rested for 20 minutes. So we took off. The next section is all dark, on not-so-technical trails that eventually open onto a wide road. We ran into the town of Wujie, where locals were partying outdoors, cheering for runners and offering local foods and drinks (be careful if you indulge). Wujie also has a couple of small shops still open where you can get a cold caffeinated beverage.
 
@@ -144,7 +144,7 @@ This 18 km section took me over 4 hours: fast kilometers around 8 min on the run
 -   **Elevation Gain:** 360 m
 -   **Highest Point:** 1 580 m
 
-[!](https://runivore.com/wp-content/uploads/2025/07/formosaTrailSection7.jpg)
+[!](/images/2025/07/formosaTrailSection7.webp)
 
 After running 90 km, you hit CPB 2. The key is to soak up energy from the volunteers, who will pump you up—then hit the road. Baby, you’re coming home. At this point, I could only take in liquid calories; I had one small bite of apple, some Coke, refilled my bottles with more calories, and hit the trail.
 
@@ -158,20 +158,20 @@ Over the many years I’ve volunteered to greet finishers, I’ve seen many face
 
 Below are some pics from our adventure together - picture credit to JP.
 
-[!](https://runivore.com/wp-content/uploads/2025/07/ft-gallery6.jpg)
+[!](/images/2025/07/ft-gallery6.webp)
 
-[!](https://runivore.com/wp-content/uploads/2025/07/FT-gallery.jpg)
+[!](/images/2025/07/FT-gallery.webp)
 
-[!](https://runivore.com/wp-content/uploads/2025/07/FT-gallery2.jpg)
+[!](/images/2025/07/FT-gallery2.webp)
 
-[!](https://runivore.com/wp-content/uploads/2025/07/ft-gallery4.jpg)
+[!](/images/2025/07/ft-gallery4.webp)
 
-[!](https://runivore.com/wp-content/uploads/2025/07/FT-gallery3.jpg)
+[!](/images/2025/07/FT-gallery3.webp)
 
-[!](https://runivore.com/wp-content/uploads/2025/07/ft-gallery9.jpg)
+[!](/images/2025/07/ft-gallery9.webp)
 
-[!](https://runivore.com/wp-content/uploads/2025/07/ft-gallery10.jpg)
+[!](/images/2025/07/ft-gallery10.webp)
 
-[!](https://runivore.com/wp-content/uploads/2025/07/ft-gallery11.jpg)
+[!](/images/2025/07/ft-gallery11.webp)
 
-[!](https://runivore.com/wp-content/uploads/2025/07/ft-gallery12.jpg)
+[!](/images/2025/07/ft-gallery12.webp)

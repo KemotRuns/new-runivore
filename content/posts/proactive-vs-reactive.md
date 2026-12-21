@@ -7,7 +7,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/10/proactive.png","alt":"Running Inspiration: Proactive vs. Reactive  "}
+heroImage: {"src":"/images/2022/10/proactive.webp","alt":"Running Inspiration: Proactive vs. Reactive  "}
 legacy: {"wpId":214968,"wpUrl":"https://runivore.com/proactive-vs-reactive/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

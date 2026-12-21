@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "gel"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/10/worthit.png","alt":"Energy Gels, Are They Worth it?"}
+heroImage: {"src":"/images/2022/10/worthit.webp","alt":"Energy Gels, Are They Worth it?"}
 legacy: {"wpId":215112,"wpUrl":"https://runivore.com/energy-gels-are-they-worth-it/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

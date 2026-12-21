@@ -7,7 +7,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "other"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/10/podcast.png","alt":"Running Inspiration: The Best Podcasts on Running (with Episode Recommendation)"}
+heroImage: {"src":"/images/2022/10/podcast.webp","alt":"Running Inspiration: The Best Podcasts on Running (with Episode Recommendation)"}
 legacy: {"wpId":214944,"wpUrl":"https://runivore.com/the-best-podcasts-on-running/","redirectsFrom":["/the-best-playlists-on-running/","/the-best-running-podcasts/"]}
 seo: {"title":null,"noindex":false}
 ---

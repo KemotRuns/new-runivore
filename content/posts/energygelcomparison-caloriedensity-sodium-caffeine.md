@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "gel"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/11/Whats-Inside-Energy-Gels-15.jpg","alt":"Sortable Energy Gel Database by calories sodium caffeine"}
+heroImage: {"src":"/images/2022/11/Whats-Inside-Energy-Gels-15.webp","alt":"Sortable Energy Gel Database by calories sodium caffeine"}
 legacy: {"wpId":215286,"wpUrl":"https://runivore.com/energygelcomparison-caloriedensity-sodium-caffeine/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

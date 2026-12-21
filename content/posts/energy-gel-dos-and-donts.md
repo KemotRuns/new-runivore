@@ -7,7 +7,7 @@ primaryTopic: "nutrition"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/08/dosdonts.png","alt":"Energy Gel Dos and Don'ts"}
+heroImage: {"src":"/images/2022/08/dosdonts.webp","alt":"Energy Gel Dos and Don'ts"}
 legacy: {"wpId":214679,"wpUrl":"https://runivore.com/energy-gel-dos-and-donts/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -36,7 +36,7 @@ Here's a good starting point. [Consume 1g of carbohydrate per kg of body weight 
 
 Don't forget to test things out during training. If you find out your body doesn't need as much, you can carry less weight. If you need more than that, bonking awaits, or worse, your blood sugar plummets. Both ain't fun.
 
-![Tired Runner](https://runivore.com/wp-content/uploads/2023/02/Screen-Shot-2023-02-03-at-7.07.02-PM.png)
+![Tired Runner](/images/2023/02/Screen-Shot-2023-02-03-at-7.07.02-PM.webp)
 
 ##### DO your research on [ingredients](/energy-gel-ingredients/) and nutritional content and DON'T blindly accept marketing hype.
 
@@ -46,7 +46,7 @@ Find out how many calories, carbohydrates, and [electrolytes](/sodium-role-in-en
 
 Study what [the pros use](/top-ultra-runners-and-their-favorite-energy-gels/) and [what other's are saying](/the-very-best-energy-gels-of-2022-based-on-sales-and-reviews/), but ultimately it's about you. Research and practice to ensure you have picked the best sports fuel for you.
 
-![Photo for Energy Gel Dos and Don'ts](https://runivore.com/wp-content/uploads/2022/07/207-766-200x300.jpg)
+![Photo for Energy Gel Dos and Don'ts](/images/2022/07/207-766-200x300.webp)
 
 **DO hydrate but DON't over drink**
 
@@ -68,7 +68,7 @@ Getting the best performance out of yourself is more than the energy gels, [spo
 
 Race-day fueling begins way **WAY** before you toe the line and starts with what you eat daily to fuel and recover from workouts. [Here is a complete guide to fueling, from lifestyle to recovery to race day.](/the-complete-guide-for-fueling-daily-nutrition-recovery-energy-gel-strategy/)
 
-![Healthy diet](https://runivore.com/wp-content/uploads/2023/02/healthy-diet-1024x664.jpg)
+![Healthy diet](/images/2023/02/healthy-diet-1024x664.webp)
 
 ##### DO practice opening an energy gel on the move and DON'T pick something that doesn't fit your pocket or pouch
 

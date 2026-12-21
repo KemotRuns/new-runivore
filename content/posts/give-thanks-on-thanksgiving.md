@@ -7,7 +7,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/11/givethanks.png","alt":"Running Inspiration: Give Thanks on Thanksgiving"}
+heroImage: {"src":"/images/2022/11/givethanks.webp","alt":"Running Inspiration: Give Thanks on Thanksgiving"}
 legacy: {"wpId":215236,"wpUrl":"https://runivore.com/give-thanks-on-thanksgiving/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -28,7 +28,7 @@ I'm grateful that I'm an early riser. I can typically get quality sleep and wake
 
 I then make coffee and start getting ready for my [morning runs](/that-saturday-morning-run/). With a host of government buildings nearby, my street is part of the "reception area" of the city and nation. It's clean, pretty, and green. Look how great this tree is? I love looking at the trunk and roots. Too bad they trimmed it a couple of weeks ago. It was even bigger and lusher before.
 
-![](https://runivore.com/wp-content/uploads/2022/11/tree.jpg) ![](https://runivore.com/wp-content/uploads/2022/11/street.jpg)
+![](/images/2022/11/tree.webp) ![](/images/2022/11/street.webp)
 
 Additionally, when hit by natural disasters that caused utility outages in the past, my neighborhood was always the first to get back electricity, network, and water. I'm grateful to live in a nice area.
 
@@ -36,13 +36,13 @@ Additionally, when hit by natural disasters that caused utility outages in the p
 
 The first thing I do on the way to work is take out the garbage. For readers unfamiliar with Taiwan, garbage service is only available in some apartment buildings. Back when I lived in an older area, I had to run downstairs with multiple garbage bags when the garbage truck rolled by our street. It definitely wasn't the most convenient. It's sure nice to have dumpsters and recycling bins all laid out.
 
-![](https://runivore.com/wp-content/uploads/2022/11/garbage.jpg)
+![](/images/2022/11/garbage.webp)
 
 ##### 4.
 
 I'm also grateful for a world-class subway system. It's well organized, the passengers are polite, and the fact that my station is never crowded is a huge plus. I've experienced shoulder-pressed-tight-against-shoulder/penis-pressed-tight-against-ass in subways of other cities. Taipei definitely has one of the best.
 
-##### ![](https://runivore.com/wp-content/uploads/2022/11/subway.jpg)
+##### ![](/images/2022/11/subway.webp)
 
 ##### 5.
 
@@ -52,7 +52,7 @@ I'm also grateful for a world-class subway system. It's well organized, the pass
 
 I'm a clean freak when it comes to toilets and restrooms. I have worked for quite a few companies and various industries, and I would have to give props to the building's cleaning staff for the clean facilities. I'm very appreciative since a man needs a good throne to handle his bithzniz.
 
-![](https://runivore.com/wp-content/uploads/2022/11/bathroom-168x300.jpg)
+![](/images/2022/11/bathroom-168x300.webp)
 
 ##### 7.
 

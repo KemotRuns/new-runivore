@@ -7,7 +7,7 @@ primaryTopic: "races"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2017/12/trailrunning-award-share-image.jpg","alt":"2017 Taiwan Trail Running Awards: Celebrate Great Moments of Taiwan Trail Running"}
+heroImage: {"src":"/images/2017/12/trailrunning-award-share-image.webp","alt":"2017 Taiwan Trail Running Awards: Celebrate Great Moments of Taiwan Trail Running"}
 legacy: {"wpId":207119,"wpUrl":"https://runivore.com/2017-taiwan-trail-running-awards-celebrate-great-moments-taiwan-trail-running/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -23,7 +23,7 @@ We also need your input. We want to ensure that no deserving runner gets left ou
 
 There is also a Best Race Category for Ultra distance and Short/Mid distance, and these will be selected purely by the highest number of votes.
 
-[![vote here](https://runivore.com/wp-content/uploads/2017/12/trailrunning-vote-eng.gif)](#vote)
+[![vote here](/images/2017/12/trailrunning-vote-eng.gif)](#vote)
 
 Here are the categories and what the judges will be looking for:
 

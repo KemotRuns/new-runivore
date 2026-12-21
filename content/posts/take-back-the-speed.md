@@ -7,7 +7,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2016/08/Screen-Shot-2016-08-02-at-12.35.09-PM.png","alt":"Runivore You Speed"}
+heroImage: {"src":"/images/2016/08/Screen-Shot-2016-08-02-at-12.35.09-PM.webp","alt":"Runivore You Speed"}
 legacy: {"wpId":3363,"wpUrl":"https://runivore.com/take-back-the-speed/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

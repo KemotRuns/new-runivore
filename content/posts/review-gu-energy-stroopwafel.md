@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "bar"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/04/Product-Review.jpg","alt":"GU Energy Stroopwafel Review: Best Suited as Pre-Workout Snack"}
+heroImage: {"src":"/images/2023/04/Product-Review.webp","alt":"GU Energy Stroopwafel Review: Best Suited as Pre-Workout Snack"}
 legacy: {"wpId":218728,"wpUrl":"https://runivore.com/review-gu-energy-stroopwafel/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -54,11 +54,11 @@ Conventional energy bars made with oats, nuts, and seeds contain dietary fiber, 
 
 The product website explicitly says, "GU Energy Stroopwafel is a dutch-style treat that acts like an energy gel but tastes like breakfast." 
 
- ![Photo for GU Energy Stroopwafel](https://runivore.com/wp-content/uploads/2023/04/stroopwafel.png)
+ ![Photo for GU Energy Stroopwafel](/images/2023/04/stroopwafel.webp)
 
 ## Taste and consistency of GU Energy Stroopwafel
 
-![Photo for GU Energy Stroopwafel](https://runivore.com/wp-content/uploads/2023/04/GUstroop-300x300.png)
+![Photo for GU Energy Stroopwafel](/images/2023/04/GUstroop-300x300.webp)
 
 It looks like a stroopwafel and is called a stroopwafel, so it's no surprise that it tastes and chews like a stroopwafel.
 
@@ -74,7 +74,7 @@ GU Energy Stroopwafel has seven flavors, including exotic options like Gingerade
 
 The package of GU Energy Stroopwafel is 9.5 cm x 11 cm, almost like a square. It's pretty thin, so it doesn't take up much space in your running belt or hydration vest. The material of the wrapper is easy to tear open.
 
-![Photo for GU Energy Stroopwafel](https://runivore.com/wp-content/uploads/2023/04/GUstroopfront-225x300.jpg) ![Photo for GU Energy Stroopwafel](https://runivore.com/wp-content/uploads/2023/04/GUstroopside-225x300.jpg)
+![Photo for GU Energy Stroopwafel](/images/2023/04/GUstroopfront-225x300.webp) ![Photo for GU Energy Stroopwafel](/images/2023/04/GUstroopside-225x300.webp)
 
 I want to commend [GU's wrapper recycling program](https://guenergy.com/pages/terracycle). Save the packaging of sports nutrition products of any brand and bring them to participating retailers or race events to be collected for recycling (unfortunately, I could not find a list of retailers and races on the website). You can also mail the wrappers directly to [TerraCycle with a FREE UPS shipping label](https://www.terracycle.com/en-US/).
 

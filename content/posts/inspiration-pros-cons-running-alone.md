@@ -8,7 +8,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/04/Pros-and-Cons-of-Training-Alone-or-with-a-Group.jpg","alt":"Pros and cons of running alone or with a group."}
+heroImage: {"src":"/images/2023/04/Pros-and-Cons-of-Training-Alone-or-with-a-Group.webp","alt":"Pros and cons of running alone or with a group."}
 legacy: {"wpId":218391,"wpUrl":"https://runivore.com/inspiration-pros-cons-running-alone/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

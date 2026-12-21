@@ -7,7 +7,7 @@ primaryTopic: "races"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/12/January-14-2023.jpg","alt":"Taipei Backyard Ultra, Just One More Loop, January 14 2023"}
+heroImage: {"src":"/images/2022/12/January-14-2023.webp","alt":"Taipei Backyard Ultra, Just One More Loop, January 14 2023"}
 legacy: {"wpId":216531,"wpUrl":"https://runivore.com/taipei-backyard-ultra-pre-event-info/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

@@ -7,7 +7,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "bar"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/07/gelsvsbars.png","alt":"Energy Gels vs. Energy Bars, When to Eat What?"}
+heroImage: {"src":"/images/2022/07/gelsvsbars.webp","alt":"Energy Gels vs. Energy Bars, When to Eat What?"}
 legacy: {"wpId":214418,"wpUrl":"https://runivore.com/energy-gels-vs-energy-bars/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -34,7 +34,7 @@ It's in your stomach where the differences take place. The typical energy [bar c
 
 This article goes deeper into the two processes. [Have a read.](https://www.220triathlon.com/training/nutrition-training/energy-gels-versus-energy-bars/)
 
-![Photo for Energy Gels vs. Energy Bars](https://runivore.com/wp-content/uploads/2021/04/90167297_525018548433834_606240517935595520_n-225x300.jpg)
+![Photo for Energy Gels vs. Energy Bars](/images/2021/04/90167297_525018548433834_606240517935595520_n-225x300.webp)
 
 #### My top 3 pros and cons of energy gels
 

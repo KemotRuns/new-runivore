@@ -7,7 +7,7 @@ primaryTopic: "nutrition"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2016/07/Screen-Shot-2016-07-19-at-2.50.16-PM.png","alt":"July Cycling"}
+heroImage: {"src":"/images/2016/07/Screen-Shot-2016-07-19-at-2.50.16-PM.webp","alt":"July Cycling"}
 legacy: {"wpId":3302,"wpUrl":"https://runivore.com/an-indoor-adventure-how-to-keep-cycling-during-the-summer-heat/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -16,7 +16,7 @@ _This article is a contribution from our cycling and triathlon adviser July._
 
 Besides the usual triathlon menu of swimming, cycling and running, my daily routine is actually very diverse. Today, let me talk about my one and all-time favorite (especially during the extreme heat summer days): spinning.
 
-[![spinning](https://runivore.com/wp-content/uploads/2016/07/spinning.jpg)](https://runivore.com/wp-content/uploads/2016/07/spinning.jpg)
+[![spinning](/images/2016/07/spinning.webp)](/images/2016/07/spinning.webp)
 
 I started riding the bicycle when I was 1.5/2 years old with a red little tricycle, not later afterwards I got my first real bike: a pink one.
 
@@ -38,6 +38,6 @@ The mini bites were in my back pocket of my bicycle shirt during the training, s
 
 Another thing I discovered and prepared was the fruit flavored Yakult with CHIA. I have a sensitive stomach and it sometimes acts out when working out intensely, but the Yakult is easy to digest and powers me through the workout. I especially like the strawberry flavor, and just like the Chia cordial, I prepared it the night before.
 
-_[![July](https://runivore.com/wp-content/uploads/2016/07/Screen-Shot-2016-07-19-at-2.55.03-PM-150x150.png)](https://runivore.com/wp-content/uploads/2016/07/Screen-Shot-2016-07-19-at-2.55.03-PM.png)_
+_[![July](/images/2016/07/Screen-Shot-2016-07-19-at-2.55.03-PM-150x150.webp)](/images/2016/07/Screen-Shot-2016-07-19-at-2.55.03-PM.webp)_
 
 _July is a lifetime cycling competitor and long distance triathlete. She is also a big fan of whole food nutrition for races. Stay tuned for more training and fueling [advice](/inspiration-time-wealth/)._

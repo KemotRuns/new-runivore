@@ -7,7 +7,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/09/newattitude.png","alt":"New Running Attitude - Enjoy Time"}
+heroImage: {"src":"/images/2022/09/newattitude.webp","alt":"New Running Attitude - Enjoy Time"}
 legacy: {"wpId":214707,"wpUrl":"https://runivore.com/new-running-attitude/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

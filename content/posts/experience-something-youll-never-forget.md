@@ -7,7 +7,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/09/makememories.png","alt":"Running Inspiration: Experience Something You'll Never Forget"}
+heroImage: {"src":"/images/2022/09/makememories.webp","alt":"Running Inspiration: Experience Something You'll Never Forget"}
 legacy: {"wpId":214845,"wpUrl":"https://runivore.com/experience-something-youll-never-forget/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

@@ -7,7 +7,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2020/10/satrun.png","alt":"That “Saturday Morning” Run"}
+heroImage: {"src":"/images/2020/10/satrun.webp","alt":"That “Saturday Morning” Run"}
 legacy: {"wpId":212981,"wpUrl":"https://runivore.com/that-saturday-morning-run/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -26,7 +26,7 @@ You recall a conversation before taking off from work Friday afternoon:
 
 **You:** _The average person doesn't [run on weekend mornings](/tips-to-run-in-the-morning/)._
 
-![](https://runivore.com/wp-content/uploads/2020/10/IMG_20200510_170351_309-1024x768.jpg)
+![](/images/2020/10/IMG_20200510_170351_309-1024x768.webp)
 
 **Don't forget to properly fuel your weekend adventures. Here are some useful articles to help you find the right energy gels for you.  
 **
@@ -39,4 +39,4 @@ You recall a conversation before taking off from work Friday afternoon:
 
 [To Eat or Not to Eat Before Workouts? Energy Gels as Daily Fuel](/to-eat-or-not-to-eat-before-a-workout/)
 
-![](https://runivore.com/wp-content/uploads/2020/10/satrun.png)
+![](/images/2020/10/satrun.webp)

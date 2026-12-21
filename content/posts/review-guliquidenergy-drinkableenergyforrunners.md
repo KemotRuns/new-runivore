@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "drink"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/10/Whats-Inside-Energy-Gels-4.jpg","alt":"GU liquid energy review"}
+heroImage: {"src":"/images/2022/10/Whats-Inside-Energy-Gels-4.webp","alt":"GU liquid energy review"}
 legacy: {"wpId":214994,"wpUrl":"https://runivore.com/review-guliquidenergy-drinkableenergyforrunners/","redirectsFrom":["/review-gu-liquidenergy-drinkableenergyforrunners/"]}
 seo: {"title":"GU Liquid Energy Review - Isotonic Version of GU Gels","noindex":false}
 ---
@@ -68,7 +68,7 @@ The team at GU claims that their new GU Liquid Energy Gel delivers the same port
 
 The difference in size of the liquid energy from the original GU is obvious. It is almost twice the weight at 60 grams vs 32 grams for original variants, but just a little big taller (seen with tip already ripped off in image below), and maybe 1.5 times wider. The package is still very reasonable to carry in your running shorts or belt. I was able to carry three of them without a problem in my shorts back pocket.
 
-#### [![GU original vs GU Liquid Energy ](https://runivore.com/wp-content/uploads/2022/10/gu-size-comparison-300x285.jpg)](https://runivore.com/wp-content/uploads/2022/10/gu-size-comparison-scaled.jpg)
+#### [![GU original vs GU Liquid Energy ](/images/2022/10/gu-size-comparison-300x285.webp)](/images/2022/10/gu-size-comparison-scaled.webp)
 
 As far as nutrition comparison, they are very similar to the original GU gels.
 
@@ -79,9 +79,9 @@ As far as nutrition comparison, they are very similar to the original GU gels.
 
 Here's the back label of two of the flavors I tried, the coffee and the strawberry banana:
 
-[![GU Liquid Energy coffee flavor ](https://runivore.com/wp-content/uploads/2022/10/Coffee-224x300.jpg)](https://runivore.com/wp-content/uploads/2022/10/Coffee.jpg) Coffee Flavor
+[![GU Liquid Energy coffee flavor ](/images/2022/10/Coffee-224x300.webp)](/images/2022/10/Coffee.webp) Coffee Flavor
 
-[![Strawberry Banana Liquid Energy](https://runivore.com/wp-content/uploads/2022/10/strawberry-banana-226x300.jpg)](https://runivore.com/wp-content/uploads/2022/10/strawberry-banana-scaled.jpg) Strawberry Banana
+[![Strawberry Banana Liquid Energy](/images/2022/10/strawberry-banana-226x300.webp)](/images/2022/10/strawberry-banana-scaled.webp) Strawberry Banana
 
 #### Taste and consistency
 
@@ -97,7 +97,7 @@ I did see in the [GU reviews](https://guenergy.com/products/liquid-energy-gel?va
 
 Here's the trio of gels I tried:
 
-[![GU liquid energy gels](https://runivore.com/wp-content/uploads/2022/10/Trio-GU-Liquid-Energy-300x269.jpg)](https://runivore.com/wp-content/uploads/2022/10/Trio-GU-Liquid-Energy-scaled.jpg)
+[![GU liquid energy gels](/images/2022/10/Trio-GU-Liquid-Energy-300x269.webp)](/images/2022/10/Trio-GU-Liquid-Energy-scaled.webp)
 
 #### Performance – 25 km with marathon pace section
 

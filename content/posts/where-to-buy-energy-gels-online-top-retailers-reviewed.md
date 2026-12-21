@@ -7,7 +7,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "gel"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/05/32GI-Sports-Chews-Review-by-Runivore-1.jpg","alt":"graphic with tagline about best places to buy energy gels online along with a shopping cart with energy gels inside"}
+heroImage: {"src":"/images/2023/05/32GI-Sports-Chews-Review-by-Runivore-1.webp","alt":"graphic with tagline about best places to buy energy gels online along with a shopping cart with energy gels inside"}
 legacy: {"wpId":219089,"wpUrl":"https://runivore.com/where-to-buy-energy-gels-online-top-retailers-reviewed/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -46,13 +46,13 @@ The brands we spotted at thefeed.com with some reference prices: GU every flavor
 
 Really helpful filter at thefeed.com to help you navigate their products: 
 
-![the feed website](https://runivore.com/wp-content/uploads/2023/06/the-feed-scaled.jpg)
+![the feed website](/images/2023/06/the-feed-scaled.webp)
 
 Runningwarehouse.com had a similar, but a little bit smaller selection with slightly lower prices for the most popular gels. The GU was $31.95 for 24 pack vs. $37.99 at thefeed.com. Similar differences were seen across other top energy gel brands. One thing to note is that thefeed.com did offer a membership/subscription program which brought the prices to a similar level. 
 
 They also had a helpful filter to help you get to the products you need: 
 
-![the feed website](https://runivore.com/wp-content/uploads/2023/05/Screen-Shot-2023-05-12-at-1.46.28-PM.png)
+![the feed website](/images/2023/05/Screen-Shot-2023-05-12-at-1.46.28-PM.webp)
 
 Here's a breakdown of our two winners side by side with some key stats:
 

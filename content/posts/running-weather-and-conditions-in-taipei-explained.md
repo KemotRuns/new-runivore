@@ -7,7 +7,7 @@ primaryTopic: "races"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2021/02/Beat-Sunset.jpg","alt":"Running Weather and Conditions in Taipei Explained"}
+heroImage: {"src":"/images/2021/02/Beat-Sunset.webp","alt":"Running Weather and Conditions in Taipei Explained"}
 legacy: {"wpId":222582,"wpUrl":"https://runivore.com/running-weather-and-conditions-in-taipei-explained/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

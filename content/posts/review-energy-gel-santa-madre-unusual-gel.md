@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "gel"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/08/Santa-Madre-Unusual-Gel-60-g-Carbs-Per-Gel.jpg","alt":"Santa Madre Unusual Gel Review: \"Unusually\" Large Quantity of Carbs at 60 g Per Gel"}
+heroImage: {"src":"/images/2023/08/Santa-Madre-Unusual-Gel-60-g-Carbs-Per-Gel.webp","alt":"Santa Madre Unusual Gel Review: \"Unusually\" Large Quantity of Carbs at 60 g Per Gel"}
 legacy: {"wpId":220941,"wpUrl":"https://runivore.com/review-energy-gel-santa-madre-unusual-gel/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -33,7 +33,7 @@ Regardless, below are a few of the selling points and what I managed to decipher
 2.  Contains 60 g of carbohydrates at a **1:0.8 glucose-to-fructose ratio**.
 3.  The gel has something called "**Refresh Technology**," which assists in body thermoregulation and provides your "palate with a refreshing sensation." Once again, zero clarification. More on this in the sections below.
 
-![Photo for Santa Madre Unusual Gel](https://runivore.com/wp-content/uploads/2023/08/SANTA-263x300.png)
+![Photo for Santa Madre Unusual Gel](/images/2023/08/SANTA-263x300.webp)
 
 ## What are the taste and consistency of Santa Madre Unusual Gel?
 
@@ -47,7 +47,7 @@ It's a 100 g energy gel, which is very big but understandable. Santa Madre had t
 
 At a whoppin' 100 g or 70 ml, Santa Madre Unusual Gel provides 241 calories and 60 g of carbohydrates, of which 16 g are from sugar. It also delivers electrolytes in 100 mg of sodium, 23.2 mg of magnesium, and what I deduced as 1000 mg of potassium (50% of NRV of 2000 mg).
 
-![Photo for Santa Madre Unusual Gel](https://runivore.com/wp-content/uploads/2023/08/santanutri1.png) ![Photo for Santa Madre Unusual Gel](https://runivore.com/wp-content/uploads/2023/08/santanutri2.png)
+![Photo for Santa Madre Unusual Gel](/images/2023/08/santanutri1.webp) ![Photo for Santa Madre Unusual Gel](/images/2023/08/santanutri2.webp)
 
 ###### Source: company product website.
 
@@ -61,13 +61,13 @@ Water, maltodextrin, isomaltulose, dextrose, fructose, sodium chloride, magnesiu
 
 It's a big gel, which it had to be considering the water and carbohydrate content. At 17.5 cm x 5 cm, the sachet is not fitting in normal-size shorts pockets and most front compartments of hydration vests. If you want to bring this product on runs and rides, make sure you have appropriate [fuel-carrying gears](/best-way-to-carry-energygels/) (running belts or back pockets of bike jerseys).
 
-![Photo for Santa Madre Unusual Gel](https://runivore.com/wp-content/uploads/2023/08/santasis-scaled.jpg)
+![Photo for Santa Madre Unusual Gel](/images/2023/08/santasis-scaled.webp)
 
 ###### (Santa Madre Unusual Gel dwarfs SiS Go, another big gel. )
 
 I'm a fan of sachets with a "connected" tear design, which prevents tiny pieces of litter. It's especially convenient when you're biking and have to open the sachet with just one hand and your teeth.
 
-![Photo for Santa Madre Unusual Gel](https://runivore.com/wp-content/uploads/2023/08/santatear-scaled.jpg)
+![Photo for Santa Madre Unusual Gel](/images/2023/08/santatear-scaled.webp)
 
 Ignoring the inconveniences of such a big pack, the overall consumption experience, from ripping it open to eating the gel, was positive.
 

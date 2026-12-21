@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "drink"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/08/sportsdrink.png","alt":"Energy Gels vs. Sports Drinks, Same Freakin' Thing?"}
+heroImage: {"src":"/images/2022/08/sportsdrink.webp","alt":"Energy Gels vs. Sports Drinks, Same Freakin' Thing?"}
 legacy: {"wpId":214479,"wpUrl":"https://runivore.com/energy-gels-vs-sports-drinks/","redirectsFrom":["/env/energy-gels-vs-sports-drinks/"]}
 seo: {"title":null,"noindex":false}
 ---
@@ -31,7 +31,7 @@ As soon as the gel enters your mouth, the enzyme salivary amylase immediately be
 
 Insulin is triggered and activates cells to use the glucose or store it for later. The whole process is fast. Mouth-to-muscle time usually takes 5-15 minutes, depending on the athlete.
 
-[![gu-trial-pack-all-24-flavours-gu-energy-gel-trial-packs-3-pack-options-xmiles-34252443844770\_850x850](https://runivore.com/wp-content/uploads/2023/01/gu-trial-pack-all-24-flavours-gu-energy-gel-trial-packs-3-pack-options-xmiles-34252443844770_850x850-300x300.webp)](https://guenergy.com/products/all-energy-gel) Selection of GU energy gels
+[![gu-trial-pack-all-24-flavours-gu-energy-gel-trial-packs-3-pack-options-xmiles-34252443844770\_850x850](/images/2023/01/gu-trial-pack-all-24-flavours-gu-energy-gel-trial-packs-3-pack-options-xmiles-34252443844770_850x850-300x300.webp)](https://guenergy.com/products/all-energy-gel) Selection of GU energy gels
 
 ### **The pros of energy gels:**
 
@@ -56,7 +56,7 @@ As mentioned, [sugars are the most critical ingredients](/energy-gel-ingredients
 
 The absorption process is similar to that of gels described above. One difference that can be considered an advantage over gels is sports drinks should already consist of the right amount of water. Therefore, no additional fluids need to be drawn into the stomach for digestion.
 
-![hammer drink](https://runivore.com/wp-content/uploads/2022/08/hammer-drink-300x300.jpg)
+![hammer drink](/images/2022/08/hammer-drink-300x300.webp)
 
 ### **The pros of sports drinks  
 **

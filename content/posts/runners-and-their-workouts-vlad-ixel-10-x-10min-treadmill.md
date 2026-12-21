@@ -7,14 +7,14 @@ primaryTopic: "interviews"
 contentType: "interview"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2017/04/35cd2c_e362aac0ca404a8baa3d7bedee107887.jpg","alt":"Runners & Workouts: Vlad Ixel 10 x 10min Treadmill"}
+heroImage: {"src":"/images/2017/04/35cd2c_e362aac0ca404a8baa3d7bedee107887.webp","alt":"Runners & Workouts: Vlad Ixel 10 x 10min Treadmill"}
 legacy: {"wpId":4777,"wpUrl":"https://runivore.com/runners-and-their-workouts-vlad-ixel-10-x-10min-treadmill/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
 
 In this space, we will share the key or favorite workouts of our running friends and provide all the Runivores out there some training tips. Run with a smile, of course, but be ready to take on some pain!!
 
-![10930542\_665330633576875\_4217301542630060391\_n](https://runivore.com/wp-content/uploads/2017/04/10930542_665330633576875_4217301542630060391_n.jpg)
+![10930542\_665330633576875\_4217301542630060391\_n](/images/2017/04/10930542_665330633576875_4217301542630060391_n.webp)
 
 **Vlad Ixel**
 

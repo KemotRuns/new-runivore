@@ -7,7 +7,7 @@ primaryTopic: "nutrition"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/09/GuideToEnergyGels-inPics.png","alt":"Energy Gel Pro Tips - Charts and Graphics to Help You Fuel Right"}
+heroImage: {"src":"/images/2022/09/GuideToEnergyGels-inPics.webp","alt":"Energy Gel Pro Tips - Charts and Graphics to Help You Fuel Right"}
 legacy: {"wpId":214817,"wpUrl":"https://runivore.com/energy-gel-pro-tips-charts-and-graphics-to-help-you-fuel-right/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -32,27 +32,27 @@ Energy gels are not a food that is readily found in nature, so you don't know ho
   
 
   
-![Energy Gel Pro Tip-Practice Taking Energy Gels](https://runivore.com/wp-content/uploads/2022/09/EnergyGelProTip-PracticeTakingEnergyGels.png)  
+![Energy Gel Pro Tip-Practice Taking Energy Gels](/images/2022/09/EnergyGelProTip-PracticeTakingEnergyGels.webp)  
 
 ### Take with Water - BUT - Don't Mix with Other Foods
 
   
 Energy gels are engineered to be consumed with water (there are some exceptions like isotonic gels). If you mix them with [sports drinks](/tips-how-to-choose-sports-drinks-complete-guide/) this may screw up the right balance of inputs and slow consumption or cause irritation. Same goes for mixing with foods and causing "soup" creation in your stomach which can also affect optimal absorption.
 
-![EnergyGelProTip TakeWithWater](https://runivore.com/wp-content/uploads/2022/09/EnergyGelProTip-TakeWithWater.png)  
+![EnergyGelProTip TakeWithWater](/images/2022/09/EnergyGelProTip-TakeWithWater.webp)  
 
 ### How Much and How Often Should You Eat Gels
 
   
 There are limits to how much sugar your body can absorb, this is further impaired during great physical exertion, so make sure to test your body limits during training and read the recommendations of the manufacturers. They (the energy gels makers) want you to consume as much as possible ($$$) but they also don't want to cause injury or bad experiences to their customers.
 
-![EnergyGelProTip DontOverdoIt](https://runivore.com/wp-content/uploads/2022/09/EnergyGelProTip-DontOverdoIt.png)  
+![EnergyGelProTip DontOverdoIt](/images/2022/09/EnergyGelProTip-DontOverdoIt.webp)  
 
 ### When and Where During the Race Should You Eat Energy Gels
 
   
 Most energy gel companies provide guidelines with regards to how often to take their energy gels. One key thing to keep in mind is that it's best to take energy gels with water so we recommend eating the gels when you have the next water station in sight. Open the gel, run up to the water station, consume with water, and then discard the sticky packaging so you don't have to deal with that for the rest of the run.
 
-![EnergyGelProTip takewhenapproachingawaterstation](https://runivore.com/wp-content/uploads/2022/09/EnergyGelProTip-takewhenapproachingawaterstation.png)
+![EnergyGelProTip takewhenapproachingawaterstation](/images/2022/09/EnergyGelProTip-takewhenapproachingawaterstation.webp)
 
 We hope these tips help you be your best at the next event. [Shoot us a note](mailto:info@runivore.com) if you have any other tips that you think we should include in this list.

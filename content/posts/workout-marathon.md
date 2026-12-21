@@ -8,7 +8,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/05/10-x-10secs-Over-Under-Marathon-Pace-Workout.jpg","alt":"Runivore Workouts: 10 x 10 secs Over and Under Marathon Pace"}
+heroImage: {"src":"/images/2023/05/10-x-10secs-Over-Under-Marathon-Pace-Workout.webp","alt":"Runivore Workouts: 10 x 10 secs Over and Under Marathon Pace"}
 legacy: {"wpId":219497,"wpUrl":"https://runivore.com/workout-marathon/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

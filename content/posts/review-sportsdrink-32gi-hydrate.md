@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "drink"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/02/32GI-Hydrate-Hypotonicity-Best-for-Rapid-Electrolyte-Replenishment.jpg","alt":"Runivore review of 32GI Hydrate sports drink"}
+heroImage: {"src":"/images/2023/02/32GI-Hydrate-Hypotonicity-Best-for-Rapid-Electrolyte-Replenishment.webp","alt":"Runivore review of 32GI Hydrate sports drink"}
 legacy: {"wpId":217769,"wpUrl":"https://runivore.com/review-sportsdrink-32gi-hydrate/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -62,13 +62,13 @@ We tested the Lime flavor, and the following is the ingredient list and nutritio
 
 Although it's zero-calorie, maltodextrin is the third most abundant ingredient, so it must have some carbohydrates.
 
-![](https://runivore.com/wp-content/uploads/2023/02/hydratefacts.png)
+![](/images/2023/02/hydratefacts.webp)
 
 The list contains words that make you scratch your head. However, many of them are just another way to say vitamins and minerals.
 
 For example, calcium d-pantothenate is vitamin B5, niacinamide is a form of B3, riboflavin is B2, cyanocobalamin is B12, ascorbic acid is vitamin C, and sodium bicarbonate and potassium citrate are electrolytes.
 
-![](https://runivore.com/wp-content/uploads/2023/02/hydrateingred.png)
+![](/images/2023/02/hydrateingred.webp)
 
 #### What are the taste and consistency of 32GI Hydrate?
 
@@ -86,11 +86,11 @@ We assume the inclusion of maltodextrin, which is essentially a chain of glucose
 
 It comes in a 14.5 cm tube with 20 tablets. Each tablet is about the size of a USD quarter but thicker.
 
-![](https://runivore.com/wp-content/uploads/2023/02/tube-225x300.jpg)
+![](/images/2023/02/tube-225x300.webp)
 
 For road runners, we recommend pre-mixing your sports drink if you don't want to carry a full tube. For trail and ultra runners that plan to go far, the tube is convenient to carry in a hydration pack if you need to drop in a tablet when refilling your flasks and bottles.
 
-![](https://runivore.com/wp-content/uploads/2023/02/tablet-300x225.jpg)
+![](/images/2023/02/tablet-300x225.webp)
 
 _Note: The tablet takes 1-2 minutes to dissolve completely._
 
@@ -110,7 +110,7 @@ We've listened to countless professionals and coaches say that we should never a
 
 However, we mere mortals don't have the time or genetics to put in 100-mile weeks. Being mindful of our calorie intake is not a bad thing, especially for shorter sessions where refueling sugar isn't critical. But don't ever compromise on a healthy diet!!
 
-![](https://runivore.com/wp-content/uploads/2023/02/hydrateproduct-1024x1024.png)
+![](/images/2023/02/hydrateproduct-1024x1024.webp)
 
 _**3\. Daily vitamin and mineral boost.**_  
 32GI Hydrate has a pleasant flavor and is packed with micronutrients not only essential for endurance performance but overall health as well. We have been using it as a recovery beverage to quickly reload vitamins and minerals after workouts.

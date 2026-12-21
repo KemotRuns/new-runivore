@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "drink"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/08/Add-a-heading4.jpg","alt":"SiS Hydro Go Tablet Review: Best-Tasting Hydration Tablet"}
+heroImage: {"src":"/images/2023/08/Add-a-heading4.webp","alt":"SiS Hydro Go Tablet Review: Best-Tasting Hydration Tablet"}
 legacy: {"wpId":220774,"wpUrl":"https://runivore.com/review-sports-drink-sis-hydro-go-tablet/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -45,11 +45,11 @@ For ingredients, please see the graphics below taken from the product website. T
 
 #### **Pink Grapefruit**
 
-![SiS Hydro Go Tablet nutrition facts](https://runivore.com/wp-content/uploads/2023/08/sishydrograpefruitnutrition.png) ![SiS Hydro Go Tablet ingredients](https://runivore.com/wp-content/uploads/2023/08/sishydrograpefruitingred.png)
+![SiS Hydro Go Tablet nutrition facts](/images/2023/08/sishydrograpefruitnutrition.webp) ![SiS Hydro Go Tablet ingredients](/images/2023/08/sishydrograpefruitingred.webp)
 
 #### **Lemon**
 
-![SiS Hydro Go Tablet nutrition facts](https://runivore.com/wp-content/uploads/2023/08/SiShydrolemonnutrition.png) ![SiS Hydro Go Tablet ingredients](https://runivore.com/wp-content/uploads/2023/08/SiShydrolemoningred.png)
+![SiS Hydro Go Tablet nutrition facts](/images/2023/08/SiShydrolemonnutrition.webp) ![SiS Hydro Go Tablet ingredients](/images/2023/08/SiShydrolemoningred.webp)
 
 ## What are the flavor and consistency of SiS Hydro Go Tablet?
 
@@ -69,7 +69,7 @@ Twenty tablets come in a 14.5 cm tube. It's probably too difficult to pop open t
 
 However, if you plan to take refueling breaks or rest up in aid stations of ultramarathons, the tube is compact enough to fit in belts and packs.
 
-![SiS Hydro Go Tablet package](https://runivore.com/wp-content/uploads/2023/08/sishydropackage-scaled.jpg)
+![SiS Hydro Go Tablet package](/images/2023/08/sishydropackage-scaled.webp)
 
 Check out two other effervescent tablets we have reviewed:
 

@@ -7,7 +7,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2020/11/hater-1.png","alt":"Have You Ever Met a Hater Doing Better Than You?"}
+heroImage: {"src":"/images/2020/11/hater-1.webp","alt":"Have You Ever Met a Hater Doing Better Than You?"}
 legacy: {"wpId":213066,"wpUrl":"https://runivore.com/have-you-ever-met-a-hater-doing-better-than-you/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

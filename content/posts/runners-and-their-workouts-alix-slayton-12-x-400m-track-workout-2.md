@@ -7,7 +7,7 @@ primaryTopic: "interviews"
 contentType: "interview"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2017/06/18402043_2289362517956422_6373008132356706039_o.jpeg","alt":"Runners & Workouts – Alix Slayton - 12 x 400m (for 5K improvement)"}
+heroImage: {"src":"/images/2017/06/18402043_2289362517956422_6373008132356706039_o.webp","alt":"Runners & Workouts – Alix Slayton - 12 x 400m (for 5K improvement)"}
 legacy: {"wpId":166798,"wpUrl":"https://runivore.com/runners-and-their-workouts-alix-slayton-12-x-400m-track-workout-2/","redirectsFrom":["/runners-and-their-workouts-12-x-400m-track-workout-2/"]}
 seo: {"title":null,"noindex":false}
 ---

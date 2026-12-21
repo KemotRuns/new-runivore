@@ -7,7 +7,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "gel"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/07/gelalternatives.png","alt":"Energy Gel Alternatives, Change of Pace for Your Tastes Buds"}
+heroImage: {"src":"/images/2022/07/gelalternatives.webp","alt":"Energy Gel Alternatives, Change of Pace for Your Tastes Buds"}
 legacy: {"wpId":214266,"wpUrl":"https://runivore.com/energy-gel-alternatives/","redirectsFrom":["/energy-gel-alternatives-change-of-pace-for-your-tastes-buds/"]}
 seo: {"title":null,"noindex":false}
 ---
@@ -20,7 +20,7 @@ Below are a few energy gel substitutes that I've used and enjoyed in the past.
 
 [Honey](https://www.mayoclinic.org/drugs-supplements-honey/art-20363819) and energy gels offer similar amounts of carbohydrates. The bee-made sweetness is 80% sugars (mainly glucose and fructose), 18% water, 2% vitamins, minerals, antioxidants, and a small amount of protein.
 
-![Honey as alternative to energy gels](https://runivore.com/wp-content/uploads/2023/01/honey-jars-1024x585.jpg)
+![Honey as alternative to energy gels](/images/2023/01/honey-jars-1024x585.webp)
 
 One tablespoon (14.7 ml) of honey provides 17g of carbohydrates and 64 calories. So 1-3 tablespoons per hour should keep you fueled up.
 
@@ -37,7 +37,7 @@ So how to bring honey without getting all sticky?
 
 Already [commercialized as an endurance fuel](https://www.maple7.cc/en/products/) and endorsed by world-class athletes, [including ironman Lionel Sanders](https://www.triathlete.com/nutrition/race-fueling/lionel-sanders-fuels-with-maple-syrup-should-you/), maple syrup is widely accepted as one of the best substitutes for energy gels.
 
-![Maple syrup](https://runivore.com/wp-content/uploads/2023/01/Maple-syrup-1024x585.jpg)
+![Maple syrup](/images/2023/01/Maple-syrup-1024x585.webp)
 
 Maple syrup is 67% sugar (primarily sucrose), 33% water, and has an even more diverse micro-nutrient profile than honey. One tablespoon (14.7 ml) of maple syrup provides about 13g of carbohydrates and 52 calories.
 
@@ -49,7 +49,7 @@ When it comes to sustainability, maple syrup gets an A+ in my book. It's vegan-f
 
 Nut butter is a healthy, calorie-packed option for athletes that are fat-adapted, following a low-carb diet or training for lower intensity events.
 
-![Nut butter](https://runivore.com/wp-content/uploads/2023/01/nut-butter-1024x585.jpg)
+![Nut butter](/images/2023/01/nut-butter-1024x585.webp)
 
 It has a balanced nutritional profile, providing healthy fats, protein, some carbohydrates as well as a plethora of minerals and vitamins. One tablespoon of almond butter, for example, provides 98 calories, 9g of fat, 3.4g of protein, and 3g of carbohydrates.
 
@@ -61,7 +61,7 @@ Here's a pro-tip: keep nut butter closer to your body in lower temperatures. You
 
 Dried mango, berries, dates, and apricots are some of my favorites for going the distance. When I'm power hiking up a huge mountain and have been moving for 20 straight hours, the [last thing I want is another](/what-is-yokan-imuraya-sports-yokan/) energy gel.
 
-![Dried fruit](https://runivore.com/wp-content/uploads/2023/01/dried-fruit-1024x585.jpg)
+![Dried fruit](/images/2023/01/dried-fruit-1024x585.webp)
 
 Dried fruits are delicious, packed with nutrients, full of energy, and easy to take along – best of four freaking worlds!
 

@@ -7,7 +7,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/09/deadly-sins.png","alt":"The 7 Deadly Sins of Runnerspeak"}
+heroImage: {"src":"/images/2022/09/deadly-sins.webp","alt":"The 7 Deadly Sins of Runnerspeak"}
 legacy: {"wpId":214754,"wpUrl":"https://runivore.com/the-7-deadly-sins-of-runnerspeak/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

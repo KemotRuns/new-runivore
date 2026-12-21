@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "bar"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/01/Energy-Bar-Review.jpg","alt":"Larabar Review: Peanut Butter Chocolate Chip, One of the Most Delicious Energy Bars"}
+heroImage: {"src":"/images/2023/01/Energy-Bar-Review.webp","alt":"Larabar Review: Peanut Butter Chocolate Chip, One of the Most Delicious Energy Bars"}
 legacy: {"wpId":216983,"wpUrl":"https://runivore.com/review-energy-bar-larabar-peanutbutter-chocolatechip/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -34,7 +34,7 @@ The Original product line offers 32 flavors containing nine or fewer ingredients
 
 Below is the nutritional label of PBCC provided on the [product website](https://www.larabar.com/our-products/larabar/peanut-butter-chocolate-chip). At 45 g, the energy bar provides 210 calories, 12 g of fat, 23 g of carbohydrates, and 5 g of proteins to deliver a well-rounded macro-nutrient profile. It also provides 65 mg of [sodium](/sodium-role-in-endurance-sports-primer-on-common-issues/) and 280 mg of potassium to boost your electrolyte intake.
 
-![Larabar nutrition facts](https://runivore.com/wp-content/uploads/2023/01/larabarnutrition.png)
+![Larabar nutrition facts](/images/2023/01/larabarnutrition.webp)
 
 While many of the flavors claim to have zero added sugar, PBCC has 4 g of added sugar due to its use of "semisweet chocolate chip."
 
@@ -58,7 +58,7 @@ The size of Larabar PBCC is about the length of your palm. It will fit most fuel
 
 Nothing to compliment, but also no complaints.
 
-![Photo for Larabar](https://runivore.com/wp-content/uploads/2023/01/larabarPBCC-300x150.png)
+![Photo for Larabar](/images/2023/01/larabarPBCC-300x150.webp)
 
 #### When should you eat Larabar Original?
 

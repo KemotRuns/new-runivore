@@ -11,7 +11,7 @@ Team Taiwan  
 
 ## 台灣代表隊
 
-[![flag of taiwan ](https://runivore.com/wp-content/uploads/2024/08/Yellow-and-Orange-Cute-Playful-Easter-Egg-Hunt-Map-300x169.png)](https://runivore.com/wp-content/uploads/2024/08/Yellow-and-Orange-Cute-Playful-Easter-Egg-Hunt-Map.png)
+[![flag of taiwan ](/images/2024/08/Yellow-and-Orange-Cute-Playful-Easter-Egg-Hunt-Map-300x169.webp)](/images/2024/08/Yellow-and-Orange-Cute-Playful-Easter-Egg-Hunt-Map.webp)
 
  OCTOBER 19, 2024, Taipei Taiwan
 
@@ -37,9 +37,9 @@ The runner who wins will be crowned Taiwan National Champion. And, if the Taiwan
 
 台灣區自己的冠軍我們也會頒獎，如果有進入當次世界排行的前50名也能受邀參加2025美國舉辦的世界後花園極限繞圈賽究極菁英賽，與世界高手競爭。
 
-[![Certified by backyardultra.com](https://runivore.com/wp-content/uploads/2023/07/Screen-Shot-2023-07-10-at-3.32.16-PM-1024x421.png)](https://backyardultra.com)
+[![Certified by backyardultra.com](/images/2023/07/Screen-Shot-2023-07-10-at-3.32.16-PM-1024x421.webp)](https://backyardultra.com)
 
-[![Team Taiwan October 2024 Backyard Ultra Roster](https://runivore.com/wp-content/uploads/2024/09/Team-Championship-october2024-1024x576.jpg)](https://runivore.com/wp-content/uploads/2024/09/Team-Championship-october2024.jpg)
+[![Team Taiwan October 2024 Backyard Ultra Roster](/images/2024/09/Team-Championship-october2024-1024x576.webp)](/images/2024/09/Team-Championship-october2024.webp)
 
 ## Meet Team Taiwan 來看看我們的2024選手名單  
 
@@ -50,7 +50,7 @@ You can check [the official roster on backyardultra.com](https://backyardultra.c
 這次選手的選拔是在2022/8/16 – 2024/8/15期間有參加過世界後花園極限繞圈賽的優秀選手，要加入台灣隊必須是台灣人或是有永久居留權的外國人，名單上的優秀選手都已確認可以代表台灣參賽！  
 也可以到總網站來看到我們的名單 [https://backyardultra.com/2024roster-worldteamchampionship/](https://backyardultra.com/2024roster-worldteamchampionship/)  
 
-[![Photo for Backyard Ultra 2024 World Team Championship](https://runivore.com/wp-content/uploads/2024/08/Screen-Shot-2024-08-28-at-4.39.14-PM.png)](https://runivore.com/wp-content/uploads/2024/08/Screen-Shot-2024-08-28-at-4.39.14-PM.png)
+[![Photo for Backyard Ultra 2024 World Team Championship](/images/2024/08/Screen-Shot-2024-08-28-at-4.39.14-PM.webp)](/images/2024/08/Screen-Shot-2024-08-28-at-4.39.14-PM.webp)
 
 ## Support Team Taiwan  $$$   
 選手們只要努力跑，那我們能做什麼呢？ 贊助我們的跑者！ 

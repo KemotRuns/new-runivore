@@ -8,7 +8,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/07/Donkey-in-a-dry-Well.jpg","alt":"Running Inspiration: Donkey in a Dry Well"}
+heroImage: {"src":"/images/2023/07/Donkey-in-a-dry-Well.webp","alt":"Running Inspiration: Donkey in a Dry Well"}
 legacy: {"wpId":220469,"wpUrl":"https://runivore.com/running-inspiration-donkey-dry-well/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

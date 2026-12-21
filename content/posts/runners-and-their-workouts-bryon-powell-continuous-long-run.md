@@ -7,7 +7,7 @@ primaryTopic: "interviews"
 contentType: "interview"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2017/05/BryonPowell1.jpeg","alt":"Runners & Workouts: Bryon Powell – 50k Continuous Long Run (for Ultras)"}
+heroImage: {"src":"/images/2017/05/BryonPowell1.webp","alt":"Runners & Workouts: Bryon Powell – 50k Continuous Long Run (for Ultras)"}
 legacy: {"wpId":83416,"wpUrl":"https://runivore.com/runners-and-their-workouts-bryon-powell-continuous-long-run/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "gel"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/07/Best-Gels-of-2022-Runivore.png","alt":"Best Gels of 2022 Banner"}
+heroImage: {"src":"/images/2022/07/Best-Gels-of-2022-Runivore.webp","alt":"Best Gels of 2022 Banner"}
 legacy: {"wpId":214219,"wpUrl":"https://runivore.com/the-very-best-energy-gels-of-2022-based-on-sales-and-reviews/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -37,39 +37,39 @@ Here are the results:
 
 GU ([read our review](/review-energygel-gu-roctane-strawberry/)) is by far number one on Amazon, it could be due to the selection of flavors, the fact that they've been around the longest (at least in the US market), and the value for money factor. They came in at as low as $30 dollars per 24 pack of energy gels.
 
-![GU Energy Gels Top Seller on Amazon](https://runivore.com/wp-content/uploads/2023/02/Screen-Shot-2023-02-03-at-11.16.33-AM-300x218.png) GU Energy Gels Top Seller on Amazon
+![GU Energy Gels Top Seller on Amazon](/images/2023/02/Screen-Shot-2023-02-03-at-11.16.33-AM-300x218.webp) GU Energy Gels Top Seller on Amazon
 
 ### [#2 - CLIF SHOT Energy Gels](https://www.amazon.com/Clif-Shot-Variety-Packaging-Assortment/dp/B087C56F14/) 
 
 Another well known brand with good flavor selection and good price at $22 dollars for an 18 pack.
 
-![Clif Shot Energy Gel - 2nd Place on Amazon in 2022](https://runivore.com/wp-content/uploads/2022/07/2ndPlaceAmazonSales-300x199.jpg) Clif Shot Energy Gel - 2nd Place on Amazon in 2022
+![Clif Shot Energy Gel - 2nd Place on Amazon in 2022](/images/2022/07/2ndPlaceAmazonSales-300x199.webp) Clif Shot Energy Gel - 2nd Place on Amazon in 2022
 
 ### [#3 - SIS ISOTONIC Energy Gels](https://www.amazon.com/Science-Sport-Isotonic-Performance-Endurance/dp/B01N9076DP/)
 
 SIS ([read our review of SIS](/review-what-is-sis-isotonic-energy-gel/)) has one of the strongest followings among energy gel brands and this shows even on Amazon where the number of reviews for their product outranked the higher selling CLIF SHOT.  Athletes love these gels for their isotonic (no water necessary) qualities.
 
-![Science in Sport - Isotonic Energy Gel #3 on Amazon in 2022](https://runivore.com/wp-content/uploads/2022/07/3rd-PlaceAmazon-300x199.jpg) Science in Sport - Isotonic Energy Gel #3 on Amazon in 2022
+![Science in Sport - Isotonic Energy Gel #3 on Amazon in 2022](/images/2022/07/3rd-PlaceAmazon-300x199.webp) Science in Sport - Isotonic Energy Gel #3 on Amazon in 2022
 
 ### [#4 Gatorade Endurance Energy Gel](https://www.amazon.com/Gatorade-Endurance-Energy-Flavor-Variety/dp/B07NZYMP9B/)
 
 Team Runivore has not tried these gels yet, but we guess the well known brand name translates over to strong sales on Amazon.
 
-![Gatorade Endurance Energy Gels - #4 Energy Gels on Amazon 2022](https://runivore.com/wp-content/uploads/2022/07/4th-placeAmazon-300x199.jpg) Gatorade Endurance Energy Gels - #4 Energy Gels on Amazon 2022
+![Gatorade Endurance Energy Gels - #4 Energy Gels on Amazon 2022](/images/2022/07/4th-placeAmazon-300x199.webp) Gatorade Endurance Energy Gels - #4 Energy Gels on Amazon 2022
 
 ### [#5 - Honey Stinger Energy Gel](https://www.amazon.com/Honey-Stinger-Organic-Smoothie-Nutrition/dp/B0095FCPKY/) 
 
 The fruit smoothie variety of Honey Stinger ([read our review](/review-honey-stinger-organic-energy-gels-instant-surge/)) just makes it into the top 5 energy gels on Amazon. This gel stands out for organic natural ingredients as the source of carbohydrates with organic tapioca syrup as the main ingredient in the fruit smoothie flavor.
 
-![Honey Stinger Energy Gel - #5 Best Selling Energy Gel on Amazon 2022](https://runivore.com/wp-content/uploads/2022/07/6thPlaceAmazon-300x199.jpg) Honey Stinger Energy Gel - #5 Best Selling Energy Gel on Amazon 2022
+![Honey Stinger Energy Gel - #5 Best Selling Energy Gel on Amazon 2022](/images/2022/07/6thPlaceAmazon-300x199.webp) Honey Stinger Energy Gel - #5 Best Selling Energy Gel on Amazon 2022
 
 ### Honorable Mentions - Best Selling Energy Gels on Amazon 2022
 
 Just outside the top 5 we have [Huma](https://www.amazon.com/Huma-PLUS-Original-Nutrition-Endurance/dp/B01AH3NLQY?&_encoding=UTF8&tag=runivore-20&linkCode=ur2&linkId=2f9d1f01420f949be30c9140b63c8b24&camp=1789&creative=9325 "Huma") energy gel - the chia based energy gel with all natural ingredients, and UCAN EDGE energy gel.
 
-![HUMA Chia Energy Gel - Top selling energy gels on Amazon](https://runivore.com/wp-content/uploads/2022/07/7thPlaceAmazon-300x199.jpg) HUMA Chia Energy Gel - Top selling energy gels on Amazon
+![HUMA Chia Energy Gel - Top selling energy gels on Amazon](/images/2022/07/7thPlaceAmazon-300x199.webp) HUMA Chia Energy Gel - Top selling energy gels on Amazon
 
-![UCAN EDGE Energy Gel - Top selling energy gels on Amazon 2022](https://runivore.com/wp-content/uploads/2022/07/5thPlaceAmazon-300x199.jpg) UCAN EDGE Energy Gel - Top selling energy gels on Amazon 2022
+![UCAN EDGE Energy Gel - Top selling energy gels on Amazon 2022](/images/2022/07/5thPlaceAmazon-300x199.webp) UCAN EDGE Energy Gel - Top selling energy gels on Amazon 2022
 
 # Energy Gels - Best Ratings on Amazon in 2022
 

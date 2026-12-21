@@ -8,7 +8,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/07/Add-a-heading2.jpg","alt":"Running Inspiration: 6 Tips to Help You Wake Up for Morning Runs"}
+heroImage: {"src":"/images/2023/07/Add-a-heading2.webp","alt":"Running Inspiration: 6 Tips to Help You Wake Up for Morning Runs"}
 legacy: {"wpId":220691,"wpUrl":"https://runivore.com/tips-to-run-in-the-morning/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

@@ -7,7 +7,7 @@ primaryTopic: "interviews"
 contentType: "interview"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2017/07/Chou-Ching.jpeg","alt":"Chou Ching Workout"}
+heroImage: {"src":"/images/2017/07/Chou-Ching.webp","alt":"Chou Ching Workout"}
 legacy: {"wpId":205824,"wpUrl":"https://runivore.com/runners-workouts-chou-ching/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

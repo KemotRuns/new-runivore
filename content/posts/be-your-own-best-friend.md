@@ -7,7 +7,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/09/bestfriend.png","alt":"Be Your Own Best Friend"}
+heroImage: {"src":"/images/2022/09/bestfriend.webp","alt":"Be Your Own Best Friend"}
 legacy: {"wpId":214791,"wpUrl":"https://runivore.com/be-your-own-best-friend/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

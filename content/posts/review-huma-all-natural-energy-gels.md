@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "gel"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/07/huma-1.png","alt":"Runivore review of Huma energy gel"}
+heroImage: {"src":"/images/2022/07/huma-1.webp","alt":"Runivore review of Huma energy gel"}
 legacy: {"wpId":214323,"wpUrl":"https://runivore.com/review-huma-all-natural-energy-gels/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

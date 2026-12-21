@@ -7,7 +7,7 @@ primaryTopic: "nutrition"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/06/NewRunivoreMission-energygels.jpg","alt":"Energy Gel Mission"}
+heroImage: {"src":"/images/2022/06/NewRunivoreMission-energygels.webp","alt":"Energy Gel Mission"}
 legacy: {"wpId":558,"wpUrl":"https://runivore.com/new-runivore-mission-learn-everything-there-is-to-know-about-energy-gels/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

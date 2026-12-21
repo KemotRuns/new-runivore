@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "gel"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/08/EnergyGel-vs-Candy.png","alt":"Energy Gels vs Candy Analysis for Endurance Sports"}
+heroImage: {"src":"/images/2022/08/EnergyGel-vs-Candy.webp","alt":"Energy Gels vs Candy Analysis for Endurance Sports"}
 legacy: {"wpId":214431,"wpUrl":"https://runivore.com/energy-gels-vs-candy-analysis-for-endurance-sports/","redirectsFrom":["/energy-gels-vs-candy-analysis-endurance-sports/","/energy-gels-vs-candy-analysis-for-endure-sports/","/energy-gels-vs-candy-analysis-for-energy-gels-vs-candy-analysis-for-endurance-sports/"]}
 seo: {"title":null,"noindex":false}
 ---
@@ -23,7 +23,7 @@ Let's see how the various types of candy compare to the gels:
 
 #### Jelly Belly nutrient contents for endurance sport
 
-![Jelly Belly Nutrition Label](https://runivore.com/wp-content/uploads/2022/08/JellyBelly-NutritionLabel-180x300.jpg)
+![Jelly Belly Nutrition Label](/images/2022/08/JellyBelly-NutritionLabel-180x300.webp)
 
 Jelly Belly candies' three primary ingredients are "sugar, corn syrup, modified food starch". Sugar on nutrition labels typically refers to sucrose (a molecule which combines glucose and fructose). Corn syrup also contains glucose, maltose, and fructose. Modified food starch is a carbohydrate but it typically performs the role as a thickening agent. In any case in a serving size of 40 g, 28 g are sugar and they deliver about 140 calories. This brings us to a similar ball park as an extra [large energy gel when it comes to quantity](/review-energy-gel-santa-madre-unusual-gel/).
 
@@ -35,7 +35,7 @@ Overall Jelly Belly candies have high enough sugar content but are lacking in el
 
 #### Snicker bars nutrient contents for endurance sport
 
-![Fun size snickers bar nutrition](https://runivore.com/wp-content/uploads/2023/02/Screen-Shot-2023-02-03-at-7.16.35-PM.png)
+![Fun size snickers bar nutrition](/images/2023/02/Screen-Shot-2023-02-03-at-7.16.35-PM.webp)
 
 We selected the Fun Size Snickers bar for this comparison as this size would fit nicely in a runner's pocket. The three primary ingredients of Snickers are milk chocolate (most of which is sugar/sucrose), peanuts, and corn syrup. So again we're getting a good hit of glucose and fructose. Total sugars add up to 9 g per 17 g bar. You are also getting some energy delivered to you in fat format from the peanuts. Since a serving of 17 g is about half of what some energy gels weigh - lets count two fun size bars for comparison with energy gels. This serving will deliver 160 calories (pretty good - but you'll have to eat two of these bars).
 
@@ -45,7 +45,7 @@ Overall Snickers (2 fun size bars) exceed the calories of most energy gels but s
 
 #### Hard candy nutrient contents for endurance sport
 
-![Hard candy vs energy gels nutrition](https://runivore.com/wp-content/uploads/2022/08/440px-HardCandy-300x250.jpeg)
+![Hard candy vs energy gels nutrition](/images/2022/08/440px-HardCandy-300x250.webp)
 
 You will need to suck on approximately 4 hard candies to get about 90 calories of energy. Hard candy is basically sugar that's been melted with some citric acid and flavoring added in.
 

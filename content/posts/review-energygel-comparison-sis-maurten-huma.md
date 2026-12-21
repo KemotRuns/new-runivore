@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "gel"
 tags: ["chia seeds","energy gels","Huma","isotonic energy gels","marathon","maurten","maurten gel 100","Maurten Hydrogel","race fueling","running","SiS","sports nutrition","stomach-friendly","ultramarathon"]
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/03/SiS-vs.-Maurten-vs.-Huma-Energy-gels-with-Stomach-Friendly-Reputations.jpg","alt":"SiS vs. Maurten vs. Huma, Energy Gels with Stomach-Friendly Reputations"}
+heroImage: {"src":"/images/2023/03/SiS-vs.-Maurten-vs.-Huma-Energy-gels-with-Stomach-Friendly-Reputations.webp","alt":"SiS vs. Maurten vs. Huma, Energy Gels with Stomach-Friendly Reputations"}
 legacy: {"wpId":218099,"wpUrl":"https://runivore.com/review-energygel-comparison-sis-maurten-huma/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -42,7 +42,7 @@ As the self-proclaimed best-selling, all-natural energy gel, [Huma](https://www.
 
 Here are the ingredient list and nutritional facts of one of its flavors.
 
-![Photo for SiS vs. Maurten vs. Huma](https://runivore.com/wp-content/uploads/2023/03/huma.png)
+![Photo for SiS vs. Maurten vs. Huma](/images/2023/03/huma.webp)
 
 The carbohydrate sources are [fruit puree](/review-energy-gel-powergel-smoothie/) (fructose), cane sugar (sucrose), and brown rice syrup (glucose). Ssugar from natural sources as advertised. The energy gel also provides 1-2 g of dietary fiber, which should theoretically slow sugar absorption, help you avoid big blood sugar spikes and crashes, and make it easier on your digestive system.
 
@@ -103,7 +103,7 @@ Many energy gels in the market consist of at least ten to twenty ingredients wit
 
 #### SiS Go Isotonic Energy Gel – no water needed
 
-![Sis isotonic apple](https://runivore.com/wp-content/uploads/2023/01/SIS-isotonic-apple-225x300.webp)
+![Sis isotonic apple](/images/2023/01/SIS-isotonic-apple-225x300.webp)
 
 [_**Isotonic solution:**_](https://uniontestprep.com/hesi-exam/blog/isotonic-hypotonic-and-hypertonic-solutions) A solution with the same salt concentration as cells and blood. It's used as intravenously infused fluids in medical patients.
 
@@ -115,7 +115,7 @@ We [tested the energy gel on a mountain road run](/review-what-is-sis-isotonic-e
 
 Here are the nutritional facts and ingredients of SiS Go Isotonic Energy Gel.
 
-![Photo for SiS vs. Maurten vs. Huma](https://runivore.com/wp-content/uploads/2023/03/Sis1.png) ![Photo for SiS vs. Maurten vs. Huma](https://runivore.com/wp-content/uploads/2023/03/Sis2.png)
+![Photo for SiS vs. Maurten vs. Huma](/images/2023/03/Sis1.webp) ![Photo for SiS vs. Maurten vs. Huma](/images/2023/03/Sis2.webp)
 
 The majority of the carbohydrates come from maltodextrin. Compared with other sugars, it requires less water to digest. It is an excellent way to get quick calories without dehydrating.
 

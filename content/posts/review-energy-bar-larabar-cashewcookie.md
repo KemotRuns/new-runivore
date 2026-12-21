@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "bar"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/12/Larabar-Original-Cashew-Cookie-Just-2-Ingredients.jpg","alt":"Runivore Larabar review."}
+heroImage: {"src":"/images/2022/12/Larabar-Original-Cashew-Cookie-Just-2-Ingredients.webp","alt":"Runivore Larabar review."}
 legacy: {"wpId":216454,"wpUrl":"https://runivore.com/review-energy-bar-larabar-cashewcookie/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -39,7 +39,7 @@ At 48 g, Cashew Cookie provides 220 calories, 5 g of protein, 12 g of fat, and 2
 
 It's remarkable but not surprising that two quality ingredients can provide so many nutrients. [Cashews](https://www.healthline.com/nutrition/are-cashews-good-for-you) and [dates](https://www.bbcgoodfood.com/howto/guide/health-benefits-dates) are two of the world's most nutritious foods, after all.
 
-![Larabar nutrional label](https://runivore.com/wp-content/uploads/2022/12/larabar.png)
+![Larabar nutrional label](/images/2022/12/larabar.webp)
 
 #### What are the taste and consistency of Larabar Original?
 
@@ -53,7 +53,7 @@ Cashew Cookie tastes so good that I can eat it as a daily snack. Incredibly, it 
 
 Larabar Orginal is not a big bar, about the length of your palm. It will fit most fuel-carrying gears (belts, shorts pockets, vests, etc.). The wrapping material is standard. Easy to rip open even on the move.
 
-![Cashew cookie](https://runivore.com/wp-content/uploads/2022/12/cashew-cookie-300x150.png)
+![Cashew cookie](/images/2022/12/cashew-cookie-300x150.webp)
 
 #### When should you eat Larabar Original?
 

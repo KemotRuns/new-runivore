@@ -7,7 +7,7 @@ primaryTopic: "nutrition"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2024/09/how-to-increase-protein-runners.jpg","alt":"title image with sources of protein from salmon to nuts to legumes"}
+heroImage: {"src":"/images/2024/09/how-to-increase-protein-runners.webp","alt":"title image with sources of protein from salmon to nuts to legumes"}
 legacy: {"wpId":222102,"wpUrl":"https://runivore.com/increase-protein-intake-runner/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

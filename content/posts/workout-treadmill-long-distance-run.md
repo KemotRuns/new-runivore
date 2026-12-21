@@ -8,7 +8,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/06/Add-a-heading.jpg","alt":"Runivore Workouts: Treadmill Long Distance With Incline"}
+heroImage: {"src":"/images/2023/06/Add-a-heading.webp","alt":"Runivore Workouts: Treadmill Long Distance With Incline"}
 legacy: {"wpId":219918,"wpUrl":"https://runivore.com/workout-treadmill-long-distance-run/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -19,7 +19,7 @@ Summer is getting ridiculously hot in some parts of the world with frequent rain
 
 Read on if you're ready to chop wood, carry water, and consistently show up.
 
-![](https://runivore.com/wp-content/uploads/2023/06/Untitled-design-1-1024x576.jpg)
+![](/images/2023/06/Untitled-design-1-1024x576.webp)
 
 ## 4 x 12 minutes of 10-15% incline + 5 minutes 0%
 

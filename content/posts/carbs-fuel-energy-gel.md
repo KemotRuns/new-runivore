@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "gel"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/09/Add-a-heading11.jpg","alt":"5 Initial Thoughts on Carbs Fuel Energy Gel with 50 g of Carbs"}
+heroImage: {"src":"/images/2023/09/Add-a-heading11.webp","alt":"5 Initial Thoughts on Carbs Fuel Energy Gel with 50 g of Carbs"}
 legacy: {"wpId":221173,"wpUrl":"https://runivore.com/carbs-fuel-energy-gel/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

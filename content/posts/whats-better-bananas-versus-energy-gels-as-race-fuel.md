@@ -7,7 +7,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "gel"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/08/Whats-Inside-Energy-Gels-2.png","alt":"Banana vs Energy Comparison as Race Fuel"}
+heroImage: {"src":"/images/2022/08/Whats-Inside-Energy-Gels-2.webp","alt":"Banana vs Energy Comparison as Race Fuel"}
 legacy: {"wpId":214493,"wpUrl":"https://runivore.com/whats-better-bananas-versus-energy-gels-as-race-fuel/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -20,7 +20,7 @@ I've run ultramarathon races fueled almost entirely by bananas and I've run my b
 
 Let's start with the obvious, you should not consider bananas as a racing fuel unless it will actually be provided by the race organizer at the checkpoints. Otherwise, you'll be lining up at the start line with 4 bananas stuffed in your racing shorts (about a pound of bananas), just to replace the energy you could get from 4 energy gels (120g). You can usually check the race website of bigger events and see what will be provided at the checkpoints and the distance between the checkpoints.
 
-[![Banana Nutrition Profile](https://runivore.com/wp-content/uploads/2022/08/Screen-Shot-2022-08-11-at-5.34.35-PM-1024x365.png)](https://fdc.nal.usda.gov/fdc-app.html#/food-details/1105073/nutrients)
+[![Banana Nutrition Profile](/images/2022/08/Screen-Shot-2022-08-11-at-5.34.35-PM-1024x365.webp)](https://fdc.nal.usda.gov/fdc-app.html#/food-details/1105073/nutrients)
 
 #### Banana nutrition profile as a racing fuel
 

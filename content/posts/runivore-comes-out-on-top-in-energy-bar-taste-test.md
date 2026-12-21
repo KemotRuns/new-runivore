@@ -7,7 +7,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "bar"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2015/10/TasteTestWinner_ver2.png","alt":"Runivore Bar Taste Test Winner"}
+heroImage: {"src":"/images/2015/10/TasteTestWinner_ver2.webp","alt":"Runivore Bar Taste Test Winner"}
 legacy: {"wpId":2051,"wpUrl":"https://runivore.com/runivore-comes-out-on-top-in-energy-bar-taste-test/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -15,7 +15,7 @@ seo: {"title":null,"noindex":false}
 
 We were very happy to be part of our first taste test, and the results are in, from the Sports Bar Taste Test at the The Great Relay Hong Kong. Runners were presented with a variety of top bars on the market. See the results below. Thanks Gone Running for sharing!
 
-[![HK-TasteTest](https://runivore.com/wp-content/uploads/2015/10/HK-TasteTest.jpg)](https://runivore.com/wp-content/uploads/2015/10/HK-TasteTest.jpg)  
+[![HK-TasteTest](/images/2015/10/HK-TasteTest.webp)](/images/2015/10/HK-TasteTest.webp)  
 
 Here is the full story from their post:
 

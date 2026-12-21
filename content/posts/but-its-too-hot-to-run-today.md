@@ -7,7 +7,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2016/07/Training-in-the-heat.jpg","alt":"But it's too hot to run today!"}
+heroImage: {"src":"/images/2016/07/Training-in-the-heat.webp","alt":"But it's too hot to run today!"}
 legacy: {"wpId":3286,"wpUrl":"https://runivore.com/but-its-too-hot-to-run-today/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -18,6 +18,6 @@ _This article has been contributed by our blogging friend [fishcounter](https://
 
 Don’t get too excited about these gains and push too hard too early, though. Heat exhaustion is real, as I highlighted a story I wrote in April. It can also lead to heat cramps in newer runners while your body transports blood away from the vital organs and to the skin, creating a competition for electrolytes. You can faint, as blood flow moves too quickly away from the brain. Hyponatremia, or overhydration, can occur as sodium levels in the blood wash away, and you guzzle water trying to fix a perceived lack of hydration. Your free puppy could fall off a cliff. Here’s what you do: You need to wear light clothing with tech fabric, [run in the morning](/that-saturday-morning-run/) and night and hydrate well. Find shady spots to run, don’t run on the road at high noon. Drink water early and often. Your body needs you to soak your cells in water that it will need later, not just fill your tummy before you run. And obviously, when you get home, drink more. The benefits outweigh the costs. The riverside biking paths are full of runners right now who will be signing up for races in the fall and winter, and they will be the ones who are acclimated to the heat. Don’t give them that advantage. They are going to be laughing while they stand on the podium and overheated runners are still shuffling over the line. Go run now, so you can stand on the podium and laugh with them.
 
-_[![Screen Shot 2016-07-19 at 1.17.59 PM](https://runivore.com/wp-content/uploads/2016/07/Screen-Shot-2016-07-19-at-1.17.59-PM-150x150.png)](https://runivore.com/wp-content/uploads/2016/07/Screen-Shot-2016-07-19-at-1.17.59-PM.png)_
+_[![Screen Shot 2016-07-19 at 1.17.59 PM](/images/2016/07/Screen-Shot-2016-07-19-at-1.17.59-PM-150x150.webp)](/images/2016/07/Screen-Shot-2016-07-19-at-1.17.59-PM.webp)_
 
 _Cory is an American trail runner hailing from Upstate NY. After studying biology and chemistry in the Appalachian Mountains, he ran all over the West Coast, Alaska and Spain and found himself in the trail running oasis of Taipei, Taiwan. He specializes in medium-length road races, long distance [trail runs](/you-dont-have-to-get-it/) and ultra-marathons. His blog is [here.](https://fishcounterblog.wordpress.com/)_

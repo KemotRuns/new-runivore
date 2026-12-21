@@ -7,7 +7,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "chew"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/03/GU-Energy-Chews.jpg","alt":"GU Energy Chews Review by Runivore"}
+heroImage: {"src":"/images/2023/03/GU-Energy-Chews.webp","alt":"GU Energy Chews Review by Runivore"}
 legacy: {"wpId":217886,"wpUrl":"https://runivore.com/gu-energy-chews-review-orange-flavor-good-taste-hassle-to-takeout/","redirectsFrom":[]}
 seo: {"title":"GU Energy Chews Review Orange: Good Taste - OK Package","noindex":false}
 ---
@@ -28,7 +28,7 @@ Here's a quick summary of what [GU Energy people](https://guenergy.com/collectio
 
 I tried the orange flavor. Here are the listed ingredients, and some thoughts about them: 
 
-![Photo for GU Energy Chews](https://runivore.com/wp-content/uploads/2023/03/GUEnergyChewsOrangeNutritional-1024x491.webp)
+![Photo for GU Energy Chews](/images/2023/03/GUEnergyChewsOrangeNutritional-1024x491.webp)
 
 -   The carbohydrates (fast sugars) are delivered via Tapioca Syrup, Organic Cane Sugar, and [Maltodextrin](https://www.healthline.com/health/food-nutrition/is-maltodextrin-bad-for-me#nutritional-value) which can help you raise your blood sugar fast.
 -   Pectin is there to help gelatinize the product, with sunflower oil and carnauba wax to also help with texture. 
@@ -46,7 +46,7 @@ Comparing the chews to [GU Roctane Energy](/review-energygel-gu-roctane-strawber
 
 This is where I have some issues with GU Energy Chews. I took the packet out while slowing down to a jog on an uphill and opened the packet via the pre-cut open slit.  
 
-![Opening Slit of GU Energy Chews](https://runivore.com/wp-content/uploads/2023/03/Gu-Chews-768x1024.jpg) Opening Slit of GU Energy Chews - top right of packet.
+![Opening Slit of GU Energy Chews](/images/2023/03/Gu-Chews-768x1024.webp) Opening Slit of GU Energy Chews - top right of packet.
 
 The packet by default ripped just enough to let one chew out at a time and it was very hard to shake them out. I had to tear the package a bit more to actually pull the chews out. 
 
@@ -62,7 +62,7 @@ There used to be a different package for the chews before - a long cylindrical p
 
 I tested the watermelon flavor of the GU Energy Chews. The ingredient list and nutritional content are very similar to that of the orange flavor Runivore Tom tried but with a few more items for coloring and fruity flavoring.
 
-![Photo for GU Energy Chews](https://runivore.com/wp-content/uploads/2023/03/chews-1024x489.png)
+![Photo for GU Energy Chews](/images/2023/03/chews-1024x489.webp)
 
 I used the chews on a 23 km trail run with 1800 m+ elevation. It's the course of [Explore Your Backyard,](https://www.backyard.run/) a race we organized out here in Taiwan.
 

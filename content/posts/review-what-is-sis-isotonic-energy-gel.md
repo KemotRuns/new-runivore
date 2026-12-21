@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "gel"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/07/SIS.png","alt":"SiS Go Review: What is Isotonic Energy Gel? Hype or Real Deal?"}
+heroImage: {"src":"/images/2022/07/SIS.webp","alt":"SiS Go Review: What is Isotonic Energy Gel? Hype or Real Deal?"}
 legacy: {"wpId":214271,"wpUrl":"https://runivore.com/review-what-is-sis-isotonic-energy-gel/","redirectsFrom":["/review-sis-isotonic-energy-gel/","/review-what-is-isotonic-energy-gel-hype-or-real-deal/","/review-what-is-isotonic-energy-gel/","/review-what-is-sis-isot-energy-gel/","/review-what-is-sis-isotnis-energy-gel/","/review-what-is-sis-isotonic-energy-gel-hype-or-real-deal/","/review-what-is-sis-isotonic-energy-gel-review/","/review-what-is-sis-isotonic-gel/"]}
 seo: {"title":null,"noindex":false}
 ---
@@ -80,7 +80,7 @@ The SiS gel sachet is noticeably bigger than the more standard packages of [GU a
 
 In terms of tearing open and consuming the energy gel on the move, it's very well designed. Despite the watery consistency, it wasn't messy and no accidental spillage occurred.
 
-![Sis isotonic apple](https://runivore.com/wp-content/uploads/2023/01/SIS-isotonic-apple-225x300.webp)
+![Sis isotonic apple](/images/2023/01/SIS-isotonic-apple-225x300.webp)
 
 ## SiS Go gel performance – tested on a 36km long slow distance run
 

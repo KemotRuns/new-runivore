@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "bar"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/10/Energy-Bar-Review1.jpg","alt":"Clif Nut Butter Bar Review: A Tasty Snack Bar for Active Lifestyle"}
+heroImage: {"src":"/images/2023/10/Energy-Bar-Review1.webp","alt":"Clif Nut Butter Bar Review: A Tasty Snack Bar for Active Lifestyle"}
 legacy: {"wpId":221577,"wpUrl":"https://runivore.com/energy-bar-review-clif-nut-butter-bar/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -21,7 +21,7 @@ If only one brand can be credited for energy bars' crossover from sports nutriti
 
 ## What is Clif Nut Butter Bar? Ingredients and nutrition facts
 
-![Clif Nut Butter Bar nutrition facts](https://runivore.com/wp-content/uploads/2023/10/clifnutnutri.png)
+![Clif Nut Butter Bar nutrition facts](/images/2023/10/clifnutnutri.webp)
 
 ###### Source: Clif Bar website
 
@@ -31,7 +31,7 @@ If you want to get technical, the Chocolate and Peanut Butter flavor is not a nu
 
 The majority of the ingredients are organic, and the bar contains a variety of micro-nutrients like electrolytes, trace minerals, and vitamins.
 
-![Clif Nut Butter Bar ingredients](https://runivore.com/wp-content/uploads/2023/10/clifnutingre.png)
+![Clif Nut Butter Bar ingredients](/images/2023/10/clifnutingre.webp)
 
 ###### Source: Clif Bar website
 
@@ -49,7 +49,7 @@ If you're not a super health-conscious person who needs to watch your sugar inta
 
 The bar comes in two other flavors: Peanut Butter and Chocolate Chip & Peanut Butter.
 
-![Photo for Clif Nut Butter Bar](https://runivore.com/wp-content/uploads/2023/10/clifnutbar.png)
+![Photo for Clif Nut Butter Bar](/images/2023/10/clifnutbar.webp)
 
 ## Is Clif Nut Bar healthy?
 
@@ -65,7 +65,7 @@ Despite its high caloric content, Clif Nut Butter Bar comes in a compact 13.5 cm
 
 The wrapper rips open easily, so eating the bar while hiking, running, or cycling shouldn't be an issue.
 
-![Clif Nut Butter Bar package](https://runivore.com/wp-content/uploads/2023/10/clifnutpckage-scaled.jpg)
+![Clif Nut Butter Bar package](/images/2023/10/clifnutpckage-scaled.webp)
 
 ## Conclusion - when should you eat Clif Nut Butter Bar?
 

@@ -7,7 +7,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2020/11/5runningstories.png","alt":"Five Little Running Stories"}
+heroImage: {"src":"/images/2020/11/5runningstories.webp","alt":"Five Little Running Stories"}
 legacy: {"wpId":213032,"wpUrl":"https://runivore.com/five-little-running-stories/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

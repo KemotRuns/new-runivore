@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "gel"
 tags: ["Beta Fuel","energy gels","fueling","marathon","marathon fueling","race fuel","runivore","running","Science in Sport","SiS","SiS Beta Fuel Gel","sports nutrition"]
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/02/image.png","alt":"SiS Review: Beta Fuel Gel, Arms Race to Pack in as Many Carbs as Possible"}
+heroImage: {"src":"/images/2023/02/image.webp","alt":"SiS Review: Beta Fuel Gel, Arms Race to Pack in as Many Carbs as Possible"}
 legacy: {"wpId":217591,"wpUrl":"https://runivore.com/review-energygel-sis-betafuelgel/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -43,17 +43,17 @@ Here are several points underscored on the product page:
 -   A ratio of 1:0.8 enhances total exogenous carbohydrate oxidation by 17% compared with a 2:1 ratio. In layperson terms, it's the human body's ability to process ingested carbohydrates.
 -   Based on its research, SiS claims that athletes can process up to 120 g of carbohydrates via SiS Beta Fuel Gel per hour with less stomach stress.
 
-![Photo for SiS](https://runivore.com/wp-content/uploads/2023/02/betafuelgel-300x300.png)
+![Photo for SiS](/images/2023/02/betafuelgel-300x300.webp)
 
 ## What are the ingredients of SiS Beta Fuel Gel?
 
 I wasn't joking when I said super gel. At 60 ml, SiS Beta Fuel Gel provides 158 calories and 40 g of carbohydrates, of which 19 g are from sugar. For reference, a [GU energy gel is typically around 30 ml](/review-best-tasting-energy-gels-gu-hammer/) and contains 100 calories and 20-25 g of carbohydrates.
 
-![Photo for SiS](https://runivore.com/wp-content/uploads/2023/02/factsbeta.png)
+![Photo for SiS](/images/2023/02/factsbeta.webp)
 
 Water, maltodextrin from maize, and fructose are the three main ingredients. Certainly, not a natural gel.
 
-![Photo for SiS](https://runivore.com/wp-content/uploads/2023/02/ingredientbeta.png)
+![Photo for SiS](/images/2023/02/ingredientbeta.webp)
 
 ## What are the taste and consistency of SiS Beta Fuel Gel?
 
@@ -69,7 +69,7 @@ The package design is stylish and feels premium. However, I believe the material
 
 When your body is pushed to the limits, it's best to avoid any annoyance, no matter how minor.
 
-![SiS Beta Fuel Gel](https://runivore.com/wp-content/uploads/2023/02/betapackage-1024x768.jpg)
+![SiS Beta Fuel Gel](/images/2023/02/betapackage-1024x768.webp)
 
 ## Performance
 

@@ -7,7 +7,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/11/superpower-1.png","alt":"Running Inspiration: The Superpower of Mountain Running"}
+heroImage: {"src":"/images/2022/11/superpower-1.webp","alt":"Running Inspiration: The Superpower of Mountain Running"}
 legacy: {"wpId":215134,"wpUrl":"https://runivore.com/mountainrunning/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

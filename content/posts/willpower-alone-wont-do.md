@@ -7,7 +7,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/10/willpower.png","alt":"Running Inspiration: Willpower Alone Won't Do"}
+heroImage: {"src":"/images/2022/10/willpower.webp","alt":"Running Inspiration: Willpower Alone Won't Do"}
 legacy: {"wpId":215042,"wpUrl":"https://runivore.com/willpower-alone-wont-do/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

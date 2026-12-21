@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "gel"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/07/HoneyAction-Honey-Gel-That-Doesnt-Taste-Like-Honey.jpg","alt":"HoneyAction Review – Honey Energy Gel That Doesn't Taste Like Honey"}
+heroImage: {"src":"/images/2023/07/HoneyAction-Honey-Gel-That-Doesnt-Taste-Like-Honey.webp","alt":"HoneyAction Review – Honey Energy Gel That Doesn't Taste Like Honey"}
 legacy: {"wpId":220651,"wpUrl":"https://runivore.com/review-energy-gel-honeyaction/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -19,7 +19,7 @@ Honey is a [popular energy gel alternative](/energy-gel-alternatives/). Runivore
 
 ## What are the ingredients and nutrition facts of HoneyAction?
 
-![HoneyAction nutrition facts](https://runivore.com/wp-content/uploads/2023/07/honeyactionnutrition.png)
+![HoneyAction nutrition facts](/images/2023/07/honeyactionnutrition.webp)
 
 _Source: company website_
 
@@ -49,7 +49,7 @@ Honey is 80% sugar (mainly glucose and fructose), about 18% water, and 2% micron
 
 Honey (domestic), maltodextrin, refined honey, royal jelly extract powder, burnt honey, propolis extract/citric acid, sodium citrate, magnesium chloride, flavoring, vitamin C, niacin, vitamin E, calcium pantothenate, vitamin B2, vitamin B1, vitamin B6, vitamin A, folic acid, vitamin D, vitamin B12.
 
-![HoneyAction ingredients](https://runivore.com/wp-content/uploads/2023/07/honeyactioningredients.png)
+![HoneyAction ingredients](/images/2023/07/honeyactioningredients.webp)
 
 Source: company website
 
@@ -63,13 +63,13 @@ For those that enjoy honey, HoneyAction may leave you disappointed. The flavor r
 
 ## How's the packaging of HoneyAction energy gel?
 
-![HoneyAction opened sachet](https://runivore.com/wp-content/uploads/2023/07/honeyactionrip-scaled.jpg)
+![HoneyAction opened sachet](/images/2023/07/honeyactionrip-scaled.webp)
 
 Despite the below-average calorie count, HoneyAction comes in a big sachet at 13.5 cm x 6.5 cm. It's long, but the packaging is not bulky, so it should fit in most running belts and hydration packs.
 
 The sachet is easy to rip open, creating just the right opening size for smooth consumption. It is also designed to keep the ripped-off tip attached to the sachet—no more tiny pieces of litter.
 
-![HoneyAction sachet](https://runivore.com/wp-content/uploads/2023/07/honeyactionsachet-scaled.jpg)
+![HoneyAction sachet](/images/2023/07/honeyactionsachet-scaled.webp)
 
 ## Does HoneyAction work?
 
