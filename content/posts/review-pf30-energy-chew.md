@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "chew"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/05/PF-30-Energy-Chew-Simple-Fuel-with-Great-Carb-to-Weight-Ratio.jpg","alt":"PF 30 Energy Chew Review: Simple Fuel with Great Carb-to-Weight Ratio"}
+heroImage: {"src":"/images/2023/05/PF-30-Energy-Chew-Simple-Fuel-with-Great-Carb-to-Weight-Ratio.webp","alt":"PF 30 Energy Chew Review: Simple Fuel with Great Carb-to-Weight Ratio"}
 legacy: {"wpId":219052,"wpUrl":"https://runivore.com/review-pf30-energy-chew/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -35,7 +35,7 @@ Feel free to check out our coverage on energy chews if the "gummy" format is you
 3.  (The chews) are designed to be used along our [Precision Hydration](/trailultramarathon-energy-gel-precision-fuel-hydration/) range," says the brand, and hence no electrolytes are included.
 4.  "So good, you'll be lucky to have any left for race day." The brand is implying that the chews are so tasty that you would want to eat them every day. Personally, I'm not so sure.
 
-![Photo for PF 30 Energy Chew](https://runivore.com/wp-content/uploads/2023/05/PF30chew.png)
+![Photo for PF 30 Energy Chew](/images/2023/05/PF30chew.webp)
 
 ## What are the ingredients and nutritional facts of PF 30 Chew?
 
@@ -45,9 +45,9 @@ Most products specify the types of sugar used, such as maltodextrin, cane syrup,
 
 Just like what the title said, simple with lots of carbohydrates.
 
- ![PF 30 Energy Chew nutrition facts](https://runivore.com/wp-content/uploads/2023/05/PF30chewnutrition.png)
+ ![PF 30 Energy Chew nutrition facts](/images/2023/05/PF30chewnutrition.webp)
 
-![PF 30 Energy Chew ingredients](https://runivore.com/wp-content/uploads/2023/05/PF30chewingredients.png)
+![PF 30 Energy Chew ingredients](/images/2023/05/PF30chewingredients.webp)
 
 ## What are the taste and consistency of PF 30 Chew?
 
@@ -63,7 +63,7 @@ The packaging of PF 30 Chew is compact enough to fit in any running shorts pocke
 
 The packaging is entirely recyclable, says the sports nutrition manufacturer.
 
-![PF 30 Energy Chew package](https://runivore.com/wp-content/uploads/2023/05/PF30chewpackage-225x300.jpg)
+![PF 30 Energy Chew package](/images/2023/05/PF30chewpackage-225x300.webp)
 
 ## How did PF 30 Chew perform?
 

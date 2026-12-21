@@ -8,7 +8,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/09/4-Most-Beautiful-Smiles-of-Running-Hint-No-Selfies-Involved.jpg","alt":"Running Inspiration: 4 Most Beautiful Smiles of Running (Hint: No Selfies Involved)"}
+heroImage: {"src":"/images/2023/09/4-Most-Beautiful-Smiles-of-Running-Hint-No-Selfies-Involved.webp","alt":"Running Inspiration: 4 Most Beautiful Smiles of Running (Hint: No Selfies Involved)"}
 legacy: {"wpId":221283,"wpUrl":"https://runivore.com/running-inspiration-smiles/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "bar"
 tags: ["clif","cllf bar","energy bars","luna bar lemonzest","luna bars","runivore","running","sports fuel","sports nutrition"]
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/02/Luna-Bar-LemonZest-Very-Tasty-but-Borderline-Candy-bar.jpg","alt":"Runivore Luna Bar review"}
+heroImage: {"src":"/images/2023/02/Luna-Bar-LemonZest-Very-Tasty-but-Borderline-Candy-bar.webp","alt":"Runivore Luna Bar review"}
 legacy: {"wpId":217563,"wpUrl":"https://runivore.com/review-energybar-lunabar-lemonszest/","redirectsFrom":["/energybar-lunabar-lemonszest/","/products/luna-bar-lemonzest/","/review-lunabar-lemonszest/"]}
 seo: {"title":null,"noindex":false}
 ---
@@ -43,11 +43,11 @@ Here are the ingredients list and nutritional facts of Luna Bar LemonZest.
 
 At 48 g per bar, the energy bar provides 190 calories, 8 g of protein, 6 g of fat, and 28 g of carbohydrates, of which 9 g are from added sugar. Other nutrients include 3 g of [dietary fiber](https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/fiber/art-20043983), iron, potassium, vitamin E, phosphorus, and magnesium.
 
-![Luna Bar nutrition facts](https://runivore.com/wp-content/uploads/2023/02/lemonzestnutri.png)
+![Luna Bar nutrition facts](/images/2023/02/lemonzestnutri.webp)
 
 The list is long but includes many ingredients from organic sources. With so many vegetable oils and syrups, I'm pleasantly surprised that the bar only contains 9 g of total sugar and 3 g of saturated fat, both on par with Larabar, [an option with much simpler ingredients.](/review-energy-bar-larabar-peanutbutter-chocolatechip/)
 
-![Luna Bar ingredients](https://runivore.com/wp-content/uploads/2023/02/lemoningred.png)
+![Luna Bar ingredients](/images/2023/02/lemoningred.webp)
 
 #### What are the taste and consistency of Luna Bars?
 
@@ -65,7 +65,7 @@ Besides long outdoor adventures, as mentioned above, Luna Bars can obviously ser
 
 As an energy fuel for pre- and mid-exercise or a quick recovery snack post-workout, they're good options.
 
-![Photo for Luna Bar](https://runivore.com/wp-content/uploads/2023/02/LUNABAR-300x300.jpg)
+![Photo for Luna Bar](/images/2023/02/LUNABAR-300x300.webp)
 
 #### Conclusion
 

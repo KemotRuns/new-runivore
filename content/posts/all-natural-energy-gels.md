@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "gel"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/07/allnatural-gel.png","alt":"Fuel From Real Foods - 5 All-Natural Energy Gels We've Tried and Liked"}
+heroImage: {"src":"/images/2022/07/allnatural-gel.webp","alt":"Fuel From Real Foods - 5 All-Natural Energy Gels We've Tried and Liked"}
 legacy: {"wpId":214380,"wpUrl":"https://runivore.com/all-natural-energy-gels/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -35,7 +35,7 @@ That being said, [Spring Energy](https://www.amazon.com/s?k=Spring+Energy&_encod
 
 Simply put: We can eat quite a few of them without getting sweetness fatigue, and they provide what the body needs.
 
-#### ![Honey Stinger energy gel](https://runivore.com/wp-content/uploads/2023/01/Package_Gel_Gold-BV001_Caddy-24Pk-Stack_1024x1024-300x300.webp)
+#### ![Honey Stinger energy gel](/images/2023/01/Package_Gel_Gold-BV001_Caddy-24Pk-Stack_1024x1024-300x300.webp)
 
 #### Honey Stinger - Go organic
 
@@ -57,7 +57,7 @@ The packaging is a slightly bigger version of what we're used to with GU, but it
 
 Here's a full review of [Huma Orginal and Huma Plus energy gels.](/review-huma-all-natural-energy-gels/)
 
-![Maple7 energy gel](https://runivore.com/wp-content/uploads/2023/02/Screen-Shot-2023-02-03-at-11.36.13-AM-300x231.png)
+![Maple7 energy gel](/images/2023/02/Screen-Shot-2023-02-03-at-11.36.13-AM-300x231.webp)
 
 #### Maple7 – Every bite is positive energy
 
@@ -67,7 +67,7 @@ Maple syrup is 67% sugar (primarily sucrose), 33% water, and has a diverse micro
 
 When it comes to natural and sustainability, it doesn't get any better than 100% maple syrup. And as an endurance fuel, it's an excellent option.
 
-#### ![Veloforte energy gels](https://runivore.com/wp-content/uploads/2023/02/Screen-Shot-2023-02-03-at-11.38.03-AM-300x217.png)
+#### ![Veloforte energy gels](/images/2023/02/Screen-Shot-2023-02-03-at-11.38.03-AM-300x217.webp)
 
 #### Veloforte – Exotic fruits and spices
 

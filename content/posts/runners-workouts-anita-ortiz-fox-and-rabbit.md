@@ -7,7 +7,7 @@ primaryTopic: "interviews"
 contentType: "interview"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2017/06/anitaphoto.jpeg","alt":"Runners & Workouts — Anita Ortiz: Fox and Rabbit"}
+heroImage: {"src":"/images/2017/06/anitaphoto.webp","alt":"Runners & Workouts — Anita Ortiz: Fox and Rabbit"}
 legacy: {"wpId":149032,"wpUrl":"https://runivore.com/runners-workouts-anita-ortiz-fox-and-rabbit/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -28,4 +28,4 @@ I guess you can make it as hard as you want. I'm always about to barf at the top
 
 (This workout out will work for any loop course)
 
-![anitaphoto Optimized](https://runivore.com/wp-content/uploads/2017/06/anitaphoto_Optimized.jpg)
+![anitaphoto Optimized](/images/2017/06/anitaphoto_Optimized.webp)

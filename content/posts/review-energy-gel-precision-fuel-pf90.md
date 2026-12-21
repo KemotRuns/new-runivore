@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "gel"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/01/Precision-Fuel-90-Gel-A-Jumbo-Convenient-and-Palatable-Gel.jpg","alt":"Precision Fuel 90 Gel Review - A Jumbo, Convenient, and Very Palatable Race Energy Gel"}
+heroImage: {"src":"/images/2023/01/Precision-Fuel-90-Gel-A-Jumbo-Convenient-and-Palatable-Gel.webp","alt":"Precision Fuel 90 Gel Review - A Jumbo, Convenient, and Very Palatable Race Energy Gel"}
 legacy: {"wpId":216909,"wpUrl":"https://runivore.com/review-energy-gel-precision-fuel-pf90/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -35,7 +35,7 @@ The brand's portfolio also includes the [PF 30 Gel](https://www.precisionhydrati
 
 At 153 g, the PF 90 Gel delivers 360 calories, 90 g of carbohydrates, and minimal amounts of protein and fats. It contains no electrolytes and other micro-nutrients. The gel's only purpose is to help you refuel carbohydrates.
 
-![Precision Fuel 90 Gel nutrition facts](https://runivore.com/wp-content/uploads/2023/01/PFnutrition.png)
+![Precision Fuel 90 Gel nutrition facts](/images/2023/01/PFnutrition.webp)
 
 ## What are the ingredients of Precision Fuel 90 Gel?
 
@@ -64,7 +64,7 @@ A reusable [Bite Valve](https://www.precisionhydration.com/products/bite-valve/)
 
 A resealable pouch is a stomach-friendly way to take in more carbohydrates by "micro-dosing." Take smaller sips frequently instead of having to gulp down a whole energy gel (usually 30 g) once you've torn one open. 
 
-![Precision Fuel 90 Gel](https://runivore.com/wp-content/uploads/2023/01/IMAG0207-225x300.jpg)
+![Precision Fuel 90 Gel](/images/2023/01/IMAG0207-225x300.webp)
 
 ## Does Precision Fuel 90 Gel work?
 

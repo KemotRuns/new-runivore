@@ -7,7 +7,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "other"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2015/11/kenmoriyasu.jpg","alt":"Silver Falls 50km Report - Overweight to Ultrarunner in 15 months"}
+heroImage: {"src":"/images/2015/11/kenmoriyasu.webp","alt":"Silver Falls 50km Report - Overweight to Ultrarunner in 15 months"}
 legacy: {"wpId":2148,"wpUrl":"https://runivore.com/silver-falls-50km-report-overweight-to-ultrarunner-in-15-months/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "other"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/11/Whats-Inside-Energy-Gels-11.jpg","alt":"Honey stinger seed nut energy bar"}
+heroImage: {"src":"/images/2022/11/Whats-Inside-Energy-Gels-11.webp","alt":"Honey stinger seed nut energy bar"}
 legacy: {"wpId":215204,"wpUrl":"https://runivore.com/review-honeystinger-seed-nut-energybar/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -45,11 +45,11 @@ For your reference, you can review the detailed nutrition labels of the two bars
 
 ##### Honey Stinger Peanut Sunflower Seed Nut + Seed Bar Nutrition info
 
-![Photo for Honey Stinger Seed and Nut Bar](https://runivore.com/wp-content/uploads/2023/06/honeystingerseednut.jpg)
+![Photo for Honey Stinger Seed and Nut Bar](/images/2023/06/honeystingerseednut.webp)
 
 ##### Honey Stinger Almond Pumpkin Seed Nut + Seed Ingredients and Nutritional Info:
 
-![Honey Stinger Seed and Nut Bar nutrition facts](https://runivore.com/wp-content/uploads/2023/01/Honey-Stinger-Almond-Pumpkin-Seed-nut-nutrition.webp)
+![Honey Stinger Seed and Nut Bar nutrition facts](/images/2023/01/Honey-Stinger-Almond-Pumpkin-Seed-nut-nutrition.webp)
 
 #### Conclusion
 

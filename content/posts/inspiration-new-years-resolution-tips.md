@@ -8,7 +8,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/01/New-Years-Resolution-Tips-Make-2023-Meaningful.jpg","alt":"Runivore new year's resolution tips"}
+heroImage: {"src":"/images/2023/01/New-Years-Resolution-Tips-Make-2023-Meaningful.webp","alt":"Runivore new year's resolution tips"}
 legacy: {"wpId":216588,"wpUrl":"https://runivore.com/inspiration-new-years-resolution-tips/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

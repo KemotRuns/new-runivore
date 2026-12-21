@@ -7,7 +7,7 @@ primaryTopic: "races"
 contentType: "guide"
 productType: null
 tags: ["400m track","Best tracks in Taipei","running in Taipei","Running in Taiwan","track and field"]
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2025/10/C543B048-21B3-48C8-BECB-76FF3B68693D.jpg","alt":"The Best Running Tracks in Taipei"}
+heroImage: {"src":"/images/2025/10/C543B048-21B3-48C8-BECB-76FF3B68693D.webp","alt":"The Best Running Tracks in Taipei"}
 legacy: {"wpId":222524,"wpUrl":"https://runivore.com/best-running-tracks-taipei/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

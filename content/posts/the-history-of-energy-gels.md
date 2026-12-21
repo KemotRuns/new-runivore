@@ -7,7 +7,7 @@ primaryTopic: "nutrition"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/07/history-of-energy-gels.png","alt":"History of energy gels"}
+heroImage: {"src":"/images/2022/07/history-of-energy-gels.webp","alt":"History of energy gels"}
 legacy: {"wpId":214201,"wpUrl":"https://runivore.com/the-history-of-energy-gels/","redirectsFrom":["/the-history-of-energy-gels-/"]}
 seo: {"title":null,"noindex":false}
 ---
@@ -50,7 +50,7 @@ The product became popular in South Africa and later introduced to the European 
 
 Based on the evidence available to us, we have to conclude that SQUEEZY can claim the title of the first commercially available energy gel. Here's their 1987 product packaging:
 
-![Squeezy original packaging energy gel](https://runivore.com/wp-content/uploads/2022/07/SQUEEZY-ENERGY-GEL-BOX-1987-300x300.jpeg)
+![Squeezy original packaging energy gel](/images/2022/07/SQUEEZY-ENERGY-GEL-BOX-1987-300x300.webp)
 
 GU can claim the first in the US title and perhaps the World's First Major Distributor.
 

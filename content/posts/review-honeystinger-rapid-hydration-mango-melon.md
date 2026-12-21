@@ -7,7 +7,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "other"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/11/Whats-Inside-Energy-Gels-13.jpg","alt":"Honey Stinger Rapid Hydration Review of Mango Melon Flavor"}
+heroImage: {"src":"/images/2022/11/Whats-Inside-Energy-Gels-13.webp","alt":"Honey Stinger Rapid Hydration Review of Mango Melon Flavor"}
 legacy: {"wpId":215252,"wpUrl":"https://runivore.com/review-honeystinger-rapid-hydration-mango-melon/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -53,7 +53,7 @@ Thumbs up to Honey Stinger for keeping the ingredient list short. Here is the la
 
 ##### Honey Stinger Rapid Hydration Mango Melon Nutrition info:
 
-![Honey Stinger Rapid Hydration Mango Melon mix](https://runivore.com/wp-content/uploads/2022/11/Honey-Stinger-Rapid-Hydration-Mango-Melon-mix.jpg)
+![Honey Stinger Rapid Hydration Mango Melon mix](/images/2022/11/Honey-Stinger-Rapid-Hydration-Mango-Melon-mix.webp)
 
 #### Conclusion
 

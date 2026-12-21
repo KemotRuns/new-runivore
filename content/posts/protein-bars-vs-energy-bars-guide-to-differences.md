@@ -8,7 +8,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/06/EnergyBars-vs-ProteinBars.jpg","alt":"Energy Bars vs Protein Bars cover image for blog post with boxing gloves showing the conflict"}
+heroImage: {"src":"/images/2023/06/EnergyBars-vs-ProteinBars.webp","alt":"Energy Bars vs Protein Bars cover image for blog post with boxing gloves showing the conflict"}
 legacy: {"wpId":219941,"wpUrl":"https://runivore.com/protein-bars-vs-energy-bars-guide-to-differences/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

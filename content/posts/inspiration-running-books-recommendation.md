@@ -8,7 +8,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/04/5-Books-About-Running-Definitely-Worth-a-Read.jpg","alt":"Running Inspiration: 5 Books on Running Definitely Worth a Read"}
+heroImage: {"src":"/images/2023/04/5-Books-About-Running-Definitely-Worth-a-Read.webp","alt":"Running Inspiration: 5 Books on Running Definitely Worth a Read"}
 legacy: {"wpId":218778,"wpUrl":"https://runivore.com/inspiration-running-books-recommendation/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

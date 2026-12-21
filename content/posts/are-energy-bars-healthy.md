@@ -8,7 +8,7 @@ primaryTopic: "nutrition"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/07/32GI-Sports-Chews-Review-by-Runivore-5.jpg","alt":"scientist in labcoat next to energy bars with title - Are energy bars healthy"}
+heroImage: {"src":"/images/2023/07/32GI-Sports-Chews-Review-by-Runivore-5.webp","alt":"scientist in labcoat next to energy bars with title - Are energy bars healthy"}
 legacy: {"wpId":220316,"wpUrl":"https://runivore.com/are-energy-bars-healthy/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -31,7 +31,7 @@ The healthiness of an energy bar largely depends on its ingredients. Bars made p
 
 It's also important to consider your dietary needs and activity level. Athletes or those engaging in endurance activities may benefit from bars with more protein and carbohydrates. For those using bars as a snack, it's recommended to choose bars with less than [3 grams of saturated fat, at least 4 grams of fiber](https://www.webmd.com/diet/features/nutrition-bars-healthy-hype), and between 150 to 200 calories.
 
-![family taking food off a table filled with wholesome types of foods.](https://runivore.com/wp-content/uploads/2023/07/32GI-Sports-Chews-Review-by-Runivore-6-1024x576.jpg)
+![family taking food off a table filled with wholesome types of foods.](/images/2023/07/32GI-Sports-Chews-Review-by-Runivore-6-1024x576.webp)
 
 ## Energy Bars vs Whole Foods
 

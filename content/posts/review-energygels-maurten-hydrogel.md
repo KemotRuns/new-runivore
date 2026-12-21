@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "drink"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/12/Eating-6-Maurten-Hydrogel-for-a-Marathon.jpg","alt":"Maurten Hydrogel Review – Eating 6 Energy Gels for a Marathon"}
+heroImage: {"src":"/images/2022/12/Eating-6-Maurten-Hydrogel-for-a-Marathon.webp","alt":"Maurten Hydrogel Review – Eating 6 Energy Gels for a Marathon"}
 legacy: {"wpId":216435,"wpUrl":"https://runivore.com/review-energygels-maurten-hydrogel/","redirectsFrom":["/review-what-is-hydrogel-the-no-nonsense-energy-gel/","/review-what-is-maurten-hydrogel-the-no-nonsense-energy-gel/"]}
 seo: {"title":null,"noindex":false}
 ---
@@ -50,7 +50,7 @@ Some would call that smart. Internally, I thought I was perhaps mentally weak.
 
 I took the third gel shortly after I crossed the half-marathon timing mat. I didn't feel a notable surge, but at no point was I low on energy either. Maurten Hydrogels sustained my energy level.
 
-![marathon runner](https://runivore.com/wp-content/uploads/2022/12/S__7578131-682x1024.jpg)
+![marathon runner](/images/2022/12/S__7578131-682x1024.webp)
 
 #### Through 35km
 
@@ -64,7 +64,7 @@ The energy gels set well. Maurten's mild and neutral taste was still pleasant, b
 
 More spectators came out to cheer us on for the last 3km, lifting my spirits. I picked up the pace, which showed that I had more to give and was likely too kind to myself.
 
-![Maurten Hydrogel energy gel](https://runivore.com/wp-content/uploads/2022/12/maruten-132x300.jpg)
+![Maurten Hydrogel energy gel](/images/2022/12/maruten-132x300.webp)
 
 #### **Some takeaways:**
 

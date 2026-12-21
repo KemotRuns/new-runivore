@@ -7,7 +7,7 @@ primaryTopic: "nutrition"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/08/fuelingguide.png","alt":"The Complete Guide to Fueling (Daily Nutrition, Recovery, Energy Gel Strategy)"}
+heroImage: {"src":"/images/2022/08/fuelingguide.webp","alt":"The Complete Guide to Fueling (Daily Nutrition, Recovery, Energy Gel Strategy)"}
 legacy: {"wpId":214578,"wpUrl":"https://runivore.com/the-complete-guide-for-fueling-daily-nutrition-recovery-energy-gel-strategy/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

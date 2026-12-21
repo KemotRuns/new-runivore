@@ -7,7 +7,7 @@ primaryTopic: "nutrition"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/07/whatisenergygel.png","alt":"What's an Energy Gel? The Gooey Elixir that Endurance Athletes Can't Live Without"}
+heroImage: {"src":"/images/2022/07/whatisenergygel.webp","alt":"What's an Energy Gel? The Gooey Elixir that Endurance Athletes Can't Live Without"}
 legacy: {"wpId":214257,"wpUrl":"https://runivore.com/whats-an-energy-gel/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

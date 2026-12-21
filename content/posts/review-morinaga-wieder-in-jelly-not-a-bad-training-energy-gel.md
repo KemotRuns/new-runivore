@@ -7,7 +7,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "gel"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/08/morinaga.png","alt":"Review: Morinaga Wieder In Jelly, Not a Bad Training Energy Gel"}
+heroImage: {"src":"/images/2022/08/morinaga.webp","alt":"Review: Morinaga Wieder In Jelly, Not a Bad Training Energy Gel"}
 legacy: {"wpId":214598,"wpUrl":"https://runivore.com/review-morinaga-wieder-in-jelly-not-a-bad-training-energy-gel/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -128,7 +128,7 @@ In my experience, the more crap a manufacturer puts in an energy gel, the worse 
 
 _A side note:_ the company recommends keeping it in the fridge and eating it chilled (hard to pull off in the middle of a workout, lol).
 
-![Photo for Morinaga Wieder In Jelly](https://runivore.com/wp-content/uploads/2022/08/6156FO8BHnL._SL1500_-200x300.jpg)  
+![Photo for Morinaga Wieder In Jelly](/images/2022/08/6156FO8BHnL._SL1500_-200x300.webp)  
 
 #### Packaging
 

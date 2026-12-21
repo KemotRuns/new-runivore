@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "gel"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/08/32gi.png","alt":"Review: 32GI Energy Gel, One-Hand Snap Convenience"}
+heroImage: {"src":"/images/2022/08/32gi.webp","alt":"Review: 32GI Energy Gel, One-Hand Snap Convenience"}
 legacy: {"wpId":214437,"wpUrl":"https://runivore.com/review-32gi-energy-gel/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -23,7 +23,7 @@ So for this review, I tried both 32GI's energy gels and energy chews to provide 
 
 ### but in a revolutionary package
 
-#### ![32GI Gel - snap quick release packaging](https://runivore.com/wp-content/uploads/2023/02/Screen-Shot-2023-02-03-at-10.52.32-AM.png)
+#### ![32GI Gel - snap quick release packaging](/images/2023/02/Screen-Shot-2023-02-03-at-10.52.32-AM.webp)
 
 #### Ingredients, nutritional facts, and taste
 
@@ -63,7 +63,7 @@ What truly won me over is the aforementioned packaging design. The flat packet f
 
 ### 32GI Sports Chews – steady energy, steady effort (maybe)
 
-![32GI - Sports Chews ](https://runivore.com/wp-content/uploads/2023/02/Screen-Shot-2023-02-03-at-10.55.21-AM-1024x729.png)
+![32GI - Sports Chews ](/images/2023/02/Screen-Shot-2023-02-03-at-10.55.21-AM-1024x729.webp)
 
 #### Marketing claims
 

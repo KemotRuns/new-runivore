@@ -8,7 +8,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: ["lessons from marathon training","marathon","marathon build-up","marathon training","race fuel","runivore","sports nutrition"]
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/03/Inspiration.jpg","alt":"Marathon training tips."}
+heroImage: {"src":"/images/2023/03/Inspiration.webp","alt":"Marathon training tips."}
 legacy: {"wpId":218043,"wpUrl":"https://runivore.com/inspiration-marathon-training-lessons/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -45,7 +45,7 @@ Currently, I'm also training to run a mile. Never time-trialed a miler before, b
 
 **Caution!** Do not add too many new things simultaneously. You'll only overwhelm yourself.
 
-![](https://runivore.com/wp-content/uploads/2023/03/DATAx1_3-1-1-683x1024.jpg)
+![](/images/2023/03/DATAx1_3-1-1-683x1024.webp)
 
 #### Pre-hab routine
 
@@ -67,7 +67,7 @@ At my age, I can't go all out for both, so Taipei City became more of a long-dis
 
 To be honest, I was slightly disappointed with my result for Taipei City, but not forcing the issue in December ended up being a smart move and allowed me to run a personal best at Osaka.
 
-![](https://runivore.com/wp-content/uploads/2023/03/270011815_117343210791894_8450377855074121667_n-577x1024.jpg)
+![](/images/2023/03/270011815_117343210791894_8450377855074121667_n-577x1024.webp)
 
 #### Fuel well, run well
 

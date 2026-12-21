@@ -8,7 +8,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/05/Pros-and-Cons-of-Running-a-PB-at-a-Destination-Marathon.jpg","alt":"Running Inspiration: Pros and Cons of Running a PB at a Destination Marathon"}
+heroImage: {"src":"/images/2023/05/Pros-and-Cons-of-Running-a-PB-at-a-Destination-Marathon.webp","alt":"Running Inspiration: Pros and Cons of Running a PB at a Destination Marathon"}
 legacy: {"wpId":219021,"wpUrl":"https://runivore.com/inspiration-pros-cons-destination-marathon/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

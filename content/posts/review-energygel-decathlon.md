@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "gel"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/11/decathlongel.png","alt":"Runivore review of Decathlon Energy Gel."}
+heroImage: {"src":"/images/2022/11/decathlongel.webp","alt":"Runivore review of Decathlon Energy Gel."}
 legacy: {"wpId":215226,"wpUrl":"https://runivore.com/review-energygel-decathlon/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -61,7 +61,7 @@ I'm seeing more energy gels incorporate a non-detachable design to prevent creat
 
 Decathlon only sells the gel in a box of four. Hence, nutritional information is printed only on the outer box and not on the gel sachet.
 
-![Runivore Decathlon Energy Gel review. ](https://runivore.com/wp-content/uploads/2022/11/IMAG0181-225x300.jpg)
+![Runivore Decathlon Energy Gel review. ](/images/2022/11/IMAG0181-225x300.webp)
 
 #### What are the taste and consistency of Decathlon Energy Gel?
 

@@ -7,7 +7,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2018/07/wake.png","alt":"Inspirational Wake"}
+heroImage: {"src":"/images/2018/07/wake.webp","alt":"Inspirational Wake"}
 legacy: {"wpId":208909,"wpUrl":"https://runivore.com/inspirational-wake/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

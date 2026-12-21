@@ -7,7 +7,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/10/Brown-Illustrated-Healthy-Food-Presentation-1.jpg","alt":"Runners Post Covid Survey"}
+heroImage: {"src":"/images/2022/10/Brown-Illustrated-Healthy-Food-Presentation-1.webp","alt":"Runners Post Covid Survey"}
 legacy: {"wpId":215053,"wpUrl":"https://runivore.com/runner-post-covid-survey/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

@@ -8,7 +8,7 @@ primaryTopic: "nutrition"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2015/07/Thechiafresca-coconut-scaled.jpg","alt":"Electrolyte Rejuvenator - Chia Coconut Fresca"}
+heroImage: {"src":"/images/2015/07/Thechiafresca-coconut-scaled.webp","alt":"Electrolyte Rejuvenator - Chia Coconut Fresca"}
 legacy: {"wpId":1448,"wpUrl":"https://runivore.com/electrolyte-rejuvenator-chia-coconut-fresca/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

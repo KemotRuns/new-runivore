@@ -8,7 +8,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/12/mantra.png","alt":"Runivore on running mantra and why you run."}
+heroImage: {"src":"/images/2022/12/mantra.webp","alt":"Runivore on running mantra and why you run."}
 legacy: {"wpId":215322,"wpUrl":"https://runivore.com/define-your-why-with-running-mantra/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

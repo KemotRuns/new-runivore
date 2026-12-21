@@ -7,12 +7,12 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "other"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/10/Whats-Inside-Energy-Gels-6.jpg","alt":"Spring Energy CanaBerry review"}
+heroImage: {"src":"/images/2022/10/Whats-Inside-Energy-Gels-6.webp","alt":"Spring Energy CanaBerry review"}
 legacy: {"wpId":215057,"wpUrl":"https://runivore.com/review-springenergy-canaberry-realfood/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
 
-As a big fan of [Sage Canaday](https://www.youtube.com/user/Vo2maxProductions) and his "any surface, any distance philosophy", I was super excited to finally pick up some of his favorite running fuel - [Spring Energy](https://myspringenergy.com/) - and give it a try. I picked up a full spectrum of their "gels" (although it says "gel" on the packaging, it really is quite different from your standard gels). In this post I will focus on the [CanaBerry](https://myspringenergy.com/collections/spring-energy-products/products/canaberry?variant=32340176928848) flavor. This specific flavor was designed with input from Sage himself and is the closest comparison to traditional gel products with regards to the carbohydrate content. Some of their other products ([review here](/review-springenergy-speednut-awesomesauce-koffee)) contain a bit more fat and are able to deliver even more calories in little sachets.    Here is what I discovered about Spring Energy CanaBERRY gel while out on a 25km beach [fartlek](https://www.runnersworld.com/uk/training/a36362823/fartlek-run/). ![Beach Fartlek - Spring Energy Review](https://runivore.com/wp-content/uploads/2022/10/Whats-Inside-Energy-Gels-7-1024x576.jpg)
+As a big fan of [Sage Canaday](https://www.youtube.com/user/Vo2maxProductions) and his "any surface, any distance philosophy", I was super excited to finally pick up some of his favorite running fuel - [Spring Energy](https://myspringenergy.com/) - and give it a try. I picked up a full spectrum of their "gels" (although it says "gel" on the packaging, it really is quite different from your standard gels). In this post I will focus on the [CanaBerry](https://myspringenergy.com/collections/spring-energy-products/products/canaberry?variant=32340176928848) flavor. This specific flavor was designed with input from Sage himself and is the closest comparison to traditional gel products with regards to the carbohydrate content. Some of their other products ([review here](/review-springenergy-speednut-awesomesauce-koffee)) contain a bit more fat and are able to deliver even more calories in little sachets.    Here is what I discovered about Spring Energy CanaBERRY gel while out on a 25km beach [fartlek](https://www.runnersworld.com/uk/training/a36362823/fartlek-run/). ![Beach Fartlek - Spring Energy Review](/images/2022/10/Whats-Inside-Energy-Gels-7-1024x576.webp)
 
 #### Marketing claims
 
@@ -60,7 +60,7 @@ If you're not a fan of traditional energy gel gooey consistency, you may want to
 
 #### Packaging - two holes for bib belt attachment and non-discardable top
 
-The packaging of these gels are quite complex. There are two holes that I assume are there so you can hold your gels in a running bib belt (I couldn't find an explanation on their website). There is also another hole which stops from you ripping the top completely off when opening the gel and thereby eliminating the potential to litter while out on the trails. ![Spring Energy Packaging](https://runivore.com/wp-content/uploads/2022/10/Whats-Inside-Energy-Gels-8-1024x576.jpg)  
+The packaging of these gels are quite complex. There are two holes that I assume are there so you can hold your gels in a running bib belt (I couldn't find an explanation on their website). There is also another hole which stops from you ripping the top completely off when opening the gel and thereby eliminating the potential to litter while out on the trails. ![Spring Energy Packaging](/images/2022/10/Whats-Inside-Energy-Gels-8-1024x576.webp)  
 
 #### Performance – steady flow of energy
 

@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "electrolyte"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/11/electrolytegel.png","alt":"32GI Cramp Assalt Electrolyte Gel Review: Less Sugar More Electrolytes"}
+heroImage: {"src":"/images/2022/11/electrolytegel.webp","alt":"32GI Cramp Assalt Electrolyte Gel Review: Less Sugar More Electrolytes"}
 legacy: {"wpId":215185,"wpUrl":"https://runivore.com/review-32gi-cramp-assalt-electrolyte-gel-less-sugar-more-electrolytes/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -58,7 +58,7 @@ According to WebMD, [glutamine](https://www.google.com/search?client=firefox-b-d
 
 Looks like the capsicum annum content comes from cayenne peppers.
 
-![32GI Cramp Assalt Electrolyte Gel ingredients](https://runivore.com/wp-content/uploads/2022/11/ingredient.png)
+![32GI Cramp Assalt Electrolyte Gel ingredients](/images/2022/11/ingredient.webp)
 
 #### Nutritional facts
 
@@ -91,7 +91,7 @@ However, an accident happened this time. I had the gels in the front pocket slot
 
 When carrying the gel, make sure it's kept flat.
 
-![Photo for 32GI Cramp Assalt Electrolyte Gel](https://runivore.com/wp-content/uploads/2022/11/IMAG0179-225x300.jpg)
+![Photo for 32GI Cramp Assalt Electrolyte Gel](/images/2022/11/IMAG0179-225x300.webp)
 
 #### Performance
 

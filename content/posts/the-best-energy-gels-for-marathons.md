@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "gel"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/09/marathon-gel.png","alt":"The Best Energy Gels for Marathons"}
+heroImage: {"src":"/images/2022/09/marathon-gel.webp","alt":"The Best Energy Gels for Marathons"}
 legacy: {"wpId":214747,"wpUrl":"https://runivore.com/the-best-energy-gels-for-marathons/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -37,7 +37,7 @@ To fuel a marathon PB attempt, you might need to eat upwards of six energy gels 
 
 **Here are our favorites for running 42.195km in descending order.**
 
-#### ![Photo for The Best Energy Gels for Marathons](https://runivore.com/wp-content/uploads/2022/07/207-766-200x300.jpg)
+#### ![Photo for The Best Energy Gels for Marathons](/images/2022/07/207-766-200x300.webp)
 
 #### Maurten Gel100 and Caf100 energy gels
 
@@ -49,7 +49,7 @@ Maurten also made its energy gels "more tasteless" instead of adding more flavor
 
 It provides 100 calories and 25 g of carbohydrates per sachet. Ripping open the packaging is easy breezy. It tastes "good" and sits well. It is our top pick. [See full review here.](/review-what-is-maurten-hydrogel-the-no-nonsense-energy-gel/)
 
-![Photo for The Best Energy Gels for Marathons](https://runivore.com/wp-content/uploads/2022/08/hammergel-300x300.png)
+![Photo for The Best Energy Gels for Marathons](/images/2022/08/hammergel-300x300.webp)
 
 #### Hammer Peanut Butter
 
@@ -67,7 +67,7 @@ The magic, perhaps, lies in [honey, which is 80% sugar (mainly glucose and fruct
 
 The taste and consistency of Honey Stinger Gold are obviously honey-like. The flavor is fine, but it's easy to get sweet fatigue from overeating honey (subjective opinion). [See full review here.](/review-honey-stinger-organic-energy-gels-instant-surge/)
 
-![Photo for The Best Energy Gels for Marathons](https://runivore.com/wp-content/uploads/2022/08/beetit2-300x300.png)
+![Photo for The Best Energy Gels for Marathons](/images/2022/08/beetit2-300x300.webp)
 
 #### Beet It Sport Nitrate 400
 

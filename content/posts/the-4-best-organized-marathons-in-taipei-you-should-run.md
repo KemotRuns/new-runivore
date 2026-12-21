@@ -7,7 +7,7 @@ primaryTopic: "races"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2025/10/standardmarathon.jpg","alt":"The 4 Best Organized Marathons in Taipei You Should Run"}
+heroImage: {"src":"/images/2025/10/standardmarathon.webp","alt":"The 4 Best Organized Marathons in Taipei You Should Run"}
 legacy: {"wpId":222563,"wpUrl":"https://runivore.com/the-4-best-organized-marathons-in-taipei-you-should-run/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

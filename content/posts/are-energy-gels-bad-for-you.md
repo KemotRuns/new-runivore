@@ -8,14 +8,14 @@ primaryTopic: "nutrition"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/03/32GI-Sports-Chews-Review-by-Runivore-scaled.jpg","alt":"Cover image for blog post titled are energy gels bad for you"}
+heroImage: {"src":"/images/2023/03/32GI-Sports-Chews-Review-by-Runivore-scaled.webp","alt":"Cover image for blog post titled are energy gels bad for you"}
 legacy: {"wpId":218326,"wpUrl":"https://runivore.com/are-energy-gels-bad-for-you/","redirectsFrom":["/are-energy-gels-bad-for-/"]}
 seo: {"title":null,"noindex":false}
 ---
 
 Over the [last 40 years in competitive sports, energy gels](/the-history-of-energy-gels/) have gained popularity as a convenient and quick source of energy for athletes trying to reach their maximum potential. But the question often arises, "Are energy gels bad for you?" The answer is not as simple as a yes or no. When used wisely and in moderation, energy gels can be a beneficial addition to your fitness routine. 
 
-![Cover image for blog post titled are energy gels bad for you](https://runivore.com/wp-content/uploads/2023/03/32GI-Sports-Chews-Review-by-Runivore-1024x576.jpg)
+![Cover image for blog post titled are energy gels bad for you](/images/2023/03/32GI-Sports-Chews-Review-by-Runivore-1024x576.webp)
 
 In this article, we'll explore the potential drawbacks of consuming energy gels, discuss how to choose the right product for your needs, share tips for safe and effective energy gel consumption, and even suggest some alternatives for fueling your performance. So let's dive in and find out if energy gels are truly friend or foe.
 

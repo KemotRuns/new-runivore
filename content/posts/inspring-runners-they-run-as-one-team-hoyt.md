@@ -7,7 +7,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2017/06/team-hoyt-pure.png","alt":"Team Hoyt Inspirational Runners"}
+heroImage: {"src":"/images/2017/06/team-hoyt-pure.webp","alt":"Team Hoyt Inspirational Runners"}
 legacy: {"wpId":156152,"wpUrl":"https://runivore.com/inspring-runners-they-run-as-one-team-hoyt/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

@@ -8,7 +8,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/04/Enough-is-enough-accumulating-time-wealth.jpg","alt":"Running Inspiration: Enough is Enough and Accumulating Time Wealth"}
+heroImage: {"src":"/images/2023/04/Enough-is-enough-accumulating-time-wealth.webp","alt":"Running Inspiration: Enough is Enough and Accumulating Time Wealth"}
 legacy: {"wpId":218458,"wpUrl":"https://runivore.com/inspiration-time-wealth/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

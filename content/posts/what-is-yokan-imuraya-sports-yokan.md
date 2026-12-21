@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "bar"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/05/Why-Are-Runners-Using-it-as-Race-Fuel.jpg","alt":"What is Yokan? And Why Are Runners Using it as Energy Gel Alternative?"}
+heroImage: {"src":"/images/2023/05/Why-Are-Runners-Using-it-as-Race-Fuel.webp","alt":"What is Yokan? And Why Are Runners Using it as Energy Gel Alternative?"}
 legacy: {"wpId":219244,"wpUrl":"https://runivore.com/what-is-yokan-imuraya-sports-yokan/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -46,7 +46,7 @@ It comes in two sizes - 38 g and 18 g packs. Let's use the smaller version as re
 
 At 18 g, Imuraya Sports Yukan provides 51 calories, 11.9 g of carbohydrates, and modest amounts of four electrolytes. It's not super nutritionally packed but is on par with most energy gels on the market.
 
-![Photo for What is Yokan](https://runivore.com/wp-content/uploads/2023/05/yokan1-512x1024.jpeg)
+![Photo for What is Yokan](/images/2023/05/yokan1-512x1024.webp)
 
 -   Energy: 51 calories
 -   Protein: 0.6 g
@@ -57,7 +57,7 @@ At 18 g, Imuraya Sports Yukan provides 51 calories, 11.9 g of carbohydrates, and
 -   Magnesium: 3 mg
 -   Calcium: 6 mg
 
-![Photo for What is Yokan](https://runivore.com/wp-content/uploads/2023/05/yokan2-512x1024.jpeg)
+![Photo for What is Yokan](/images/2023/05/yokan2-512x1024.webp)
 
 **Ingredients**: maltodextrin, raw adzuki bean (red beans), sugar, [paratinnorth (isomaltulose)](https://en.wikipedia.org/wiki/Isomaltulose), agar, and salt.
 
@@ -73,6 +73,6 @@ Imuraya Sports Yokan is closer to energy chews regarding texture but much less c
 
 The 18 g version is compact at 9 cm x 3.5 cm. You can eat it using just one hand. Simply squeeze down where the "_push_" is to get the yokan to pop out from the top. This unique design takes yokan to the next level as an on-the-go sports nutrition.
 
-![Photo for What is Yokan](https://runivore.com/wp-content/uploads/2023/05/yokanpush-768x1024.jpg) ![Photo for What is Yokan](https://runivore.com/wp-content/uploads/2023/05/yokan3-768x1024.jpg) ![Photo for What is Yokan](https://runivore.com/wp-content/uploads/2023/05/yokaneat-768x1024.jpg)
+![Photo for What is Yokan](/images/2023/05/yokanpush-768x1024.webp) ![Photo for What is Yokan](/images/2023/05/yokan3-768x1024.webp) ![Photo for What is Yokan](/images/2023/05/yokaneat-768x1024.webp)
 
 It's [available on amazon](https://www.amazon.co.jp/-/en/Imuraya-Sports-YO-KAN-Yokan-Pieces/dp/B075NMS94S) if you're interested in learning more and giving it a try.

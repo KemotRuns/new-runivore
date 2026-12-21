@@ -7,14 +7,14 @@ primaryTopic: "interviews"
 contentType: "interview"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2018/08/Screen-Shot-2018-08-28-at-12.25.49-PM.png","alt":"MITCH VANHILLE"}
+heroImage: {"src":"/images/2018/08/Screen-Shot-2018-08-28-at-12.25.49-PM.webp","alt":"MITCH VANHILLE"}
 legacy: {"wpId":209193,"wpUrl":"https://runivore.com/runners-workouts-mitch-vanhille-go-slow-go-fast/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
 
 In this space, we will share the key or favorite workouts of our running friends and provide all the Runivores out there some training tips. Run with a smile, of course, but be ready to take on some pain!! This one comes to us from our Triathlon / Ultra ambassador Mitch Vanhille.
 
-![](https://runivore.com/wp-content/uploads/2018/08/mvanhille.jpg)
+![](/images/2018/08/mvanhille.webp)
 
 While riding on my [indoor](/an-indoor-adventure-how-to-keep-cycling-during-the-summer-heat/) bike trainer in my "pain cave", I ponder what to write for this post. What's the one piece of advice I could give to you? What is that one inspiration?
 

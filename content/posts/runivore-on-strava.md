@@ -7,7 +7,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2017/05/Screen-Shot-2017-05-24-at-3.57.41-PM.png","alt":"Runivore on Strava"}
+heroImage: {"src":"/images/2017/05/Screen-Shot-2017-05-24-at-3.57.41-PM.webp","alt":"Runivore on Strava"}
 legacy: {"wpId":103921,"wpUrl":"https://runivore.com/runivore-on-strava/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

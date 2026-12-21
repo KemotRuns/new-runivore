@@ -7,7 +7,7 @@ primaryTopic: "races"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2025/10/nike.webp","alt":"The Best Running Stores in Taipei"}
+heroImage: {"src":"/images/2025/10/nike.webp","alt":"The Best Running Stores in Taipei"}
 legacy: {"wpId":222541,"wpUrl":"https://runivore.com/the-best-running-stores-in-taipei/","redirectsFrom":["/the-best-running-stores-in-tapei/"]}
 seo: {"title":null,"noindex":false}
 ---

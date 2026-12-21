@@ -7,7 +7,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/09/laterun.png","alt":"That “Got-Off-Work-Late” Run"}
+heroImage: {"src":"/images/2022/09/laterun.webp","alt":"That “Got-Off-Work-Late” Run"}
 legacy: {"wpId":214898,"wpUrl":"https://runivore.com/that-got-off-work-late-run/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

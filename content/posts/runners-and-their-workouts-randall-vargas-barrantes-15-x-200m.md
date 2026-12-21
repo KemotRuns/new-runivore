@@ -7,7 +7,7 @@ primaryTopic: "interviews"
 contentType: "interview"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2017/04/randall.jpg","alt":"Runners & Workouts: Randall Vargas Barrantes – 15 x 200m (for Building Speed)"}
+heroImage: {"src":"/images/2017/04/randall.webp","alt":"Runners & Workouts: Randall Vargas Barrantes – 15 x 200m (for Building Speed)"}
 legacy: {"wpId":4842,"wpUrl":"https://runivore.com/runners-and-their-workouts-randall-vargas-barrantes-15-x-200m/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

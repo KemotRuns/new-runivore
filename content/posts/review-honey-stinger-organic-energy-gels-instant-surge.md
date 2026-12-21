@@ -7,7 +7,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "gel"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/07/honeystinger.png","alt":"Honey Stinger Energy Gel Review by Runivore"}
+heroImage: {"src":"/images/2022/07/honeystinger.webp","alt":"Honey Stinger Energy Gel Review by Runivore"}
 legacy: {"wpId":214342,"wpUrl":"https://runivore.com/review-honey-stinger-organic-energy-gels-instant-surge/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -68,7 +68,7 @@ Honey Stinger Gold specifically underscored its vitamin B complex content in the
 -   Cardiovascular health
 -   Muscle tone
 
-![Photo for Honey Stinger Organic Energy Gels](https://runivore.com/wp-content/uploads/2023/01/PDP_EnergyGel-Gold_NFP_d21dc8a1-83b2-4891-8157-da21667f0c63_1024x1024-300x300.webp)
+![Photo for Honey Stinger Organic Energy Gels](/images/2023/01/PDP_EnergyGel-Gold_NFP_d21dc8a1-83b2-4891-8157-da21667f0c63_1024x1024-300x300.webp)
 
 #### Nutritional facts - loaded with micro-nutrients
 
@@ -100,7 +100,7 @@ I prefer the taste of honey over that of syrupy gels, so it's a nice change of p
 
 Honey Stinger's packaging is compact and fits in most belts, vests, and packs. It's easy to tear open and won't make a mess. Everything makes sense. Simple as that.
 
-![Photo for Honey Stinger Organic Energy Gels](https://runivore.com/wp-content/uploads/2023/01/Package_Gel_Gold-BV001_Caddy-24Pk-Stack_1024x1024-300x300.webp)
+![Photo for Honey Stinger Organic Energy Gels](/images/2023/01/Package_Gel_Gold-BV001_Caddy-24Pk-Stack_1024x1024-300x300.webp)
 
 #### Performance – 30km trail race with 845m elevation
 

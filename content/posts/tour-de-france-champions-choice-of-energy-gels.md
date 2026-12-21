@@ -7,7 +7,7 @@ primaryTopic: "nutrition"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/09/Whats-Inside-Energy-Gels-1.png","alt":"Energy Gels for Tour de France champions"}
+heroImage: {"src":"/images/2022/09/Whats-Inside-Energy-Gels-1.webp","alt":"Energy Gels for Tour de France champions"}
 legacy: {"wpId":214798,"wpUrl":"https://runivore.com/tour-de-france-champions-choice-of-energy-gels/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

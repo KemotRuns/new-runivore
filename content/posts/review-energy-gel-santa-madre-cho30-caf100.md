@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "gel"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/09/Add-a-heading7.jpg","alt":"Santa Madre CHO30 CAF100 Review: Enjoyable Cola Flavor & Caffeine-Packed"}
+heroImage: {"src":"/images/2023/09/Add-a-heading7.webp","alt":"Santa Madre CHO30 CAF100 Review: Enjoyable Cola Flavor & Caffeine-Packed"}
 legacy: {"wpId":221047,"wpUrl":"https://runivore.com/review-energy-gel-santa-madre-cho30-caf100/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -30,19 +30,19 @@ Please allow me to translate in super-duper layperson terms:
 -   The gel has a 1:0.5 glucose-to-fructose ratio. Why doesn't the company just say 2:1 instead...
 -   GLUT1 and GLUT5 are transporters in your body and are responsible for transporting glucose and both glucose and fructose, respectively. 
 
-![Photo for Santa Madre CHO30 CAF100](https://runivore.com/wp-content/uploads/2023/09/santacaf100.png)
+![Photo for Santa Madre CHO30 CAF100](/images/2023/09/santacaf100.webp)
 
 ## What are the ingredients and nutrition facts of the Santa Madre CHO30 CAF100 energy gel?
 
 The energy gel is 55 g or 50 ml per pack. It provides 121 calories, 30 g of carbohydrates, 100 mg of caffeine, and 40 mg of sodium.
 
-![Santa Madre CHO30 CAF100 nutrition facts](https://runivore.com/wp-content/uploads/2023/09/santacaf100facts.png)
+![Santa Madre CHO30 CAF100 nutrition facts](/images/2023/09/santacaf100facts.webp)
 
 ###### Source: company website
 
 The ingredient list is fairly straightforward, with water, "glucose-like" sugars, and fructose as the top items regarding proportion. Everything else is electrolytes, vitamin C, gelling agents, food stabilizers, preservatives, and flavorings. It's a simple, solid energy gel that provides the essentials for endurance performance.
 
-![Santa Madre CHO30 CAF100 ingredients](https://runivore.com/wp-content/uploads/2023/09/santacaf100ingredients.png)
+![Santa Madre CHO30 CAF100 ingredients](/images/2023/09/santacaf100ingredients.webp)
 
 ###### Source: company website
 

@@ -7,7 +7,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2017/06/First-Marathoner.png","alt":"Inspring Runners - THE FIRST MARATHONER: PHEIDIPPIDES"}
+heroImage: {"src":"/images/2017/06/First-Marathoner.webp","alt":"Inspring Runners - THE FIRST MARATHONER: PHEIDIPPIDES"}
 legacy: {"wpId":125906,"wpUrl":"https://runivore.com/inspring-runners-the-first-marathoner-pheidippides/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

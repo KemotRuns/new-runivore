@@ -8,7 +8,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/11/longwalk-2.png","alt":"Running Inspiration: Balance During the Long Walk"}
+heroImage: {"src":"/images/2022/11/longwalk-2.webp","alt":"Running Inspiration: Balance During the Long Walk"}
 legacy: {"wpId":215175,"wpUrl":"https://runivore.com/balance-life-running-work/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

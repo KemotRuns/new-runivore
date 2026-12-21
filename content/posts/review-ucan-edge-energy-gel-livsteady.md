@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "gel"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/01/Whats-Inside-Energy-Gels-16.jpg","alt":"In-depth UCAN Energy Gel review by Runivore"}
+heroImage: {"src":"/images/2023/01/Whats-Inside-Energy-Gels-16.webp","alt":"In-depth UCAN Energy Gel review by Runivore"}
 legacy: {"wpId":216524,"wpUrl":"https://runivore.com/review-ucan-edge-energy-gel-livsteady/","redirectsFrom":["/review-energy-gel-ucan-edge/","/review-u-can-edge-energy-gel-ucan-edge/"]}
 seo: {"title":null,"noindex":false}
 ---
@@ -49,9 +49,9 @@ These gels weigh in at 53 g and offer 70 calories of energy. The key source of e
 
 Aside from LIVSTEADY corn starch, the gels contain additional items that help with shelf life, texture as well as sugar-free sweeteners in the form of Erythritol for the orange flavor and Allulose for the pineapple flavor.
 
-![Orange Flavor UCAN Edge Energy Gel Ingredients and Nutrition Info](https://runivore.com/wp-content/uploads/2023/01/NFP_April22_EdgeOrange.jpeg)
+![Orange Flavor UCAN Edge Energy Gel Ingredients and Nutrition Info](/images/2023/01/NFP_April22_EdgeOrange.webp)
 
-![Pineapple Flavor UCAN Edge Energy Gel Ingredients and Nutrition Info](https://runivore.com/wp-content/uploads/2023/01/NFP_April22_EdgePineapple.jpeg)
+![Pineapple Flavor UCAN Edge Energy Gel Ingredients and Nutrition Info](/images/2023/01/NFP_April22_EdgePineapple.webp)
 
 #### A little more about LIVSTEADY
 

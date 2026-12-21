@@ -7,7 +7,7 @@ primaryTopic: "interviews"
 contentType: "interview"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2017/09/modevlin.jpg","alt":"Runners & Workouts: Mo Devlin- Strength and Power Conditioning"}
+heroImage: {"src":"/images/2017/09/modevlin.webp","alt":"Runners & Workouts: Mo Devlin- Strength and Power Conditioning"}
 legacy: {"wpId":206632,"wpUrl":"https://runivore.com/runners-and-their-workouts-mo-devlin-strength-and-power-conditioning/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

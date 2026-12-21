@@ -7,7 +7,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2018/07/rabbits.png","alt":"Don’t Let Negative Thoughts Breed Like Rabbits"}
+heroImage: {"src":"/images/2018/07/rabbits.webp","alt":"Don’t Let Negative Thoughts Breed Like Rabbits"}
 legacy: {"wpId":208693,"wpUrl":"https://runivore.com/dont-let-negative-thoughts-breed-like-rabbits/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

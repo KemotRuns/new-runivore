@@ -7,14 +7,14 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2017/07/versatilething.png","alt":"Running, My Versatile Thing"}
+heroImage: {"src":"/images/2017/07/versatilething.webp","alt":"Running, My Versatile Thing"}
 legacy: {"wpId":205556,"wpUrl":"https://runivore.com/running-my-versatile-thing/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
 
 Ups and downs, highs and lows...that’s what makes living interesting. When going gets tough, we all need certain activities to help us cope, relax, and distract our minds from the negativity. Some cook, some play video games, some travel. And during good times, we crave for new goals to prevent ourselves from falling into complacency. Some initiate new projects at work, some learn new languages, some enter singing contests.
 
-![](https://runivore.com/wp-content/uploads/2017/07/me-running.jpg)
+![](/images/2017/07/me-running.webp)
 
 We all do some things to unwind and some things for challenges, yet often times it’s one single thing that acts as the solution for both categories.  A friend of mine began guitar lessons as a challenge three years ago, and now playing the guitar has become his comfort hobby in times of boredom, anger, grief, happiness…whatever. It’s his go-to “thing”.
 
@@ -53,4 +53,4 @@ And it’s due to this judgement-free environment that running has developed int
 
 Just chill or bring on some pain. That’s running, my versatile thing.
 
-![](https://runivore.com/wp-content/uploads/2017/07/versatilething.png)
+![](/images/2017/07/versatilething.webp)

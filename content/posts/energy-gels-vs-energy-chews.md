@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "chew"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/11/chews.jpg","alt":"energy Gels versus chews"}
+heroImage: {"src":"/images/2022/11/chews.webp","alt":"energy Gels versus chews"}
 legacy: {"wpId":215267,"wpUrl":"https://runivore.com/energy-gels-vs-energy-chews/","redirectsFrom":["/energy-gels-vs-energy-consistency/"]}
 seo: {"title":null,"noindex":false}
 ---
@@ -21,7 +21,7 @@ Many endurance athletes consider energy gels and energy chews interchangeable. T
 
 Below are my experiences with fueling with energy gels and energy chews and their pros and cons for your consideration.
 
-#### ![Photo for Energy Gels vs. Energy Chews](https://runivore.com/wp-content/uploads/2022/11/chews-1-1024x570.jpg)
+#### ![Photo for Energy Gels vs. Energy Chews](/images/2022/11/chews-1-1024x570.webp)
 
 #### What are energy gel and energy chew?
 

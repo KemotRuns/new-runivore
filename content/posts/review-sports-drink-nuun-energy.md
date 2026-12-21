@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "drink"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/06/Nuun-Energy-Quick-Caffeine-Electrolyte-Hit-Without-the-Sugar.jpg","alt":"Nuun Energy Sports Drink Review – Caffeine and Electrolyte Boost Without the Sugar"}
+heroImage: {"src":"/images/2023/06/Nuun-Energy-Quick-Caffeine-Electrolyte-Hit-Without-the-Sugar.webp","alt":"Nuun Energy Sports Drink Review – Caffeine and Electrolyte Boost Without the Sugar"}
 legacy: {"wpId":219699,"wpUrl":"https://runivore.com/review-sports-drink-nuun-energy/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -44,9 +44,9 @@ Here are several highlights of Nuun Energy.
 
 A serving of Nuun Energy is one 5.2 g tablet mixed with 475 ml of water. In addition to the vitamins and caffeine mentioned, this sports drink also delivers 100 g of sodium, 200 g of [potassium](/potassiums-role-in-endurance-sport-primer-on-common-issues/), 15 mg of magnesium, and 15 mg of calcium. It only contains 15 calories and 4 g of carbohydrates, of which 2 g are added sugars.
 
-![Nuun Energy Sports Drink nutrition facts](https://runivore.com/wp-content/uploads/2023/06/nuunenergyfacts.png)
+![Nuun Energy Sports Drink nutrition facts](/images/2023/06/nuunenergyfacts.webp)
 
-![Nuun Energy Sports Drink ingredients](https://runivore.com/wp-content/uploads/2023/06/nuunenergyingre.png)
+![Nuun Energy Sports Drink ingredients](/images/2023/06/nuunenergyingre.webp)
 
 ## What are the taste and consistency of Nuun Energy?
 
@@ -56,7 +56,7 @@ When correctly mixed as recommended, Nuun Energy is light with mild sweetness. I
 
 ## How's the packaging of Nuun Energy?
 
-![Nuun Energy Sports Drink package](https://runivore.com/wp-content/uploads/2023/06/nuunenergypackage-768x1024.jpg)
+![Nuun Energy Sports Drink package](/images/2023/06/nuunenergypackage-768x1024.webp)
 
 Nuun Energy comes in a tube of ten tablets, about 10 cm long. The product and its packaging are not meant for bringing on runs and rides, and more for drink-it-and-head-out. But it's certainly compact enough if you choose to do so to mix and refill your water bottles and flasks.
 

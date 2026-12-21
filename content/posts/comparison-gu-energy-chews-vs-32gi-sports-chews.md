@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "chew"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/03/GU-vs-32GI-Sports-Chews-Review-by-Runivore.jpg","alt":"GU vs 32GI Sports Chews Review by Runivore"}
+heroImage: {"src":"/images/2023/03/GU-vs-32GI-Sports-Chews-Review-by-Runivore.webp","alt":"GU vs 32GI Sports Chews Review by Runivore"}
 legacy: {"wpId":217934,"wpUrl":"https://runivore.com/comparison-gu-energy-chews-vs-32gi-sports-chews/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -85,7 +85,7 @@ Both of these products get the job done. They are good at providing you with ene
 
 Based on our experience and the flavors tried so far we give a slight edge to 32GI Sports Chews.
 
-![Photo for Energy Chew Comparison](https://runivore.com/wp-content/uploads/2023/03/32gi-sports-Chew-champion.jpg)
+![Photo for Energy Chew Comparison](/images/2023/03/32gi-sports-Chew-champion.webp)
 
 #### Runivore Will's Take:
 

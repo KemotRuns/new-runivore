@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "gel"
 tags: ["energy gels","japan running","Mag-on","magnesium","magnesium supplement.","marathon","race fuel","running","sports nutrition"]
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/03/Mag-on-Lots-of-Calories-Carbs-for-Fans-of-Tart-Flavors.jpg","alt":"Mag-on Review: Lots of Cals & Carbs for Fans of Tart Flavors"}
+heroImage: {"src":"/images/2023/03/Mag-on-Lots-of-Calories-Carbs-for-Fans-of-Tart-Flavors.webp","alt":"Mag-on Review: Lots of Cals & Carbs for Fans of Tart Flavors"}
 legacy: {"wpId":218199,"wpUrl":"https://runivore.com/review-energy-gel-mag-on/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -67,7 +67,7 @@ I tried three flavors - Lemon, Pink Grapefruit, and AO Mikan (tangerine). They h
 -   Magnesium 50 mg
 -   Caffeine 25 mg
 
- ![Photo for Mag-on](https://runivore.com/wp-content/uploads/2023/03/pinkgrape.png)
+ ![Photo for Mag-on](/images/2023/03/pinkgrape.webp)
 
 **Pink Grapefruit**
 
@@ -81,7 +81,7 @@ I tried three flavors - Lemon, Pink Grapefruit, and AO Mikan (tangerine). They h
 -   Glycine
 -   Caffeine
 
-![Photo for Mag-on](https://runivore.com/wp-content/uploads/2023/03/lemon.png)
+![Photo for Mag-on](/images/2023/03/lemon.webp)
 
 **Lemon**
 
@@ -95,7 +95,7 @@ I tried three flavors - Lemon, Pink Grapefruit, and AO Mikan (tangerine). They h
 -   Glycine
 -   Caffeine
 
-![Photo for Mag-on](https://runivore.com/wp-content/uploads/2023/03/mikan.png)
+![Photo for Mag-on](/images/2023/03/mikan.webp)
 
 **AO Mikan**
 
@@ -124,11 +124,11 @@ Regarding taste and consistency, I give Mag-on an A.
 
 The shape of Mag-on is similar to the gels more common in western markets, only slightly larger, about 12 cm long. The longer packaging is justifiable for an energy gel that provides 120 calories and 30 g of carbohydrates.
 
-![Photo for Mag-on](https://runivore.com/wp-content/uploads/2023/03/IMAG0228-225x300.jpg)
+![Photo for Mag-on](/images/2023/03/IMAG0228-225x300.webp)
 
 The opening of the gel, however, is different from anything I've ever tried before. The pre-cut tear is located at the "lid" of the bottle-shaped sachet and is in a different color than the rest of the packaging. It's an easy rip and allows the perfect opening to consume the watery gel. 
 
-![Photo for Mag-on](https://runivore.com/wp-content/uploads/2023/03/IMAG0229-225x300.jpg)
+![Photo for Mag-on](/images/2023/03/IMAG0229-225x300.webp)
 
 Motivational sayings are printed on the front of the sachet. They're inspiring and amusing at the same time.
 

@@ -7,7 +7,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "gel"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/08/beetit-1.png","alt":"Review: Beet It Sport Nitrate 400, Pre-Race \"Energy Gel\""}
+heroImage: {"src":"/images/2022/08/beetit-1.webp","alt":"Review: Beet It Sport Nitrate 400, Pre-Race \"Energy Gel\""}
 legacy: {"wpId":214651,"wpUrl":"https://runivore.com/review-beet-it-sport-nitrate-400-pre-race-energy-gel/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -53,7 +53,7 @@ At 102g per bottle, it's a bit short on sugar and calories compared to popular e
 
 #### Taste and consistency
 
-It's an acquired taste. A strange mix of sour, savory, earthy and sweet, so heads up to the first-timers reading this. I wouldn't say it tastes bad, just "unique". As for consistency, it's much lighter than the typical energy gel, a plus for palatability.   ![Photo for Beet It Sport Nitrate 400](https://runivore.com/wp-content/uploads/2022/08/beetit2-300x300.png)
+It's an acquired taste. A strange mix of sour, savory, earthy and sweet, so heads up to the first-timers reading this. I wouldn't say it tastes bad, just "unique". As for consistency, it's much lighter than the typical energy gel, a plus for palatability.   ![Photo for Beet It Sport Nitrate 400](/images/2022/08/beetit2-300x300.webp)
 
 #### Packaging
 

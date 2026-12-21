@@ -8,7 +8,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/01/6-Inspiring-Endurance-Sports-YouTubers.jpg","alt":"Running Inspiration: 6 Inspiring Endurance Sports YouTubers That Will Get You Running Through a Wall"}
+heroImage: {"src":"/images/2023/01/6-Inspiring-Endurance-Sports-YouTubers.webp","alt":"Running Inspiration: 6 Inspiring Endurance Sports YouTubers That Will Get You Running Through a Wall"}
 legacy: {"wpId":216694,"wpUrl":"https://runivore.com/inspiration-youtuber-recommendation/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

@@ -7,7 +7,7 @@ primaryTopic: "interviews"
 contentType: "interview"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/09/RuthCroftInterview-nutritionFueling-adventures.png","alt":"Ruth Croft Interview nutrition Fueling adventures"}
+heroImage: {"src":"/images/2022/09/RuthCroftInterview-nutritionFueling-adventures.webp","alt":"Ruth Croft Interview nutrition Fueling adventures"}
 legacy: {"wpId":214869,"wpUrl":"https://runivore.com/interview-ruth-croft-on-winning-wser-fueling-and-dinosaurs/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

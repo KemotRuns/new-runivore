@@ -7,7 +7,7 @@ primaryTopic: "interviews"
 contentType: "interview"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/07/Whats-Inside-Energy-Gels-1.png","alt":"Ashley Brasovan Interview"}
+heroImage: {"src":"/images/2022/07/Whats-Inside-Energy-Gels-1.webp","alt":"Ashley Brasovan Interview"}
 legacy: {"wpId":214422,"wpUrl":"https://runivore.com/interview-fueling-tips-and-other-advice-from-ashley-brasovan/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

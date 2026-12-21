@@ -7,7 +7,7 @@ primaryTopic: "races"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2017/04/17799000_1940324036199531_4071893681460540793_n.jpg","alt":"Rae-PassingPeople"}
+heroImage: {"src":"/images/2017/04/17799000_1940324036199531_4071893681460540793_n.webp","alt":"Rae-PassingPeople"}
 legacy: {"wpId":4816,"wpUrl":"https://runivore.com/explore-your-backyard-3-0-race-recap-by-cory-lewandowski/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

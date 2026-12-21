@@ -8,7 +8,7 @@ primaryTopic: "nutrition"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/09/choose2.png","alt":"How to Choose Energy Gels?"}
+heroImage: {"src":"/images/2022/09/choose2.webp","alt":"How to Choose Energy Gels?"}
 legacy: {"wpId":214830,"wpUrl":"https://runivore.com/how-to-choose-energy-gels/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -126,7 +126,7 @@ _Sodium_ – when you sweat, your body sweats out salt along with other electrol
 
 _Protein_ – gels are not meant to be a steak dinner, but in some cases, they will contain BCAAs.
 
-![example nutrition label energy gel](https://runivore.com/wp-content/uploads/2023/02/769493103789.webp)
+![example nutrition label energy gel](/images/2023/02/769493103789.webp)
 
 Please carefully read [nutritional and ingredient labels](/energy-gel-ingredients/) if you have food allergies or practice specific diets such as gluten-free or veganism.
 

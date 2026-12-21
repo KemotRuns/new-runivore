@@ -8,7 +8,7 @@ primaryTopic: "interviews"
 contentType: "interview"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/12/Interview-Ross-scaled.jpg","alt":"Ross Roessler Interview Formosa Trail 100"}
+heroImage: {"src":"/images/2022/12/Interview-Ross-scaled.webp","alt":"Ross Roessler Interview Formosa Trail 100"}
 legacy: {"wpId":216194,"wpUrl":"https://runivore.com/interview-ross-roessler-formosa-trail-champion-how-to-make-energy-gels/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

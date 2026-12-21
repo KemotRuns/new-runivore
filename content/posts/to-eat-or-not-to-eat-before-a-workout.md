@@ -7,7 +7,7 @@ primaryTopic: "nutrition"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2020/10/eatnoteat.png","alt":"To Eat or Not to Eat Before Workouts? Energy Gels as Daily Fuel"}
+heroImage: {"src":"/images/2020/10/eatnoteat.webp","alt":"To Eat or Not to Eat Before Workouts? Energy Gels as Daily Fuel"}
 legacy: {"wpId":212949,"wpUrl":"https://runivore.com/to-eat-or-not-to-eat-before-a-workout/","redirectsFrom":["/to-eat-or-not-to-eat-before-a-workouts-energy-gels-as-daily-fuel/","/to-eat-or-not-to-eat-before-a-workouts/","/to-eat-or-not-to-eat-before-workouts-energy-gels-as-daily-fuel/"]}
 seo: {"title":null,"noindex":false}
 ---

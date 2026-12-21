@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "chew"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/01/Whats-Inside-Energy-Gels-17.jpg","alt":"32GI Sports Chews Review by Runivore"}
+heroImage: {"src":"/images/2023/01/Whats-Inside-Energy-Gels-17.webp","alt":"32GI Sports Chews Review by Runivore"}
 legacy: {"wpId":217030,"wpUrl":"https://runivore.com/32gi-sports-chews-raspberry-lime-review/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -27,7 +27,7 @@ Interestingly, the chews are [developed around the banana](/whats-better-bananas
 
 The label of the sports chews prominently displays the underlying fuel of the blocks are glucose, sucrose, and Palatinose. The trio of sugars are described as multi-transportable carbohydrates which contribute to the lower glycemic index of the energy chews. 
 
-![Palatinose inside 32GI Sports Chews](https://runivore.com/wp-content/uploads/2023/01/Whats-Inside-Energy-Gels-18-1024x576.jpg)
+![Palatinose inside 32GI Sports Chews](/images/2023/01/Whats-Inside-Energy-Gels-18-1024x576.webp)
 
 Additionally the sports chews don't have any artificial additives nor any banned [WADA substances](https://www.wada-ama.org/en/what-we-do/international-standards). 
 
@@ -46,13 +46,13 @@ I tried the Raspberry and Lime flavors. Here are the listed ingredients: 
 
 #### Nutritional information of 32GI Energy Chews
 
-All four flavors of the sports chews have the same nutritional profile: ![Nutrition profile of 32GI sports chews](https://runivore.com/wp-content/uploads/2023/01/Screen-Shot-2023-01-31-at-3.52.13-PM-300x258.png) Comparing the chews to [GU Roctane Energy](/review-energygel-gu-roctane-strawberry/) gels, this fuel is a little bit less calorie dense at 2.64 calories per gram versus 3.125 calories per gram in GU Roctane. Both products deliver a similar amount of sodium with 131 mg for 32GI and 125 mg for GU Roctane. 
+All four flavors of the sports chews have the same nutritional profile: ![Nutrition profile of 32GI sports chews](/images/2023/01/Screen-Shot-2023-01-31-at-3.52.13-PM-300x258.webp) Comparing the chews to [GU Roctane Energy](/review-energygel-gu-roctane-strawberry/) gels, this fuel is a little bit less calorie dense at 2.64 calories per gram versus 3.125 calories per gram in GU Roctane. Both products deliver a similar amount of sodium with 131 mg for 32GI and 125 mg for GU Roctane. 
 
 #### Packaging and transportability of 32GI Sports Chews
 
 I was pleasantly surprised to find the chews retained their jelly-like quality throughout a four-hour run. I ate three packs and they stayed intact and did not melt. 
 
-![Photo for 32GI Sports Chews](https://runivore.com/wp-content/uploads/2023/06/32gi-chew-close-up-1024x697.jpg) ![Rasberry chew](https://runivore.com/wp-content/uploads/2023/06/rasberry-chew-1024x666.jpg)
+![Photo for 32GI Sports Chews](/images/2023/06/32gi-chew-close-up-1024x697.webp) ![Rasberry chew](/images/2023/06/rasberry-chew-1024x666.webp)
 
 Although the company claims that the chews could be consumed in parts - as in 1/4 at a time - I would need to open the package more cleanly and then be a little more considerate about carrying them safely. 
 

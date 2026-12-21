@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "gel"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/04/fuelcarry.jpg","alt":"What are the Best Ways to Carry Energy Gels?"}
+heroImage: {"src":"/images/2023/04/fuelcarry.webp","alt":"What are the Best Ways to Carry Energy Gels?"}
 legacy: {"wpId":218421,"wpUrl":"https://runivore.com/best-way-to-carry-energygels/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -44,7 +44,7 @@ If you're a leggings/tights sort of runner, Saysky produces one of the best-desi
 1.  Some energy gels are big. One of my favorites, [Precision & Hydration PF90](/review-energy-gel-precision-fuel-pf90/), probably won't fit in most shorts pockets.
 2.  Will the energy gels stay in your pockets when [running faster or climbing up a mountain](/mountainrunning/) and requiring bigger steps?
 
-![Photo for What are the Best Ways to Carry Energy Gels](https://runivore.com/wp-content/uploads/2023/04/IMAG0245-768x1024.jpg)
+![Photo for What are the Best Ways to Carry Energy Gels](/images/2023/04/IMAG0245-768x1024.webp)
 
 #### Running belts
 
@@ -78,7 +78,7 @@ Gloves are a super convenient option if you're going on a run in cold temperatur
 
 _**Bonus tip**: Cut the finger slots for your thumb and index finger for better gel-opening dexterity._
 
-![Photo for What are the Best Ways to Carry Energy Gels](https://runivore.com/wp-content/uploads/2023/04/IMAG0244-768x1024.jpg)
+![Photo for What are the Best Ways to Carry Energy Gels](/images/2023/04/IMAG0244-768x1024.webp)
 
 ## Tips and suggestions for carrying energy gels and fueling
 

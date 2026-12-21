@@ -8,7 +8,7 @@ primaryTopic: "interviews"
 contentType: "interview"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2017/10/KIM2.jpg","alt":"Runners & Workouts: Kim Matthews – Finish Strong and Fast"}
+heroImage: {"src":"/images/2017/10/KIM2.webp","alt":"Runners & Workouts: Kim Matthews – Finish Strong and Fast"}
 legacy: {"wpId":206667,"wpUrl":"https://runivore.com/runners-and-their-workouts-kim-matthews-finish-strong-and-fast-2/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -39,4 +39,4 @@ Even though I may not be trying to speed up at the end of an ultra, I need to us
 
 I suggest runners perform this training once or twice a month.
 
-![KimDavis Ambassador 1024x683](https://runivore.com/wp-content/uploads/2017/10/KimDavis-Ambassador-1024x683-1024x683.jpg)
+![KimDavis Ambassador 1024x683](/images/2017/10/KimDavis-Ambassador-1024x683-1024x683.webp)

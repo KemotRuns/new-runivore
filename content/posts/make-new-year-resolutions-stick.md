@@ -7,7 +7,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2021/01/resolutionstick.png","alt":"Make New Year Resolutions stick"}
+heroImage: {"src":"/images/2021/01/resolutionstick.webp","alt":"Make New Year Resolutions stick"}
 legacy: {"wpId":213174,"wpUrl":"https://runivore.com/make-new-year-resolutions-stick/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

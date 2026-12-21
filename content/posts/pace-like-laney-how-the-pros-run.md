@@ -7,7 +7,7 @@ primaryTopic: "races"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2016/09/Screen-Shot-2016-09-20-at-2.48.12-PM.png","alt":"Laminated Game Plan Ultra Maokong"}
+heroImage: {"src":"/images/2016/09/Screen-Shot-2016-09-20-at-2.48.12-PM.webp","alt":"Laminated Game Plan Ultra Maokong"}
 legacy: {"wpId":3758,"wpUrl":"https://runivore.com/pace-like-laney-how-the-pros-run/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -90,7 +90,7 @@ Yes, if you’re reading this, you’re probably not scouting to win UTMB next y
     After you find it, look up who ran it. Check those runners’ [ITRA](http://www.i-tra.org) or [Athlinks](https://www.athlinks.com/) account. There’s no shame in stalking. You’re not looking up their beach pictures on Facebook, you’re trying to create what runners call an “avatar” or person of similar athletic ability. You can even google [Strava](http://www.strava.com/) results from past races by searching names and a title similar to the name of the race (short aside: [here are a few cool running apps for you to consider](https://www.thebabbleout.com/running/5-absolute-best-running-apps/)). Get creepy. Write stuff down. But be sure to check if the course is the same route and check if anyone mentions extreme weather for those years. In the end, you should have a good idea of what time you think you will finish, and a goal to aim for. A lot of races use Livetrail, and you can even see what time each runner got into each aid station.![pacelikelantchart](https://fishcounterblog.files.wordpress.com/2016/08/pacelikelantchart.png?w=700)
   
 6.  **Extrapolate**. Make a plan for yourself that is unique to you and your abilities by determining what kind of pacing you should be doing and where. Start by looking for landmarks like aid stations and hills. Memorize where on the course they are and what they indicate. Even if you don’t execute it perfectly, psychologically it makes the race feel smoother to break up the course into digestible sections, and knowing in the back of your head what you should be doing and where. I like to set up red, yellow and green light areas. Places where it’s okay to run harder because easier sections are ahead, or places I should check myself back, knowing that I need to conserve energy for what’s coming.![pacelikeredlight](https://fishcounterblog.files.wordpress.com/2016/08/pacelikeredlight.png?w=700)_This is what the plan looks like printed and laminated and ready to help you during your race:_  
-    [![Laminated Game Plan Ultra Maokong](https://runivore.com/wp-content/uploads/2016/09/Screen-Shot-2016-09-20-at-2.48.12-PM.png)](https://runivore.com/wp-content/uploads/2016/09/Screen-Shot-2016-09-20-at-2.48.12-PM.png)
+    [![Laminated Game Plan Ultra Maokong](/images/2016/09/Screen-Shot-2016-09-20-at-2.48.12-PM.webp)](/images/2016/09/Screen-Shot-2016-09-20-at-2.48.12-PM.webp)
   
 8.  **Don’t rely on it.** Use your data for a vague reference, but ultimately follow your body. The lights, banners, rivalries, prizes, and crowds do crazy things to runner’s minds. Ignore them. Remember that you are running your own race. Listen to your body. The race isn’t you against others. It is you against the clock. If you can beat the clock, you’ll beat the other runners as well.
   
@@ -100,6 +100,6 @@ In life, as well as trail running, things rarely go as planned. Sometimes you’
 
 \---
 
-[![Screen Shot 2016-07-19 at 1.17.59 PM](https://runivore.com/wp-content/uploads/2016/07/Screen-Shot-2016-07-19-at-1.17.59-PM-150x150.png)](https://runivore.com/wp-content/uploads/2016/07/Screen-Shot-2016-07-19-at-1.17.59-PM.png)
+[![Screen Shot 2016-07-19 at 1.17.59 PM](/images/2016/07/Screen-Shot-2016-07-19-at-1.17.59-PM-150x150.webp)](/images/2016/07/Screen-Shot-2016-07-19-at-1.17.59-PM.webp)
 
 Cory is an American trail runner hailing from Upstate NY. After studying biology and chemistry in the Appalachian Mountains, he ran all over the West Coast, Alaska and Spain and found himself in the trail running oasis of Taipei, Taiwan. He specializes in medium-length road races, long distance trail runs and ultra-marathons. His blog is [here.](https://fishcounterblog.wordpress.com/)

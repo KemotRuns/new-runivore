@@ -7,7 +7,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2016/02/ZATOPEK_Emil_New_Header.jpg","alt":"ZATOPEK_Emil"}
+heroImage: {"src":"/images/2016/02/ZATOPEK_Emil_New_Header.webp","alt":"ZATOPEK_Emil"}
 legacy: {"wpId":2576,"wpUrl":"https://runivore.com/running-inspiration-the-mighty-czech-locomotive-emil-zatopek/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

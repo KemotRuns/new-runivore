@@ -7,7 +7,7 @@ primaryTopic: "races"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2017/03/running-sakura.jpg","alt":"12HR Ultramarathon Race Thoughts and Learnings"}
+heroImage: {"src":"/images/2017/03/running-sakura.webp","alt":"12HR Ultramarathon Race Thoughts and Learnings"}
 legacy: {"wpId":4652,"wpUrl":"https://runivore.com/12hr-ultramarathon-race-thoughts-and-learnings/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -25,7 +25,7 @@ Below are a few of my thoughts:
   
 
   
-![17426273\_1838134233108531\_5790547270374451789\_n](https://runivore.com/wp-content/uploads/2017/03/17426273_1838134233108531_5790547270374451789_n.jpg)
+![17426273\_1838134233108531\_5790547270374451789\_n](/images/2017/03/17426273_1838134233108531_5790547270374451789_n.webp)
 
 2\. German philosopher Martin Heidegger said that “boredom is the awareness of time passing.” I was definitely very aware of every minute. Time was moving slow like I was on the dreadmill. Running that much on a flat course was difficult as expected, and it was hard to not be bored running a loop. Even the straightaway with a line of beautiful sakura trees got annoying after you’ve seen them a few too many times.
 
@@ -35,7 +35,7 @@ Below are a few of my thoughts:
 
 5\. I thought since it’s flat, it’s on the road and it’s the same route over and over again, I would space out and perhaps even get into a flow state. Didn’t happen. I just had negative conversations with myself.
 
-![kaeoke](https://runivore.com/wp-content/uploads/2017/03/kaeoke-1024x683.jpg)
+![kaeoke](/images/2017/03/kaeoke-1024x683.webp)
 
 6\. It was a festival-type atmosphere so crewmembers were barbequing and drinking beers. The race organizers also set up a karaoke machine, so some runners would run back to the starting area, go on stage to sing a song and continue on the next loop. Thought that was pretty funny, but also provided plenty of distractions and temptations. I really wanted to just hang around the main area, sip on a brewski and take it easy.
 
@@ -47,9 +47,9 @@ Below are a few of my thoughts:
 
 10\. I wrote this on my leg to remind myself to shut the F up when I felt like whining and bitching. “Shut up you asked for this!!”
 
-![leg2](https://runivore.com/wp-content/uploads/2017/03/leg2-1024x768.jpg)11. For the final 25km I just kept on moving. I never entered the resting area again. I found a nice routine of completing a loop, go to the big buckets of water and wash up, get some water, salt and fruit, set out for the next loop by fast walking the first 300-400 meters and start running.
+![leg2](/images/2017/03/leg2-1024x768.webp)11. For the final 25km I just kept on moving. I never entered the resting area again. I found a nice routine of completing a loop, go to the big buckets of water and wash up, get some water, salt and fruit, set out for the next loop by fast walking the first 300-400 meters and start running.
 
-![17155422\_10155206576972566\_1503959775033308506\_n](https://runivore.com/wp-content/uploads/2017/03/17155422_10155206576972566_1503959775033308506_n.jpg)
+![17155422\_10155206576972566\_1503959775033308506\_n](/images/2017/03/17155422_10155206576972566_1503959775033308506_n.webp)
 
 12\. My buddy showed up for last 3 hours and did a few loops with me. It really helped me to maintain pace. By then I realized 110km was out of reach as well, so I decided to aim for my previous longest distance of 102km ran at Tarawera Ultramarathon in New Zealand earlier this year.
 
@@ -81,4 +81,4 @@ Below are a few of my thoughts:
 
 11-12hr: 3 laps
 
-![17424733\_10155206576432566\_5428449927267859402\_n](https://runivore.com/wp-content/uploads/2017/03/17424733_10155206576432566_5428449927267859402_n.jpg)
+![17424733\_10155206576432566\_5428449927267859402\_n](/images/2017/03/17424733_10155206576432566_5428449927267859402_n.webp)

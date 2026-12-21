@@ -8,7 +8,7 @@ primaryTopic: "nutrition"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/07/when-to-consume-gel.png","alt":"When to Take Energy Gels for Running: Timing & Frequency Guide"}
+heroImage: {"src":"/images/2022/07/when-to-consume-gel.webp","alt":"When to Take Energy Gels for Running: Timing & Frequency Guide"}
 legacy: {"wpId":214259,"wpUrl":"https://runivore.com/when-to-take-energy-gels/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -57,7 +57,7 @@ During exercise, blood is diverted from your stomach to muscles and cooling mech
 
 Take an [energy gel before you truly need it and definitely way](/best-way-to-carry-energygels/) before your body sends out the "bonking very soon" alert. The key takeaway here is prevention is better than cure.
 
-![start of a marathon](https://runivore.com/wp-content/uploads/2018/08/torontowaterfrontmarathon.jpg) Photo credit: canadarunningseries.com
+![start of a marathon](/images/2018/08/torontowaterfrontmarathon.webp) Photo credit: canadarunningseries.com
 
 ## How often should you take an energy gel?
 

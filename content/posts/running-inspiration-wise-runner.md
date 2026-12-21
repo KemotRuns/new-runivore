@@ -8,7 +8,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/10/Wise-Runner-and-Young-Runner.jpg","alt":"Running Inspiration: Wise Runner and Young Runner"}
+heroImage: {"src":"/images/2023/10/Wise-Runner-and-Young-Runner.webp","alt":"Running Inspiration: Wise Runner and Young Runner"}
 legacy: {"wpId":221389,"wpUrl":"https://runivore.com/running-inspiration-wise-runner/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

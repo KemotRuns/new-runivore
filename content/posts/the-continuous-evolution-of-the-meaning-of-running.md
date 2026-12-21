@@ -7,7 +7,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/11/happy-running.png","alt":"Running Inspiration: The Continuous Evolution of the Meaning of Running"}
+heroImage: {"src":"/images/2022/11/happy-running.webp","alt":"Running Inspiration: The Continuous Evolution of the Meaning of Running"}
 legacy: {"wpId":215216,"wpUrl":"https://runivore.com/the-continuous-evolution-of-the-meaning-of-running/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---

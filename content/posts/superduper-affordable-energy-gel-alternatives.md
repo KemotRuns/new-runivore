@@ -7,7 +7,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "gel"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/09/affordable.png","alt":"Superduper Affordable Energy Gel Alternatives"}
+heroImage: {"src":"/images/2022/09/affordable.webp","alt":"Superduper Affordable Energy Gel Alternatives"}
 legacy: {"wpId":214887,"wpUrl":"https://runivore.com/superduper-affordable-energy-gel-alternatives/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -124,7 +124,7 @@ You only need two things.
   
 
   
-[![Photo for Superduper Affordable Energy Gel Alternatives](https://runivore.com/wp-content/uploads/2022/09/aluminum-300x300.png)](https://runivore.com/wp-content/uploads/2022/09/aluminum.png)
+[![Photo for Superduper Affordable Energy Gel Alternatives](/images/2022/09/aluminum-300x300.webp)](/images/2022/09/aluminum.webp)
 
 Squeeze a tablespoon or two of honey into the sachet, then seal it. Voila! you've made an all-natural energy gel for the next big race.
 

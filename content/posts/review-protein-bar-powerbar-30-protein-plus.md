@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "bar"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/10/Powerbar-30-Protein-Best-Reserved-for-Post-Workout.jpg","alt":"Powerbar 30% Protein+ Bar Review: Best Reserved for Post-Run"}
+heroImage: {"src":"/images/2023/10/Powerbar-30-Protein-Best-Reserved-for-Post-Workout.webp","alt":"Powerbar 30% Protein+ Bar Review: Best Reserved for Post-Run"}
 legacy: {"wpId":221325,"wpUrl":"https://runivore.com/review-protein-bar-powerbar-30-protein-plus/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -29,7 +29,7 @@ I guess it's about time to give Powerbar a proper test drive. Below is my review
 
 At 55 g, Powerbar 30% Protein Plus is a protein bar with 193 calories, 17 g of protein, 3.8 g of fat, and 7.7 g of dietary fiber. All 19 g of carbohydrates are from sugars, making it one of the most sugar-packed bars we've reviewed.
 
-![Nutrition information for Powerbar 30% protein +](https://runivore.com/wp-content/uploads/2023/10/thumbnail_powerbarplusingre.png)
+![Nutrition information for Powerbar 30% protein +](/images/2023/10/thumbnail_powerbarplusingre.webp)
 
 ###### Source: Powerbar website
 
@@ -43,7 +43,7 @@ Whey, casein, and soy are complete proteins containing all the [essential amino 
 
 It is not vegan-friendly due to its use of dairy ingredients. 
 
-![Ingredient label of powerbar 30% protein + bar](https://runivore.com/wp-content/uploads/2023/10/thumbnail_powerbaringredient.png)
+![Ingredient label of powerbar 30% protein + bar](/images/2023/10/thumbnail_powerbaringredient.webp)
 
 ###### Source: Powerbar website
 
@@ -69,7 +69,7 @@ We recommend reserving the bar for recovery after hard sessions that deplete you
 
 ## How's the packaging of Powerbar 30% Protein Plus?
 
-![Photo of Runivore Will holding the Powerbar 30% Protein + bar, showcasing the packaging ](https://runivore.com/wp-content/uploads/2023/10/IMAG0322-scaled.jpg)
+![Photo of Runivore Will holding the Powerbar 30% Protein + bar, showcasing the packaging ](/images/2023/10/IMAG0322-scaled.webp)
 
 The protein bar comes in a 14.5 cm x 5 cm package. As mentioned, the bar stuck to the interior of the wrapper. I'm unsure where the fault lies: the bar's texture or the packaging material.
 

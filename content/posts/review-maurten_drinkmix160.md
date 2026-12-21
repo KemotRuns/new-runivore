@@ -8,7 +8,7 @@ primaryTopic: "reviews"
 contentType: "review"
 productType: "drink"
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2023/02/Sports-Drink-Review.jpg","alt":"Runivore Maurten review"}
+heroImage: {"src":"/images/2023/02/Sports-Drink-Review.webp","alt":"Runivore Maurten review"}
 legacy: {"wpId":217413,"wpUrl":"https://runivore.com/review-maurten_drinkmix160/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -21,7 +21,7 @@ By the way, if you are wondering what the differences are between energy gels an
 
 Without further ado, here is our review after fueling a 20km progression run and a 30km long slow distance (LSD) with [Maurten Drink Mix 160](https://www.maurten.com/products/drink-mix-160-box-us).
 
-![Photo for Maurten](https://runivore.com/wp-content/uploads/2023/02/ddd-220x300.jpg)
+![Photo for Maurten](/images/2023/02/ddd-220x300.webp)
 
 #### Marketing claims – What is Maurten Drink Mix 160?
 
@@ -51,7 +51,7 @@ Drink Mix 160 sachet is 40 g and contains 160 calories, hence the product name. 
 
 Maurten's product portfolio also includes the Drink Mix 320 with double the calories and carbohydrate content.
 
-![Maurten ingredients](https://runivore.com/wp-content/uploads/2023/02/drinkmixingre.png)
+![Maurten ingredients](/images/2023/02/drinkmixingre.webp)
 
 #### What are the taste and consistency of Maurten Drink Mix 160?
 
@@ -65,7 +65,7 @@ The sachet is 15cm by 7.5cm. Size is a minor concern with drink mix packaging si
 
 The packaging material rips open easily, which is a plus when making the sports drink at race aid stations or mid-run. You want to be quick and hassle-free in these situations.
 
-![Maurten Drink Mix 160 sachet](https://runivore.com/wp-content/uploads/2023/02/160-300x225.jpg)
+![Maurten Drink Mix 160 sachet](/images/2023/02/160-300x225.webp)
 
 #### How did Maurten Drink Mix 160 perform?
 

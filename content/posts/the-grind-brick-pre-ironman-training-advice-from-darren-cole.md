@@ -8,7 +8,7 @@ primaryTopic: "training"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2017/03/DarrenCole-Certificate.jpg","alt":"The Grind - Brick, Pre-Ironman Training Advice from Darren Cole"}
+heroImage: {"src":"/images/2017/03/DarrenCole-Certificate.webp","alt":"The Grind - Brick, Pre-Ironman Training Advice from Darren Cole"}
 legacy: {"wpId":4589,"wpUrl":"https://runivore.com/the-grind-brick-pre-ironman-training-advice-from-darren-cole/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
@@ -73,4 +73,4 @@ It gives me a great idea what it’s going to feel like on race day and the oppo
 
 I would not do this workout without having a solid block of [training](/running-inspiration-the-mighty-czech-locomotive-emil-zatopek/) in the weeks and months leading up. Key to this preparation is regular bike/run brick workouts. If not prepared, it can lead to acute injury or push me into an overtraining situation in the key weeks leading up to the target race. If I feel the distance or intensity are too demanding, I will use a timed workout for this instead, riding four hours at a comfortable pace and running forty-minutes to one hour.
 
-![Darren-Ironman](https://runivore.com/wp-content/uploads/2017/03/Darren-Ironman.jpg)
+![Darren-Ironman](/images/2017/03/Darren-Ironman.webp)

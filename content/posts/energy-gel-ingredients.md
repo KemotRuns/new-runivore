@@ -8,7 +8,7 @@ primaryTopic: "nutrition"
 contentType: "guide"
 productType: null
 tags: []
-heroImage: {"src":"https://runivore.com/wp-content/uploads/2022/07/Whats-Inside-Energy-Gels-2048x1152-1.png","alt":"What's inside energy gels"}
+heroImage: {"src":"/images/2022/07/Whats-Inside-Energy-Gels-2048x1152-1.webp","alt":"What's inside energy gels"}
 legacy: {"wpId":214200,"wpUrl":"https://runivore.com/energy-gel-ingredients/","redirectsFrom":[]}
 seo: {"title":null,"noindex":false}
 ---
