@@ -2,7 +2,7 @@
 id: will-cheng
 name: Will Cheng
 alias: null
-role: Contributor
+role: Runivore Intern
 bio: null
 photo: null
 ---
